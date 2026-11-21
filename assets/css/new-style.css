@@ -5428,3 +5428,11 @@ img { height: auto; }
 .demo-login-creds dd { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .demo-copy { display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .75rem; border: 1px solid #2563EB; border-radius: 8px; background: #fff; color: #1D4ED8; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
 .demo-copy:hover { background: #2563EB; color: #fff; }
+
+/* ===== Footer: regions and more-services link rows ===== */
+.footer-regions { padding-top: 1.25rem; padding-bottom: 1.25rem; border-top: 1px solid rgba(255,255,255,.12); }
+.footer-regions p { margin: 0 0 .6rem; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; font-size: .9rem; color: rgba(255,255,255,.75); }
+.footer-regions p:last-child { margin-bottom: 0; }
+.footer-regions strong { color: #fff; font-weight: 600; margin-right: .25rem; }
+.footer-regions a { color: rgba(255,255,255,.85); text-decoration: none; }
+.footer-regions a:hover, .footer-regions a:focus-visible { color: #fff; text-decoration: underline; }

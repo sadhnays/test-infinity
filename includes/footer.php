@@ -31,6 +31,8 @@
                 <a href="<?php echo base_url('services/ai-ml-integration.php'); ?>">AI & ML Solutions</a>
                 <a href="<?php echo base_url('services/cloud-solutions.php'); ?>">Cloud Solutions</a>
                 <a href="<?php echo base_url('services/iomad-multi-tenant-lms.php'); ?>">IOMAD Multi-Tenant LMS</a>
+                <a href="<?php echo base_url('services/learndash-development.php'); ?>">LearnDash Development</a>
+                <a href="<?php echo base_url('services/lms-solutions.php'); ?>">LMS Solutions</a>
                 <a href="<?php echo base_url('demos/sql-playground.php'); ?>">SQL Coding Lab Demo</a>
             </div>
 
@@ -41,6 +43,26 @@
                 <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:info@infinitysofthub.com">info@infinitysofthub.com</a></p>
             </div>
         </div>
+
+        <nav class="container footer-regions" aria-label="More services and regions">
+            <p><strong>Moodle LMS development by region:</strong>
+                <a href="<?php echo base_url('services/moodle-lms-development-usa.php'); ?>">USA</a>
+                <a href="<?php echo base_url('services/moodle-lms-development-uk.php'); ?>">United Kingdom</a>
+                <a href="<?php echo base_url('services/moodle-lms-development-canada.php'); ?>">Canada</a>
+                <a href="<?php echo base_url('services/moodle-lms-development-australia.php'); ?>">Australia</a>
+                <a href="<?php echo base_url('services/moodle-lms-development-europe.php'); ?>">Europe</a>
+                <a href="<?php echo base_url('services/moodle-lms-development-singapore.php'); ?>">Singapore</a>
+            </p>
+            <p><strong>More services:</strong>
+                <a href="<?php echo base_url('services/mobile-elearning.php'); ?>">Mobile eLearning</a>
+                <a href="<?php echo base_url('services/hosting-migration.php'); ?>">Moodle Hosting &amp; Migration</a>
+                <a href="<?php echo base_url('services/ui-ux-design.php'); ?>">UI/UX Design</a>
+                <a href="<?php echo base_url('services/security-solutions.php'); ?>">Security</a>
+                <a href="<?php echo base_url('services/ecommerce-development.php'); ?>">eCommerce</a>
+                <a href="<?php echo base_url('services/digital-marketing.php'); ?>">Digital Marketing</a>
+                <a href="<?php echo base_url('services/joomla-development.php'); ?>">Joomla</a>
+            </p>
+        </nav>
 
         <div class="footer-bottom">
             <div class="container">
