@@ -62,6 +62,15 @@
                 <a href="<?php echo base_url('services/digital-marketing.php'); ?>">Digital Marketing</a>
                 <a href="<?php echo base_url('services/joomla-development.php'); ?>">Joomla</a>
             </p>
+            <p><strong>Industries we serve:</strong>
+                <a href="<?php echo base_url('education.php'); ?>">Education</a>
+                <a href="<?php echo base_url('healthcare.php'); ?>">Healthcare</a>
+                <a href="<?php echo base_url('finance.php'); ?>">Finance</a>
+                <a href="<?php echo base_url('retail.php'); ?>">Retail</a>
+                <a href="<?php echo base_url('manufacturing.php'); ?>">Manufacturing</a>
+                <a href="<?php echo base_url('logistics.php'); ?>">Logistics</a>
+                <a href="<?php echo base_url('automotive.php'); ?>">Automotive</a>
+            </p>
         </nav>
 
         <div class="footer-bottom">
