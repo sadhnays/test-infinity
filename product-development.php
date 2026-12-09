@@ -43,7 +43,7 @@ require_once 'includes/header.php';
                             <div class="expertise__item">
                                 <a href="#section1" class="anchorLink">
                                     <div class="expertise__card">
-                                        <img class="card__icon" src="<?php echo asset('images/custom-software.svg'); ?>" alt="Custom software and SaaS product development" loading="lazy" width="600" height="500" style="width:100%; aspect-ratio:auto;">
+                                        <img class="card__icon" src="<?php echo asset('images/custom-software.svg'); ?>" alt="Custom software and SaaS product development" loading="lazy" width="600" height="500" style="width:100%; height:1.6em; object-fit:contain; object-position:left center;">
                                         <h3>Custom Software Development</h3>
                                         <div class="expertise__description text-muted">
                                         Infinity SoftHub   aims to adapt quickly to market competition, minimize development time, and handle multiple platforms.
