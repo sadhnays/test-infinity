@@ -308,7 +308,7 @@ require_once 'includes/header.php';
 
                     <!-- Description -->
                     <p class="hero-main-desc" data-aos="fade-up" data-aos-delay="200">
-                        We build custom learning platforms, plugins, SQL and Python coding labs, AI study assistants, dashboards, integrations, and cloud deployments. Our experience includes solutions for Moodle™ LMS and LearnDash.
+                        We build and improve Moodle, IOMAD and LearnDash platforms with custom plugins, integrations, SQL and Python coding labs, and AI study assistants.
                     </p>
 
                     <!-- CTA Buttons -->
@@ -316,8 +316,8 @@ require_once 'includes/header.php';
                         <a href="<?php echo base_url('contact.php'); ?>" class="cta-primary">
                             <i class="fas fa-comments"></i> Discuss Your LMS Project
                         </a>
-                        <a href="<?php echo base_url('what-we-do.php'); ?>" class="cta-secondary">
-                            <i class="fas fa-layer-group"></i> Explore LMS Solutions
+                        <a href="<?php echo base_url('case-studies.php'); ?>" class="cta-secondary">
+                            <i class="fas fa-folder-open" aria-hidden="true"></i> View LMS Case Studies
                         </a>
                     </div>
 
@@ -604,13 +604,14 @@ require_once 'includes/header.php';
     }
 
     .floating-glass-card.card-top {
-        top: 15%;
-        right: -15%;
+        top: 2%;
+        /* Keep the callout inside the hero's padded 1200px container at narrower desktop widths. */
+        right: max(-15%, calc((min(100vw, 1200px) - 100vw) / 2 - 12px));
         animation-delay: 0s;
     }
 
     .floating-glass-card.card-bottom {
-        bottom: 15%;
+        bottom: 2%;
         left: -15%;
         animation-delay: 4s;
     }
@@ -815,6 +816,71 @@ require_once 'includes/header.php';
         }
         .floating-glass-card .card-content h4 { font-size: 0.8rem; }
         .floating-glass-card .card-content p { font-size: 0.7rem; }
+    }
+
+    @media (max-width: 767px) {
+        #home {
+            padding: 6rem 0 2rem;
+        }
+
+        #home .hero-split {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.75rem;
+            padding: 0.75rem 0 1rem;
+        }
+
+        #home .hero-subtitle-tag {
+            max-width: 100%;
+            gap: 0.5rem;
+            padding: 0.5rem 0.8rem;
+            font-size: 0.8rem;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+
+        #home .tag-dot {
+            flex-shrink: 0;
+        }
+
+        #home .hero-main-title {
+            font-size: clamp(1.8rem, 7.5vw, 2.2rem);
+            line-height: 1.15;
+            margin-bottom: 0.8rem;
+        }
+
+        #home .hero-main-desc {
+            line-height: 1.55;
+            margin-bottom: 1.25rem;
+        }
+
+        #home .hero-cta-group {
+            width: 100%;
+            gap: 0.65rem;
+            margin-bottom: 1rem;
+        }
+
+        #home .hero-trust {
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        #home .hero-tech {
+            margin-top: 0;
+            padding-top: 0.75rem;
+        }
+
+        #home .hero-right-visual {
+            margin-top: 0;
+        }
+
+        #home .hero-stats-numbers-container {
+            margin-top: 1.5rem;
+            padding: 1.25rem 0 3rem;
+        }
+
+        #home .hero-wave {
+            height: 40px;
+        }
     }
 
     @media (max-width: 480px) {
