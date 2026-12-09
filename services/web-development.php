@@ -75,7 +75,7 @@ require_once __DIR__ . '/../includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div style="position:relative;">
-                        <img width="1376" height="768" src="<?php echo asset('images/about/web-ai.webp'); ?>" alt="Custom web application and website development" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Web+Development'">
+                        <img width="1376" height="768" src="<?php echo asset('images/about/web-ai.webp'); ?>" alt="Custom web application and website development" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Web+Development'" srcset="<?php echo asset('images/about/web-ai-480w.webp'); ?> 480w, <?php echo asset('images/about/web-ai-768w.webp'); ?> 768w, <?php echo asset('images/about/web-ai.webp'); ?> 1376w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                         <div class="exp-number-badge">
                             <div class="exp-number">150+</div>
                             <div class="exp-label">Projects Delivered</div>

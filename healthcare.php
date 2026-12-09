@@ -37,9 +37,9 @@ require_once 'includes/header.php';
                     </div>
                     <h2 class="h2-mb">Transforming Healthcare Through <span class="gradient-text">Technology Innovation</span></h2>
                     <p class="text-secondary mb-1rem">We understand the unique challenges of the healthcare industry - from regulatory compliance to patient care optimization. Our solutions help healthcare organizations improve outcomes, reduce costs, and enhance patient experiences.</p>
-                    <p class="text-secondary mb-1-5rem">With deep expertise in healthcare IT, we build healthcare solutions that integrate with existing systems while preparing organizations for the future of digital health.</p>
+                    <p class="text-secondary mb-1-5rem">With deep expertise in healthcare IT, we develop software solutions that integrate with existing clinical systems and help healthcare organizations prepare for the future of digital health.</p>
                     <ul class="check-list">
-                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Patient Data Security</strong> - Encryption, access controls, and audit trails</span></li>
+                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Patient Data Privacy &amp; Security</strong> - Encryption, access controls, and audit trails</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>EHR/EMR Integration</strong> - Seamless connectivity with existing systems</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Telemedicine Platforms</strong> - Remote care and virtual consultations</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Healthcare Analytics</strong> - Data-driven insights for better decisions</span></li>
@@ -50,7 +50,7 @@ require_once 'includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div style="position:relative;">
-                        <img width="1200" height="800" src="<?php echo asset('images/Industries-We-Serve/Healthcare.webp'); ?>" alt="Healthcare LMS for medical training and CME courses" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Healthcare+IT'">
+                        <img width="1200" height="800" src="<?php echo asset('images/Industries-We-Serve/Healthcare.webp'); ?>" alt="Healthcare LMS for medical training and CME courses" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Healthcare+IT'" srcset="<?php echo asset('images/Industries-We-Serve/Healthcare-480w.webp'); ?> 480w, <?php echo asset('images/Industries-We-Serve/Healthcare-768w.webp'); ?> 768w, <?php echo asset('images/Industries-We-Serve/Healthcare.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                         <div class="exp-number-badge">
                             <div class="exp-number">200+</div>
                             <div class="exp-label">Healthcare Projects</div>

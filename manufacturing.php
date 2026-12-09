@@ -50,7 +50,7 @@ require_once 'includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div style="position:relative;">
-                        <img width="1200" height="800" src="<?php echo asset('images/Industries-We-Serve/Manufacturing.webp'); ?>" alt="Manufacturing workforce training LMS and factory software" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/8b5cf6/ffffff?text=Manufacturing+IT'">
+                        <img width="1200" height="800" src="<?php echo asset('images/Industries-We-Serve/Manufacturing.webp'); ?>" alt="Manufacturing workforce training LMS and factory software" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/8b5cf6/ffffff?text=Manufacturing+IT'" srcset="<?php echo asset('images/Industries-We-Serve/Manufacturing-480w.webp'); ?> 480w, <?php echo asset('images/Industries-We-Serve/Manufacturing-768w.webp'); ?> 768w, <?php echo asset('images/Industries-We-Serve/Manufacturing.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                         <div class="exp-number-badge">
                             <div class="exp-number">120+</div>
                             <div class="exp-label">Manufacturing Projects</div>

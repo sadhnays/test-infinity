@@ -70,7 +70,7 @@ require_once __DIR__ . '/../includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="1600" height="1013" src="<?php echo asset('images/digital-marketing.webp'); ?>" alt="SEO and digital marketing for e-learning businesses" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Digital+Marketing'">
+                    <img width="1600" height="1013" src="<?php echo asset('images/digital-marketing.webp'); ?>" alt="SEO and digital marketing for e-learning businesses" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Digital+Marketing'" srcset="<?php echo asset('images/digital-marketing-480w.webp'); ?> 480w, <?php echo asset('images/digital-marketing-768w.webp'); ?> 768w, <?php echo asset('images/digital-marketing.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">3x</div>
                         <div class="exp-label">Average ROI</div>

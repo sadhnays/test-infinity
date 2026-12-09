@@ -328,7 +328,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div class="img-wrapper">
-                        <img width="800" height="800" src="<?php echo asset('images/about/what_we_do_lms.webp'); ?>" alt="Infinity SoftHub Moodle IT Development Workspace Design" class="img-rounded" loading="lazy">
+                        <img width="800" height="800" src="<?php echo asset('images/about/what_we_do_lms.webp'); ?>" alt="Developer working with a digital learning platform and code editor" class="img-rounded" loading="lazy" srcset="<?php echo asset('images/about/what_we_do_lms-480w.webp'); ?> 480w, <?php echo asset('images/about/what_we_do_lms-768w.webp'); ?> 768w, <?php echo asset('images/about/what_we_do_lms.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     </div>
                 </div>
             </div>
@@ -362,7 +362,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <div class="anim-fade-right" data-aos="fade-right">
                     <div class="img-wrapper">
-                        <img width="700" height="700" src="<?php echo asset('images/about/what_we_do_ai.webp'); ?>" alt="Infinity SoftHub AI Cloud Automation Network Layout" class="img-rounded" loading="lazy">
+                        <img width="700" height="700" src="<?php echo asset('images/about/what_we_do_ai.webp'); ?>" alt="Illustration of a connected cloud and AI network" class="img-rounded" loading="lazy" srcset="<?php echo asset('images/about/what_we_do_ai-480w.webp'); ?> 480w, <?php echo asset('images/about/what_we_do_ai.webp'); ?> 700w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     </div>
                 </div>
             </div>

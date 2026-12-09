@@ -70,7 +70,7 @@ require_once __DIR__ . '/../includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="1600" height="912" src="<?php echo asset('images/about/ui-ux.webp'); ?>" alt="UI/UX design for LMS dashboards and web apps" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=UI+UX+Design'">
+                    <img width="1600" height="912" src="<?php echo asset('images/about/ui-ux.webp'); ?>" alt="UI/UX design for LMS dashboards and web apps" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=UI+UX+Design'" srcset="<?php echo asset('images/about/ui-ux-480w.webp'); ?> 480w, <?php echo asset('images/about/ui-ux-768w.webp'); ?> 768w, <?php echo asset('images/about/ui-ux.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">98%</div>
                         <div class="exp-label">Client Satisfaction</div>

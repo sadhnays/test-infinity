@@ -213,7 +213,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="640" src="<?php echo asset('images/industry/education-opt.webp'); ?>" alt="Moodle LMS for schools, colleges and e-learning providers" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Education'">
+                    <img width="800" height="640" src="<?php echo asset('images/industry/education-opt.webp'); ?>" alt="Moodle LMS for schools, colleges and e-learning providers" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Education'" srcset="<?php echo asset('images/industry/education-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/education-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/education-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">15K+</div>
                         <div class="exp-label">Active Learners</div>
@@ -331,7 +331,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="533" src="<?php echo asset('images/industry/manufacturing-opt.webp'); ?>" alt="Manufacturing workforce training LMS" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Manufacturing'">
+                    <img width="800" height="533" src="<?php echo asset('images/industry/manufacturing-opt.webp'); ?>" alt="Manufacturing workforce training LMS" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Manufacturing'" srcset="<?php echo asset('images/industry/manufacturing-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/manufacturing-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/manufacturing-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">25%</div>
                         <div class="exp-label">Throughput Increase</div>
@@ -372,7 +372,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="533" src="<?php echo asset('images/industry/finance-opt.webp'); ?>" alt="Compliance training LMS for banking and finance" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Finance'">
+                    <img width="800" height="533" src="<?php echo asset('images/industry/finance-opt.webp'); ?>" alt="Compliance training LMS for banking and finance" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Finance'" srcset="<?php echo asset('images/industry/finance-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/finance-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/finance-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">99.9%</div>
                         <div class="exp-label">Uptime & Security</div>
@@ -413,7 +413,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="800" src="<?php echo asset('images/industry/retail-opt.webp'); ?>" alt="Retail staff training LMS" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Retail'">
+                    <img width="800" height="800" src="<?php echo asset('images/industry/retail-opt.webp'); ?>" alt="Retail staff training LMS" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Retail'" srcset="<?php echo asset('images/industry/retail-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/retail-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/retail-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">40%</div>
                         <div class="exp-label">Conversion Boost</div>
@@ -454,7 +454,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="640" src="<?php echo asset('images/industry/logistics-opt.webp'); ?>" alt="Logistics driver and staff training LMS" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Logistics'">
+                    <img width="800" height="640" src="<?php echo asset('images/industry/logistics-opt.webp'); ?>" alt="Logistics driver and staff training LMS" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Logistics'" srcset="<?php echo asset('images/industry/logistics-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/logistics-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/logistics-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">30%</div>
                         <div class="exp-label">Route Efficiency</div>
@@ -495,7 +495,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="533" src="<?php echo asset('images/industry/automotive-opt.webp'); ?>" alt="Automotive dealer and technician training LMS" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Automotive'">
+                    <img width="800" height="533" src="<?php echo asset('images/industry/automotive-opt.webp'); ?>" alt="Automotive dealer and technician training LMS" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Automotive'" srcset="<?php echo asset('images/industry/automotive-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/automotive-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">90%</div>
                         <div class="exp-label">Effort Reduced</div>
@@ -531,7 +531,7 @@ require_once 'includes/header.php';
             </div>
             <div class="anim-fade-left" data-aos="fade-left">
                 <div style="position:relative;">
-                    <img width="800" height="533" src="<?php echo asset('images/industry/government-opt.webp'); ?>" alt="LMS for government and NGO training programs" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Government'">
+                    <img width="800" height="533" src="<?php echo asset('images/industry/government-opt.webp'); ?>" alt="LMS for government and NGO training programs" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Government'" srcset="<?php echo asset('images/industry/government-opt-480w.webp'); ?> 480w, <?php echo asset('images/industry/government-opt-768w.webp'); ?> 768w, <?php echo asset('images/industry/government-opt.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
                         <div class="exp-number">100%</div>
                         <div class="exp-label">Data Encryption</div>

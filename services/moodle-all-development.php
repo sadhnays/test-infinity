@@ -91,7 +91,7 @@ require_once '../includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div style="position:relative;">
-                        <img width="1600" height="912" src="<?php echo asset('images/about/moodle-lms-development.webp'); ?>" alt="Moodle development company building a custom LMS platform" class="img-rounded" loading="lazy" width="1600" height="912">
+                        <img width="1600" height="912" src="<?php echo asset('images/about/moodle-lms-development.webp'); ?>" alt="Moodle development company building a custom LMS platform" class="img-rounded" loading="lazy" srcset="<?php echo asset('images/about/moodle-lms-development-480w.webp'); ?> 480w, <?php echo asset('images/about/moodle-lms-development-768w.webp'); ?> 768w, <?php echo asset('images/about/moodle-lms-development.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                         <div class="exp-number-badge">
                             <div class="exp-number">6+</div>
                             <div class="exp-label">Years with Moodle</div>

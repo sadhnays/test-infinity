@@ -73,7 +73,7 @@ require_once __DIR__ . '/../includes/header.php';
                 </div>
             </div>
             <div class="anim-fade-left">
-                <img width="800" height="457" src="<?php echo asset('images/about/hosting-migration.webp'); ?>" alt="Moodle hosting, upgrade and LMS migration services" style="width:100%; border-radius:var(--radius-xl);" loading="lazy" onerror="this.src='https://via.placeholder.com/600x500/0066ff/ffffff?text=Hosting+Migration'">
+                <img width="800" height="457" src="<?php echo asset('images/about/hosting-migration.webp'); ?>" alt="Moodle hosting, upgrade and LMS migration services" style="width:100%; border-radius:var(--radius-xl);" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x500/0066ff/ffffff?text=Hosting+Migration'" srcset="<?php echo asset('images/about/hosting-migration-480w.webp'); ?> 480w, <?php echo asset('images/about/hosting-migration-768w.webp'); ?> 768w, <?php echo asset('images/about/hosting-migration.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
             </div>
         </div>
     </div>

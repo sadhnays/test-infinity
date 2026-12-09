@@ -43,7 +43,7 @@ require_once 'includes/header.php';
                             <div class="expertise__item">
                                 <a href="#section1" class="anchorLink">
                                     <div class="expertise__card">
-                                        <img class="card__icon" src="<?php echo asset('images/custom-software.svg'); ?>" alt="Custom software and SaaS product development" loading="lazy">
+                                        <img class="card__icon" src="<?php echo asset('images/custom-software.svg'); ?>" alt="Custom software and SaaS product development" loading="lazy" width="600" height="500" style="width:100%; aspect-ratio:auto;">
                                         <h3>Custom Software Development</h3>
                                         <div class="expertise__description text-muted">
                                         Infinity SoftHub   aims to adapt quickly to market competition, minimize development time, and handle multiple platforms.
@@ -134,7 +134,7 @@ require_once 'includes/header.php';
                             <p class="pt-4"><a href="<?php echo base_url('contact.php'); ?>" class="downloadLink">Contact us</a> for more information.</p>
                         </div>
                     </div>
-                    <div class="col-lg-6 right-side"><img width="1200" height="1200" src="<?php echo asset('images/mobility.webp'); ?>" class="objectFit aos-init" data-aos="fade-right" data-aos-delay="100" alt="Mobile app solutions for businesses" loading="lazy"></div>
+                    <div class="col-lg-6 right-side"><img width="1200" height="1200" src="<?php echo asset('images/mobility.webp'); ?>" class="objectFit aos-init" data-aos="fade-right" data-aos-delay="100" alt="Mobile app solutions for businesses" loading="lazy" srcset="<?php echo asset('images/mobility-480w.webp'); ?> 480w, <?php echo asset('images/mobility-768w.webp'); ?> 768w, <?php echo asset('images/mobility.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px"></div>
                 </div>
             </div>
         </div>
@@ -148,7 +148,7 @@ require_once 'includes/header.php';
         <div class="content-wrapper-container" id="section3">
             <div class="container-fluid pl-0 pr-0">
                 <div class="row no-gutters vh-center">
-                    <div class="col-lg-6 left-side"><img width="1200" height="1177" src="<?php echo asset('images/startup.webp'); ?>" class="objectFit aos-init" data-aos="fade-left" data-aos-delay="100" alt="MVP and startup product development" loading="lazy"></div>
+                    <div class="col-lg-6 left-side"><img width="1200" height="1177" src="<?php echo asset('images/startup.webp'); ?>" class="objectFit aos-init" data-aos="fade-left" data-aos-delay="100" alt="MVP and startup product development" loading="lazy" srcset="<?php echo asset('images/startup-480w.webp'); ?> 480w, <?php echo asset('images/startup-768w.webp'); ?> 768w, <?php echo asset('images/startup.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px"></div>
                     <div class="col-lg-6">
                         <div class="right-section aos-init" data-aos="fade-right" data-aos-delay="100">
                             <h3>Start-up Solution</h3>

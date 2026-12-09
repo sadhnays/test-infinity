@@ -75,7 +75,7 @@ require_once __DIR__ . '/../includes/header.php';
                 </div>
                 <div class="anim-fade-left" data-aos="fade-left">
                     <div style="position:relative;">
-                        <img width="1600" height="1068" src="<?php echo asset('images/about/Mobile-app2.webp'); ?>" alt="iOS and Android mobile app development including LMS apps" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Mobile+Apps'">
+                        <img width="1600" height="1068" src="<?php echo asset('images/about/Mobile-app2.webp'); ?>" alt="iOS and Android mobile app development including LMS apps" class="img-rounded" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x400/0066ff/ffffff?text=Mobile+Apps'" srcset="<?php echo asset('images/about/Mobile-app2-480w.webp'); ?> 480w, <?php echo asset('images/about/Mobile-app2-768w.webp'); ?> 768w, <?php echo asset('images/about/Mobile-app2.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                         <div class="exp-number-badge">
                             <div class="exp-number">50+</div>
                             <div class="exp-label">Apps Delivered</div>

@@ -346,7 +346,7 @@ require_once 'includes/header.php';
                 <div class="hero-right-visual" data-aos="fade-left" data-aos-delay="200">
                     <div class="visual-glow"></div>
                     <div class="visual-image-wrapper">
-                        <img width="1024" height="1024" src="<?php echo asset('images/hero_tech_visual.webp'); ?>" srcset="<?php echo asset('images/hero_tech_visual-480w.webp'); ?> 480w, <?php echo asset('images/hero_tech_visual-768w.webp'); ?> 768w, <?php echo asset('images/hero_tech_visual.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 520px" alt="Custom Moodle LMS and AI learning platform development" class="hero-premium-image" width="1024" height="1024" fetchpriority="high" decoding="async">
+                        <img width="1024" height="1024" src="<?php echo asset('images/hero_tech_visual.webp'); ?>" srcset="<?php echo asset('images/hero_tech_visual-480w.webp'); ?> 480w, <?php echo asset('images/hero_tech_visual-768w.webp'); ?> 768w, <?php echo asset('images/hero_tech_visual.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 520px" alt="Illustration of connected learning, cloud, and software tools" class="hero-premium-image" fetchpriority="high" decoding="async">
                     </div>
                     <!-- Floating glassmorphic cards -->
                     <div class="floating-glass-card card-top">
@@ -1342,7 +1342,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/moodle-all-development.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up">
                         <div class="service-image-wrapper">
-                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_moodle.webp'); ?>" srcset="<?php echo asset('images/about/service_moodle-640w.webp'); ?> 640w, <?php echo asset('images/about/service_moodle.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS Development and Platform Setup" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_moodle.webp'); ?>" srcset="<?php echo asset('images/about/service_moodle-480w.webp'); ?> 480w, <?php echo asset('images/about/service_moodle-640w.webp'); ?> 640w, <?php echo asset('images/about/service_moodle-768w.webp'); ?> 768w, <?php echo asset('images/about/service_moodle.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS Development and Platform Setup" class="service-image" loading="lazy">
                             <div class="service-badge">Core Specialty</div>
                         </div>
                         <div class="service-card-content">
@@ -1359,7 +1359,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/web-development.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="100">
                         <div class="service-image-wrapper">
-                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_web.webp'); ?>" alt="Custom Enterprise Web Development and Systems Integration" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_web.webp'); ?>" alt="Custom Enterprise Web Development and Systems Integration" class="service-image" loading="lazy">
                         </div>
                         <div class="service-card-content">
                             <div class="service-icon-box">
@@ -1375,7 +1375,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/mobile-app-development.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="200">
                         <div class="service-image-wrapper">
-                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_mobile.webp'); ?>" alt="Native and Hybrid Mobile App Development" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_mobile.webp'); ?>" alt="Native and Hybrid Mobile App Development" class="service-image" loading="lazy">
                         </div>
                         <div class="service-card-content">
                             <div class="service-icon-box">
@@ -1391,7 +1391,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/ai-ml-integration.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="300">
                         <div class="service-image-wrapper">
-                            <img width="800" height="800" src="<?php echo asset('images/about/service_ai.webp'); ?>" alt="Intelligent Artificial Intelligence and Machine Learning Models" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="800" height="800" src="<?php echo asset('images/about/service_ai.webp'); ?>" alt="Intelligent Artificial Intelligence and Machine Learning Models" class="service-image" loading="lazy">
                         </div>
                         <div class="service-card-content">
                             <div class="service-icon-box">
@@ -1407,7 +1407,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/cloud-solutions.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="400">
                         <div class="service-image-wrapper">
-                            <img width="800" height="800" src="<?php echo asset('images/about/service_cloud.webp'); ?>" alt="Cloud Server Deployments and DevOps Architecture" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="800" height="800" src="<?php echo asset('images/about/service_cloud.webp'); ?>" alt="Cloud Server Deployments and DevOps Architecture" class="service-image" loading="lazy">
                         </div>
                         <div class="service-card-content">
                             <div class="service-icon-box">
@@ -1423,7 +1423,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/ui-ux-design.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="500">
                         <div class="service-image-wrapper">
-                            <img width="800" height="800" src="<?php echo asset('images/about/service_uiux.webp'); ?>" alt="UI UX Wireframing and Prototyping Systems" class="service-image" loading="lazy" width="400" height="300">
+                            <img width="800" height="800" src="<?php echo asset('images/about/service_uiux.webp'); ?>" alt="UI UX Wireframing and Prototyping Systems" class="service-image" loading="lazy">
                         </div>
                         <div class="service-card-content">
                             <div class="service-icon-box">
@@ -1536,7 +1536,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('education.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="400">
                         <div class="service-image-wrapper">
-                            <img width="1200" height="960" src="<?php echo asset('images/Industries-We-Serve/Education.webp'); ?>" srcset="<?php echo asset('images/Industries-We-Serve/Education-640w.webp'); ?> 640w, <?php echo asset('images/Industries-We-Serve/Education-900w.webp'); ?> 900w, <?php echo asset('images/Industries-We-Serve/Education.webp'); ?> 1200w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS for schools and universities" class="service-image" loading="lazy" width="1200" height="960">
+                            <img width="1200" height="960" src="<?php echo asset('images/Industries-We-Serve/Education.webp'); ?>" srcset="<?php echo asset('images/Industries-We-Serve/Education-480w.webp'); ?> 480w, <?php echo asset('images/Industries-We-Serve/Education-640w.webp'); ?> 640w, <?php echo asset('images/Industries-We-Serve/Education-768w.webp'); ?> 768w, <?php echo asset('images/Industries-We-Serve/Education-900w.webp'); ?> 900w, <?php echo asset('images/Industries-We-Serve/Education.webp'); ?> 1200w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS for schools and universities" class="service-image" loading="lazy">
                             <div class="service-badge">Key Focus</div>
                         </div>
                         <div class="service-card-content">
@@ -1877,7 +1877,7 @@ require_once 'includes/header.php';
             <div class="upwork-trust-card" id="upwork-trust" data-aos="fade-up" data-aos-delay="100">
                 <div class="upwork-trust-brand">
                     <div class="upwork-brand-lockup" aria-label="Upwork">
-                        <img src="<?php echo asset('images/upwork-logo.svg'); ?>" alt="Upwork logo" width="42" height="42">
+                        <img src="<?php echo asset('images/upwork-logo.svg'); ?>" alt="Upwork logo" width="42" height="42" loading="lazy">
                         <span>upwork</span>
                     </div>
                     <span class="upwork-top-rated">
@@ -1943,41 +1943,41 @@ require_once 'includes/header.php';
                 <div class="logo-marquee-track">
                     <!-- First set -->
                     <div class="marquee-logo-item">
-                        <img width="96" height="44" src="<?php echo asset('images/clients/logo.webp'); ?>" alt="Snak Consultancy (S.N.A.K) client logo" loading="lazy" width="160" height="60">
+                        <img width="96" height="44" src="<?php echo asset('images/clients/logo.webp'); ?>" alt="Snak Consultancy (S.N.A.K) client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="DataSoSi client logo" loading="lazy" width="160" height="60">
+                        <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="DataSoSi client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="Cherish Club client logo" loading="lazy" width="160" height="60">
+                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="Cherish Club client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="Hidaya Academy client logo" loading="lazy" width="160" height="60">
+                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="Hidaya Academy client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="Xtra Dog Academy client logo" loading="lazy" width="160" height="60">
+                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="Xtra Dog Academy client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="Growth Source client logo" loading="lazy" width="160" height="60">
+                        <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="Growth Source client logo" loading="lazy">
                     </div>
                     <!-- Duplicate set for seamless loop -->
                     <div class="marquee-logo-item">
-                        <img width="96" height="44" src="<?php echo asset('images/clients/logo.webp'); ?>" alt="Snak Consultancy (S.N.A.K) client logo" loading="lazy" width="160" height="60">
+                        <img width="96" height="44" src="<?php echo asset('images/clients/logo.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="DataSoSi client logo" loading="lazy" width="160" height="60">
+                        <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="Cherish Club client logo" loading="lazy" width="160" height="60">
+                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="Hidaya Academy client logo" loading="lazy" width="160" height="60">
+                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="Xtra Dog Academy client logo" loading="lazy" width="160" height="60">
+                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="Growth Source client logo" loading="lazy" width="160" height="60">
+                        <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="" loading="lazy">
                     </div>
                 </div>
             </div>

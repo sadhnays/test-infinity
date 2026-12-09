@@ -146,7 +146,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         <div class="tech-grid stagger" style="margin-top:3rem;">
             <div class="tech-logo" data-aos="zoom-in">
-                <img src="<?php echo asset('images/technology-stack/moodle.svg'); ?>" alt="Moodle LMS logo" loading="lazy" onerror="this.style.display='none'">
+                <img src="<?php echo asset('images/technology-stack/moodle.svg'); ?>" alt="Moodle LMS logo" loading="lazy" onerror="this.style.display='none'" width="150" height="150" style="width:auto;">
             </div>
             <div class="tech-logo" data-aos="zoom-in">
                 <span class="tech-logo-label"><i class="fas fa-layer-group" aria-hidden="true"></i>Canvas LMS</span>

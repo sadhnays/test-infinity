@@ -71,7 +71,7 @@ require_once __DIR__ . '/../includes/header.php';
                 </div>
             </div>
             <div class="anim-fade-left">
-                <img width="1600" height="1068" src="<?php echo asset('images/about/security-solutions.webp'); ?>" alt="LMS security, SSL and data protection services" style="width:100%; border-radius:var(--radius-xl);" loading="lazy" onerror="this.src='https://via.placeholder.com/600x500/0066ff/ffffff?text=Security+Solutions'">
+                <img width="1600" height="1068" src="<?php echo asset('images/about/security-solutions.webp'); ?>" alt="LMS security, SSL and data protection services" style="width:100%; border-radius:var(--radius-xl);" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x500/0066ff/ffffff?text=Security+Solutions'" srcset="<?php echo asset('images/about/security-solutions-480w.webp'); ?> 480w, <?php echo asset('images/about/security-solutions-768w.webp'); ?> 768w, <?php echo asset('images/about/security-solutions.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
             </div>
         </div>
     </div>
