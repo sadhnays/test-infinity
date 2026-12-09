@@ -5,19 +5,36 @@ function send_chatbot_telegram_alert(?string $leadId, bool $emailSent): void
 {
     $url = getenv('INFINITY_HERMES_LEAD_WEBHOOK_URL');
     $secret = getenv('INFINITY_HERMES_LEAD_WEBHOOK_SECRET');
+    $queueDirectory = null;
 
-    // Shared hosting can keep credentials beside the document root, with mode 0600.
+    // Shared hosting can keep alert configuration beside the document root, with mode 0600.
     if (!$url && !$secret) {
-        $configPath = dirname(__DIR__, 2) . '/.infinity-hermes-leads.json';
+        $privateDirectory = dirname(__DIR__, 2);
+        $configPath = $privateDirectory . '/.infinity-hermes-leads.json';
         $permissions = @fileperms($configPath);
-        if (is_int($permissions) && ($permissions & 0077) === 0 && is_readable($configPath)) {
+        if (is_int($permissions) && ($permissions & 0077) === 0 && is_file($configPath) && !is_link($configPath) && is_readable($configPath)) {
             $config = json_decode(file_get_contents($configPath), true);
             $url = $config['url'] ?? '';
             $secret = $config['secret'] ?? '';
+            if (($config['transport'] ?? null) === 'ssh_queue') {
+                $queueDirectory = $privateDirectory . '/.infinity-hermes-queue';
+            }
         }
     }
 
-    if (!is_string($url) || $url === '' || !is_string($secret) || $secret === '') {
+    if ($queueDirectory === null && (!is_string($url) || $url === '' || !is_string($secret) || $secret === '')) {
+        return;
+    }
+
+    $reference = $leadId ?? 'email-' . bin2hex(random_bytes(8));
+    $payload = json_encode([
+        'event_type' => 'chatbot.lead.created',
+        'lead_reference' => $reference,
+        'email_status' => $emailSent ? 'accepted' : 'unavailable',
+    ], JSON_THROW_ON_ERROR);
+
+    if ($queueDirectory !== null) {
+        queue_chatbot_telegram_alert($queueDirectory, $payload);
         return;
     }
 
@@ -34,12 +51,6 @@ function send_chatbot_telegram_alert(?string $leadId, bool $emailSent): void
         fastcgi_finish_request();
     }
 
-    $reference = $leadId ?? 'email-' . bin2hex(random_bytes(8));
-    $payload = json_encode([
-        'event_type' => 'chatbot.lead.created',
-        'lead_reference' => $reference,
-        'email_status' => $emailSent ? 'accepted' : 'unavailable',
-    ], JSON_THROW_ON_ERROR);
     $timestamp = (string) time();
     $signature = hash_hmac('sha256', $timestamp . '.' . $payload, $secret);
 
@@ -68,5 +79,32 @@ function send_chatbot_telegram_alert(?string $leadId, bool $emailSent): void
     $delivery = is_string($response) ? json_decode($response, true) : null;
     if ($statusCode !== 200 || !in_array($delivery['status'] ?? null, ['delivered', 'duplicate'], true)) {
         error_log('Hermes lead alert delivery was not confirmed.');
+    }
+}
+
+function queue_chatbot_telegram_alert(string $directory, string $payload): void
+{
+    $permissions = @fileperms($directory);
+    if (!is_int($permissions) || ($permissions & 0777) !== 0700 || !is_dir($directory) || is_link($directory)) {
+        throw new RuntimeException('Hermes lead queue directory is unavailable.');
+    }
+
+    $destination = $directory . '/' . bin2hex(random_bytes(16)) . '.json';
+    $temporary = @tempnam($directory, '.pending-');
+    if ($temporary === false) {
+        throw new RuntimeException('Could not create a Hermes lead queue entry.');
+    }
+
+    try {
+        if (dirname($temporary) !== $directory
+            || @file_put_contents($temporary, $payload) !== strlen($payload)
+            || !@rename($temporary, $destination)
+        ) {
+            throw new RuntimeException('Could not write a Hermes lead queue entry.');
+        }
+    } finally {
+        if (is_file($temporary)) {
+            @unlink($temporary);
+        }
     }
 }
