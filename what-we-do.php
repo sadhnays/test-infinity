@@ -2,7 +2,6 @@
 // what-we-do.php
 $pageTitle = "Our Services | LMS, AI & Software | Infinity SoftHub";
 $pageDescription = 'Explore Moodle architecture, corporate LMS development, AI automation and custom software engineering, including our technology stack and project delivery.';
-$pageKeywords = 'IT services, custom software, LMS development, AI integration, web development, mobile apps, DevOps cloud';
 $activePage = 'what-we-do';
 $pageModified = '2026-10-18';
 

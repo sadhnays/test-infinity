@@ -2,7 +2,6 @@
 // index.php - Homepage
 $pageTitle = "Moodle & Custom LMS Development Agency | Infinity SoftHub";
 $pageDescription = "Founder-led Moodle and custom LMS development agency in India. Plugins, themes, IOMAD, SQL labs, AI assistants and hosting. Remote delivery worldwide.";
-$pageKeywords = "custom LMS development, corporate training platform, virtual classroom software, SCORM compliant LMS, LearnDash developer, SQL coding lab, AI learning assistant, employee onboarding portal";
 $activePage = 'home';
 
 // Homepage FAQ: one source for the visible FAQ section and the FAQPage schema

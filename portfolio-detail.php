@@ -1,6 +1,5 @@
 <?php
 // portfolio-detail.php
-$pageKeywords = "portfolio detail, project case study, project details";
 $activePage = 'portfolio';
 
 require_once 'includes/functions.php';

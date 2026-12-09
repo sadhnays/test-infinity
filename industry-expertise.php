@@ -2,7 +2,6 @@
 // industry-expertise.php
 $pageTitle = "Industries We Serve | LMS & Software | Infinity SoftHub";
 $pageDescription = "Explore LMS, e-learning and custom software for education, healthcare, finance, retail, manufacturing, logistics and automotive teams across industries.";
-$pageKeywords = "Industry Expertise, Healthcare, Finance, Retail, Manufacturing, Education, Logistics, IT solutions";
 $activePage = 'industries';
 
 $pageSchema = '{

@@ -2,10 +2,10 @@
 // about.php
 $pageTitle = "About Infinity SoftHub | Moodle LMS & Software Engineering";
 $pageDescription = "Meet the Faridabad team behind Infinity SoftHub Technologies. Explore our custom Moodle platforms, coding labs, learning assistants and software projects.";
-$pageKeywords = "about Infinity SoftHub, Moodle specialist, LMS development, custom Moodle plugins, SQL coding playgrounds, Python coding labs, full-stack software development";
 $activePage = 'about';
 $pageType = 'AboutPage';
 $pageModified = '2026-10-17';
+$ogImageAlt = 'Infinity SoftHub Technologies — founder-led LMS development team in Faridabad';
 
 require_once 'includes/header.php';
 ?>

@@ -2,7 +2,6 @@
 // services/moodle-lms-development-canada.php
 $pageTitle = "Moodle Developer Canada | Custom LMS | Infinity SoftHub";
 $pageDescription = "Develop Moodle for Canadian colleges and companies. Explore custom plugins, English and French layouts, single sign-on, IOMAD and cloud hosting in Canada.";
-$pageKeywords = "Moodle developer Canada, Moodle development company Canada, bilingual Moodle, French Moodle, Moodle upgrade Canada, IOMAD Canada, Moodle hosting Canada";
 $activePage = 'services';
 
 require_once '../includes/functions.php';

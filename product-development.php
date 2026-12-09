@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Custom Software & Product Development | Infinity SoftHub";
 $pageDescription = "Explore software product development for startups and enterprises, with MVPs, web and mobile apps, SaaS platforms, cloud architecture and app integrations.";
-$pageKeywords = "Product Development approach, Custom Software development, Mobility Solution, Start-up Solution, Product Development";
 $activePage = "product-development";
 $seoServiceName = 'Custom Software and Product Development';
 require_once 'includes/header.php';

@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Web Development Services | Infinity SoftHub";
 $pageDescription = "Explore web development for custom content management, e-commerce, enterprise platforms and AI-enabled applications, including the build process and tools.";
-$pageKeywords = "web development, custom web applications, CMS development, eCommerce solutions, responsive design, enterprise web development";
 $activePage = 'services';
 $pageModified = '2026-10-18';
 

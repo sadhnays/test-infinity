@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Mobile App Development | iOS & Android | Infinity SoftHub";
 $pageDescription = "Build learning and business apps for iOS and Android with native or cross-platform development, LMS integration and offline access for mobile learners.";
-$pageKeywords = "mobile app development, iOS app, Android app, React Native, cross-platform apps, Flutter";
 $activePage = 'services';
 $pageModified = '2026-10-18';
 

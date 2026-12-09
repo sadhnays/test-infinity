@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Manufacturing IT Solutions | Infinity SoftHub";
 $pageDescription = "Explore manufacturing software for smart factories, IoT integration, supply chain software, quality control and learning platforms for workforce training.";
-$pageKeywords = "manufacturing IT, Industry 4.0, smart factory, IoT, supply chain, quality control";
 $activePage = 'industries';
 $seoServiceName = 'Manufacturing IT Solutions';
 

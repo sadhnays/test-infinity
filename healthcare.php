@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Healthcare IT Solutions | Infinity SoftHub";
 $pageDescription = "Explore IT and training software for healthcare organizations, including telemedicine platforms, clinical analytics, medical LMS and patient data controls.";
-$pageKeywords = "healthcare IT, EHR EMR, telemedicine, medical software, healthcare analytics, healthcare data security";
 $activePage = 'industries';
 $seoServiceName = 'Healthcare IT Solutions';
 

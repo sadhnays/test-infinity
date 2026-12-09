@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Enterprise LMS & Corporate Training | Infinity SoftHub";
 $pageDescription = "Explore custom LMS platforms for staff onboarding, virtual classrooms, corporate training and online courses, with support for SCORM content and reports.";
-$pageKeywords = "enterprise LMS development, corporate training platform, custom learning management system, SCORM compliant LMS, employee onboarding software, staff training portal, virtual classroom software";
 $activePage = 'services';
 $pageModified = '2026-10-17';
 require_once __DIR__ . '/../includes/config.php';

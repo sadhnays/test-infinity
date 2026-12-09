@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "AI & ML LMS Integration Services | Infinity SoftHub";
 $pageDescription = "Add AI features to learning platforms with retrieval-based assistants, adaptive learning pathways, AI tutors and tools that generate quizzes from lessons.";
-$pageKeywords = "AI powered learning assistant, RAG course search, AI tutor integration, adaptive learning platform, AI automated quiz generator, intelligent tutoring system, OpenAI LangChain learning";
 $activePage = 'services';
 $pageModified = '2026-10-17';
 

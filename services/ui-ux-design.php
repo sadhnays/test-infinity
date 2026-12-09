@@ -1,7 +1,6 @@
 <?php
 $pageTitle = 'UI/UX Design Services | Infinity SoftHub Technologies';
 $pageDescription = 'Explore interface design for web and mobile apps, with user research, wireframes, interactive prototypes and testing in a user-centered design process.';
-$pageKeywords = 'UI UX design, user experience, user interface, web design, mobile app design, prototyping, Figma, Adobe XD, user research, AI design tools';
 $activePage = 'services';
 $pageModified = '2026-10-18';
 

@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Joomla Development Services | Infinity SoftHub";
 $pageDescription = "Build or modernize a Joomla website with custom extensions, templates and integrations, and plan CMS upgrades tested on staging before they go into use.";
-$pageKeywords = "Joomla development, Joomla website, Joomla customization, Joomla extensions, Joomla templates, CMS development";
 $activePage = 'services';
 $pageModified = '2026-10-18';
 require_once __DIR__ . '/../includes/config.php';

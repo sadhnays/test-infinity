@@ -1,7 +1,6 @@
 <?php
 $pageTitle = 'Contact Us | Moodle & LMS Development | Infinity SoftHub';
 $pageDescription = 'Contact Infinity SoftHub Technologies in Faridabad, India to discuss Moodle, IOMAD, LearnDash or a custom learning platform and share your project brief.';
-$pageKeywords = 'Contact Infinity SoftHub, Moodle developer contact, LMS development quote, hire Moodle developer';
 $activePage = 'contact';
 $pageType = 'ContactPage';
 

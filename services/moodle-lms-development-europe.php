@@ -3,7 +3,6 @@
 // Replaces the former thin Denmark, Netherlands, Norway, Poland, Spain and Sweden pages (301-redirected here).
 $pageTitle = "Moodle Developer Europe | Custom LMS | Infinity SoftHub";
 $pageDescription = "Moodle developers for European universities and training teams in Germany, France, Spain and beyond: plugins, upgrades, EU hosting and GDPR-aware setup.";
-$pageKeywords = "Moodle developer Europe, Moodle development Netherlands, Moodle developer Sweden, Moodle developer Denmark, Moodle developer Norway, Moodle Poland, Moodle Spain, Moodle developer Germany, Moodle France, GDPR LMS";
 $activePage = 'services';
 $pageModified = '2026-10-28';
 

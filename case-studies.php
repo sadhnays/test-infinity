@@ -2,7 +2,6 @@
 // case-studies.php
 $pageTitle = "Moodle & LMS Case Studies | Infinity SoftHub";
 $pageDescription = "Moodle and LMS case studies: a bilingual Moodle platform with iOS and Android apps, SQL coding labs, AI study assistants and automated grading workflows.";
-$pageKeywords = "Moodle case study, LMS case study, custom Moodle project, Moodle mobile app, coding lab Moodle, AI grading LMS";
 $activePage = 'case-studies';
 $pageType = 'CollectionPage';
 $pageModified = '2026-10-17';

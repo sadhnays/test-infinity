@@ -1,7 +1,6 @@
 <?php
 $pageTitle = 'Terms of Service | Infinity SoftHub Technologies';
 $pageDescription = "Review the terms for using Infinity SoftHub Technologies services, including intellectual property, limitations of liability and project engagement terms.";
-$pageKeywords = 'terms of service, terms and conditions';
 $activePage = 'terms';
 require_once 'includes/header.php';
 ?>

@@ -2,7 +2,6 @@
 // services/moodle-lms-development-singapore.php
 $pageTitle = "Moodle Developer Singapore | Custom LMS | Infinity SoftHub";
 $pageDescription = "Build and upgrade Moodle for Singapore schools and training providers with custom plugins, single sign-on, reporting and hosting options on AWS Singapore.";
-$pageKeywords = "Moodle developer Singapore, Moodle development company Singapore, Moodle for training providers Singapore, PDPA LMS, Moodle hosting Singapore";
 $activePage = 'services';
 
 require_once '../includes/functions.php';

@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "Mobile e-Learning & Responsive LMS | Infinity SoftHub";
 $pageDescription = "Design courses for phones and tablets with responsive LMS interfaces, offline access, microlearning, push notifications and progress sync across devices.";
-$pageKeywords = "mobile learning solutions, mobile-first eLearning development, responsive LMS, microlearning development, offline learning app";
 $activePage = 'services';
 $pageModified = '2026-10-17';
 require_once __DIR__ . '/../includes/config.php';

@@ -2,7 +2,6 @@
 // portfolio.php
 $pageTitle = "Portfolio | Infinity SoftHub - Our Work & Projects";
 $pageDescription = "Browse software projects across web, mobile, cloud, AI and learning platforms, and see the technologies Infinity SoftHub Technologies used to deliver them.";
-$pageKeywords = "portfolio, our work, digital transformation projects, web development portfolio, mobile app portfolio";
 $activePage = 'portfolio';
 $pageType = 'CollectionPage';
 

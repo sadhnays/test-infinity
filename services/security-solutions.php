@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "LMS Security Services & Hardening | Infinity SoftHub";
 $pageDescription = "Explore LMS security services for SSL setup, data protection, access management and proactive monitoring to keep your learning platform operating securely.";
-$pageKeywords = "LMS security, Moodle security, SSL implementation, data protection, GDPR compliance, security auditing";
 $activePage = 'services';
 $pageModified = '2026-10-17';
 require_once __DIR__ . '/../includes/config.php';

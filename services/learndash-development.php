@@ -1,7 +1,6 @@
 <?php
 $pageTitle = "LearnDash Development | WordPress LMS | Infinity SoftHub";
 $pageDescription = "Build a WordPress learning platform with LearnDash. Explore course setup, quizzes, certificates and the development process for your online course site.";
-$pageKeywords = "LearnDash development, LearnDash WordPress LMS, LearnDash course development, LearnDash customization, WordPress LMS";
 $activePage = 'services';
 $pageModified = '2026-10-17';
 require_once __DIR__ . '/../includes/config.php';

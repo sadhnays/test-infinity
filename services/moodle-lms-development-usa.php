@@ -2,7 +2,6 @@
 // services/moodle-lms-development-usa.php
 $pageTitle = "Moodle Developer USA | Custom LMS | Infinity SoftHub";
 $pageDescription = "Customize Moodle for US schools and companies with custom plugins, single sign-on, payments, branded mobile apps, upgrades and US cloud hosting options.";
-$pageKeywords = "Moodle developer USA, Moodle development company USA, custom Moodle plugins, Moodle SSO integration, Moodle mobile app, LearnDash developer USA";
 $activePage = 'services';
 
 require_once '../includes/functions.php';

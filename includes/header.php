@@ -1,6 +1,6 @@
 <?php
 // header.php - Contains head section, header, and navigation
-// Expected variables: $pageTitle, $pageDescription, $pageKeywords, $activePage
+// Expected variables: $pageTitle, $pageDescription, $activePage
 // Optional: $pageSchema (JSON-LD string), $canonicalPath, $ogImage, $robotsMeta,
 //           $pageType (schema.org WebPage subtype), $pageModified (Y-m-d),
 //           $seoServiceName (for a service page outside /services), $ogImageAlt
@@ -27,7 +27,6 @@ if (!function_exists('render_references')) {
 
 $pageTitle = $pageTitle ?? SITE_NAME;
 $pageDescription = $pageDescription ?? 'Founder-led custom LMS development, AI-powered learning tools, coding labs, integrations, and cloud deployment for organizations worldwide.';
-$pageKeywords = $pageKeywords ?? 'custom LMS development, Moodle development, AI learning assistant, LMS integration, e-learning development';
 $activePage = $activePage ?? '';
 $pageSchema = $pageSchema ?? null;
 $canonical = canonical_url($canonicalPath ?? null);
@@ -46,7 +45,10 @@ if (isset($ogImage)) {
     }
 }
 $ogImage = canonical_url($ogImagePath);
-$ogImageAlt = $ogImageAlt ?? 'Infinity SoftHub Technologies — custom LMS and AI-powered learning solutions';
+$ogImageTopic = trim(explode(' | ', $pageTitle, 2)[0]);
+$ogImageAlt = $ogImageAlt ?? ($ogImageTopic !== '' && $ogImageTopic !== SITE_NAME
+    ? 'Infinity SoftHub Technologies — ' . $ogImageTopic
+    : 'Infinity SoftHub Technologies — custom LMS and AI-powered learning solutions');
 $robotsMeta = $robotsMeta ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 $pageType = $pageType ?? 'WebPage';
 $pageModified = $pageModified ?? null;
@@ -184,7 +186,6 @@ $breadcrumbSchema = $indexable ? breadcrumb_schema($pageTitle, $canonical) : nul
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?php echo e($pageTitle); ?></title>
     <meta name="description" content="<?php echo e($pageDescription); ?>">
-    <meta name="keywords" content="<?php echo e($pageKeywords); ?>">
     <meta name="robots" content="<?php echo e($robotsMeta); ?>">
     <link rel="canonical" href="<?php echo e($canonical); ?>">
 <?php if ($indexable): ?>

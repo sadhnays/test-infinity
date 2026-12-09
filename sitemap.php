@@ -1,7 +1,6 @@
 <?php
 $pageTitle = 'HTML Sitemap | Infinity SoftHub Technologies';
 $pageDescription = 'Find Moodle and LMS services, AI and software development pages, industry solutions, project portfolios and company information using this website sitemap.';
-$pageKeywords = 'Infinity SoftHub sitemap, LMS development services, website pages';
 $activePage = 'sitemap';
 
 require_once 'includes/header.php';
