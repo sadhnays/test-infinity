@@ -8,10 +8,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $webFaqs = [
-    ['q' => 'Which technologies do you build websites with?', 'a' => 'PHP and Laravel, WordPress, React and Vue.js on the front end, and Node.js where it fits. We choose based on your project, not habit.'],
-    ['q' => 'How long does a website take?', 'a' => 'A business website usually takes a few weeks. A custom web application takes longer, depending on features and integrations. You get a written scope and timeline before we start.'],
-    ['q' => 'Do you provide hosting and maintenance?', 'a' => 'Yes. We can host on AWS, Azure or DigitalOcean and offer monthly maintenance for updates, backups and small changes.'],
-    ['q' => 'Who owns the code and designs?', 'a' => 'You do. All custom code, designs and documentation created for your project are handed over to you at the end.'],
+    ['q' => 'When is a content management system a good fit?', 'a' => 'A CMS helps editors publish pages, articles and product information without changing the code. If users need to sign in, see account-specific information or complete a workflow, include those tasks in the scope so we can choose the right approach.'],
+    ['q' => 'What affects the website development timeline?', 'a' => 'The number of page types, the state of your content and the systems the website must connect to all affect timing. We share a written scope and timeline before work starts so you can review what goes into the release.'],
+    ['q' => 'Can we keep parts of our current website?', 'a' => 'Bring a list of the pages, content and integrations you want to keep. We can review those during discovery and use the findings to plan what to carry over, what to rebuild and how to prepare for launch.'],
+    ['q' => 'Who owns and maintains the site after launch?', 'a' => 'You own the custom code and designs created for your project. We hand them over with documentation so your team can take over. If you need ongoing help, monthly maintenance covers updates, backups and small changes.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -66,7 +66,7 @@ require_once __DIR__ . '/../includes/header.php';
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Custom LMS & CMS Development</strong> - Tailored content management</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>AI-Powered Web Applications</strong> - Smart automation & insights</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Responsive & Mobile-First Design</strong> - Optimized for all devices</span></li>
-                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Enterprise-Grade Security</strong> - Protected & compliant</span></li>
+                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Web Security</strong> - Authentication and access controls</span></li>
                     </ul>
                     <a href="<?php echo base_url('contact.php'); ?>" class="btn btn-primary mt-2rem">
                         <i class="fas fa-handshake" aria-hidden="true"></i> Get Free Consultation
@@ -129,14 +129,14 @@ require_once __DIR__ . '/../includes/header.php';
                         <i class="fas fa-shield-alt" aria-hidden="true"></i>
                     </div>
                     <h4>Web Security</h4>
-                    <p>Enterprise-grade security with SSL, firewalls, secure authentication, and compliance with industry standards.</p>
+                    <p>Configure HTTPS, authentication, access controls and firewalls according to the application's requirements.</p>
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon">
                         <i class="fas fa-tachometer-alt" aria-hidden="true"></i>
                     </div>
                     <h4>Performance Optimization</h4>
-                    <p>Lightning-fast websites with advanced caching, image optimization, and code minification for superior performance.</p>
+                    <p>Improve page load times through caching, image optimization and smaller code bundles.</p>
                 </div>
             </div>
         </div>
@@ -191,31 +191,35 @@ require_once __DIR__ . '/../includes/header.php';
     <section id="process" class="content-section bg-alt">
         <div class="container">
             <div class="section-header anim-fade-up" data-aos="fade-up">
-                <div class="section-tag">Our Process</div>
+                <div class="section-tag">How we work</div>
                 <h2>Web Development <span class="gradient-text">Process</span></h2>
-                <p class="lead">A structured approach to delivering exceptional web solutions.</p>
+                <p class="lead">Define how the site should work for visitors and editors before choosing what to build.</p>
             </div>
             <div class="grid grid-4 stagger mt-3rem">
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">1</div>
-                    <h4>Discovery</h4>
-                    <p>Understand your business goals, target audience, and technical requirements.</p>
+                    <h4>Agree on the scope</h4>
+                    <p>Start with the jobs the website needs to handle. Identify the visitors, editors and other users, the pages or tasks each group needs, and the systems the site must connect to.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">2</div>
-                    <h4>Design</h4>
-                    <p>Create wireframes, mockups, and interactive prototypes for your approval.</p>
+                    <h4>Design the key screens</h4>
+                    <p>Turn the scope into page layouts and prototypes. Review what visitors see on desktop and mobile, how editors publish changes, and what users need to complete a form or sign in. Agree on the key screens before the team builds out the site.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">3</div>
-                    <h4>Development</h4>
-                    <p>Agile development with regular demos, clean code, and best practices.</p>
+                    <h4>Build and review</h4>
+                    <p>We build in the agreed stack and show working features in regular demos. Review the page templates, editing permissions and integrations. For an online store, walk through how a customer finds a product and completes an order.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">4</div>
-                    <h4>Launch</h4>
-                    <p>Thorough testing, deployment, and ongoing support for your web solution.</p>
+                    <h4>Test, launch and hand over</h4>
+                    <p>Test the main tasks before launch, including forms, links, mobile layouts and agreed integrations. We deploy the website and hand over the custom code, designs and documentation created for your project. Agree who will publish updates, handle backups and oversee maintenance after launch.</p>
                 </div>
+            </div>
+            <div class="mt-3rem">
+                <h3 class="mb-1rem">Who this is for</h3>
+                <p class="text-secondary">Web development suits teams that need a site staff can update, an online store or an application for a specific business workflow. If your website also delivers courses, explore <a href="<?php echo e(base_url('services/moodle-all-development.php')); ?>" style="text-decoration:underline;">Moodle LMS development</a>. For training across multiple organizations, see how <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>" style="text-decoration:underline;">IOMAD multi-tenant LMS</a> handles separate learner groups, course allocation and reporting within one platform.</p>
             </div>
         </div>
     </section>

@@ -3,6 +3,31 @@ $pageTitle = "Custom Software & Product Development | Infinity SoftHub";
 $pageDescription = "Explore software product development for startups and enterprises, with MVPs, web and mobile apps, SaaS platforms, cloud architecture and app integrations.";
 $activePage = "product-development";
 $seoServiceName = 'Custom Software and Product Development';
+require_once __DIR__ . '/includes/functions.php';
+
+$productFaqs = [
+    ['q' => 'What should we bring to the first discussion?', 'a' => 'Bring the problem you want to solve, who will use the product and an example of how they do the work today. A sketch, sample form or existing screen gives us something concrete to discuss.'],
+    ['q' => 'What belongs in a minimum viable product?', 'a' => 'Pick one complete task a first group of users can do with the release. Include the screens and integrations that task depends on. Use feedback from the first release to decide what to build next.'],
+    ['q' => 'Can the product connect to the software we already use?', 'a' => 'Yes. Start with the data your product needs to read or update and where it lives today. We can review those systems and discuss how the web or mobile workflow can connect to them.'],
+    ['q' => 'Do we need a web product and a mobile app from the start?', 'a' => 'Look at where users do the work and the devices they already use. Define which tasks have to work in a browser or on iOS and Android for the first release, then plan additional interfaces around what users need.'],
+];
+$serviceUrl = canonical_url();
+$pageSchema = json_encode([
+    '@context' => 'https://schema.org',
+    '@graph' => [
+        [
+            '@type' => 'Service',
+            'name' => $seoServiceName,
+            'description' => $pageDescription,
+            'url' => $serviceUrl,
+            'provider' => ['@id' => canonical_url('/') . '#organization'],
+            'areaServed' => 'Worldwide',
+            'mainEntityOfPage' => ['@id' => $serviceUrl . '#webpage'],
+        ],
+        faq_schema_array($productFaqs),
+    ],
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+
 require_once 'includes/header.php';
 ?>
 
@@ -454,6 +479,49 @@ require_once 'includes/header.php';
                      width="1200" height="1177" loading="lazy"
                      alt="Illustration of a startup idea connected to software, data and commerce">
             </figure>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="content-section bg-alt" aria-labelledby="product-process-title">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="product-process-title">How we work</h2>
+                <p class="lead">Set a scope around the work your first users need to do, then review a working version before rollout.</p>
+            </div>
+            <div class="grid grid-4 mt-3rem">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Define the first useful release</h3>
+                    <p>Identify who will use the product, the work they need to do and what a successful first release would let them accomplish. For a booking product, trace how a person finds an available service, makes a booking and receives confirmation.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Design the workflow and integrations</h3>
+                    <p>Sketch the screens people will use and walk through the task on the devices they already use. List the systems the product needs to read from or update, along with the records each system holds. This helps separate the connections a first release needs from those that can wait.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Build and review the core workflow</h3>
+                    <p>Use the agreed workflow to guide development. Review a working version by completing that task from start to finish, such as placing an order or submitting a document. Check what the user sees and where the information goes.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Prepare for release and the next round</h3>
+                    <p>Agree what must be checked before rollout, including the supported devices and connections the first release relies on. Decide who will manage the product once it is in use. Keep the remaining ideas for the next release.</p>
+                </div>
+            </div>
+            <div class="mt-3rem">
+                <h3 class="mb-1rem">Who this is for</h3>
+                <p class="text-secondary">Product development suits startup teams planning a first release and businesses moving an existing workflow into a web or mobile product. A project can start with an idea, an existing web tool that needs a mobile app, or software that needs to connect to other business systems. If training is the main purpose, explore <a href="<?php echo e(base_url('services/lms-solutions.php')); ?>" style="text-decoration:underline;">LMS solutions</a> for onboarding, course delivery and virtual classrooms.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="product-faq-title">
+        <div class="container">
+            <h2 id="product-faq-title" style="text-align:center;">Frequently asked questions</h2>
+            <?php echo render_faq($productFaqs); ?>
         </div>
     </section>
 

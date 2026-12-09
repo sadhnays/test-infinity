@@ -8,10 +8,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $appFaqs = [
-    ['q' => 'Native or cross-platform: which should we choose?', 'a' => 'Cross-platform frameworks like Flutter or React Native let one codebase run on iOS and Android, which saves time and cost for most business and learning apps. Native Swift or Kotlin makes sense when you need heavy device features or maximum performance.'],
-    ['q' => 'How long does it take to build an app?', 'a' => 'A focused first version usually takes a few months, depending on the number of screens, integrations and back-end work. We agree on a scope and timeline before starting.'],
-    ['q' => 'Do you publish the app to the App Store and Google Play?', 'a' => 'Yes. We prepare store listings, handle submission and review feedback, and publish under your own developer accounts so you keep ownership.'],
-    ['q' => 'Can the app connect to our LMS?', 'a' => 'Yes. We build apps that use the same accounts, courses and progress as your Moodle or LearnDash site, including offline learning.'],
+    ['q' => 'What should we bring to the first discussion?', 'a' => 'Bring the tasks users need to complete, screenshots or a walkthrough of your current platform, and any available API documentation. Identify the first release\'s audience and list the systems that will own accounts, content, and progress.'],
+    ['q' => 'Can an app use our current course content?', 'a' => 'That depends on what the LMS exposes to an app and how each activity behaves on a phone. Test a sample of your real materials early so you can identify activities that need adapting.'],
+    ['q' => 'Do both platforms need to launch together?', 'a' => 'Decide based on the devices your users have and how you plan to pilot the app. A limited release can provide feedback on the core workflow before the wider launch.'],
+    ['q' => 'Which tasks should stay in the LMS?', 'a' => 'Keep the first app release focused on the tasks people need on phones. Course authoring, role management, and detailed reporting can remain in the web LMS when those workflows already meet the team\'s needs.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -60,13 +60,13 @@ require_once __DIR__ . '/../includes/header.php';
                         <i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile Expertise
                     </div>
                     <h2 class="h2-mb">Powerful <span class="gradient-text">Mobile Apps</span> for Learning</h2>
-                    <p class="text-secondary mb-1rem">We build mobile applications that bring your platform to users' fingertips. Native performance, beautiful design, and seamless offline capabilities.</p>
-                    <p class="text-secondary mb-1-5rem">Our mobile apps integrate with your LMS, enabling learning on-the-go with push notifications, offline mode, and intuitive user experiences.</p>
+                    <p class="text-secondary mb-1rem">We build apps for iOS and Android around the tasks people need to do on their phones.</p>
+                    <p class="text-secondary mb-1-5rem">Our mobile apps can connect to your LMS so learners can get reminders, download supported activities and continue courses on the go.</p>
                     <ul class="check-list">
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>iOS & Android</strong> - Native apps for both platforms</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Cross-Platform</strong> - React Native, Flutter solutions</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>LMS Integration</strong> - Seamless Moodle API integration</span></li>
-                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Offline Mode</strong> - Learn without internet connection</span></li>
+                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Offline Mode</strong> - Learn without an internet connection</span></li>
                     </ul>
                     <a href="<?php echo base_url('contact.php'); ?>" class="btn btn-primary mt-2rem">
                         <i class="fas fa-handshake" aria-hidden="true"></i> Get Free Consultation
@@ -115,7 +115,7 @@ require_once __DIR__ . '/../includes/header.php';
                         <i class="fas fa-mobile-alt" aria-hidden="true"></i>
                     </div>
                     <h4>Cross-Platform</h4>
-                    <p>React Native and Flutter apps that run on both iOS and Android with single codebase.</p>
+                    <p>React Native and Flutter apps that run on both iOS and Android from a shared codebase.</p>
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon">
@@ -191,31 +191,35 @@ require_once __DIR__ . '/../includes/header.php';
     <section id="process" class="content-section bg-alt">
         <div class="container">
             <div class="section-header anim-fade-up" data-aos="fade-up">
-                <div class="section-tag">Our Process</div>
+                <div class="section-tag">How we work</div>
                 <h2>Mobile App <span class="gradient-text">Process</span></h2>
-                <p class="lead">A structured approach to delivering exceptional mobile experiences.</p>
+                <p class="lead">Plan the first release around the tasks people need to do on their phones.</p>
             </div>
             <div class="grid grid-4 stagger mt-3rem">
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">1</div>
-                    <h4>Discovery</h4>
-                    <p>Understand your app requirements, target audience, and platform-specific needs.</p>
+                    <h4>Define the first release</h4>
+                    <p>Identify the tasks users need to do on a phone. Learners might sign in, find an assigned course, complete an activity, and see their progress. Document the phones and operating systems to test, and decide which features can wait for feedback.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">2</div>
-                    <h4>Design</h4>
-                    <p>Create wireframes, UI/UX mockups, and interactive prototypes for approval.</p>
+                    <h4>Map accounts and data</h4>
+                    <p>Choose where sign-in, enrolment, course content, and progress records are managed. Confirm what the app may read and update for each type of user. If several customers share the platform, review <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>" style="text-decoration:underline;">IOMAD's multi-tenant setup</a> and test how the app handles organization-specific accounts.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">3</div>
-                    <h4>Development</h4>
-                    <p>Agile development with regular builds, testing on real devices, and iterative feedback.</p>
+                    <h4>Test a complete workflow</h4>
+                    <p>Prototype the path from sign-in to a completed task before building every screen. Connect the prototype to a test environment and try it on both platforms. Include a weak connection, a session that expires, and a case where the app returns from the background with a download in progress.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">4</div>
-                    <h4>Launch</h4>
-                    <p>App Store and Google Play deployment with ongoing support and updates.</p>
+                    <h4>Prepare for release and support</h4>
+                    <p>Agree who manages the developer accounts, app listings, release notes, and updates. Use a test build to check that installation, permissions, and upgrades work as expected. Decide how someone will report a problem and who will check whether it belongs to the app, the API, or the LMS.</p>
                 </div>
+            </div>
+            <div class="mt-3rem">
+                <h3 class="mb-1rem">Who this is for</h3>
+                <p class="text-secondary">This service is for education products, corporate training teams, and businesses that need a dedicated app for regular tasks. It can extend an existing LMS or form part of a <a href="<?php echo e(base_url('services/lms-solutions.php')); ?>" style="text-decoration:underline;">new learning platform</a>. Identify who will use the app and the task it needs to support first.</p>
             </div>
         </div>
     </section>
