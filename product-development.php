@@ -38,6 +38,7 @@ require_once 'includes/header.php';
     }
 
     .product-breadcrumb a,
+    .product-service-copy a,
     .product-cta a:not(.btn) {
         text-decoration: underline;
         text-underline-offset: 0.2em;
@@ -355,7 +356,7 @@ require_once 'includes/header.php';
                 <h1 id="product-title"><span>Product</span> <span>development</span></h1>
                 <p>Infinity SoftHub Technologies builds web and mobile products for startups and enterprises, from a first MVP to custom SaaS and integrations.</p>
                 <div class="product-hero-actions">
-                    <a class="btn btn-primary" href="<?php echo e(base_url('contact.php')); ?>">Discuss your project</a>
+                    <a class="btn btn-primary" href="<?php echo e(base_url('contact.php')); ?>">Discuss custom software</a>
                     <a class="btn btn-outline" href="#product-services">Explore services</a>
                 </div>
             </div>
@@ -396,7 +397,7 @@ require_once 'includes/header.php';
         <div class="container product-service-grid">
             <div class="product-service-copy">
                 <h2 id="product-software-title">Custom software development</h2>
-                <p>Build web applications, SaaS products and cloud systems around the way your business works. We use open-source tools where they fit and integrate with the systems you already use.</p>
+                <p>Build web applications, SaaS products and cloud systems around your business. We use <a href="<?php echo e(base_url('services/moodle-all-development.php')); ?>">Moodle LMS</a> and <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>">IOMAD</a> where they fit and integrate with your existing systems.</p>
                 <dl class="product-stack">
                     <div><dt>Frontend</dt><dd>React, Vue and TypeScript</dd></div>
                     <div><dt>Backend &amp; CMS</dt><dd>PHP, Python, Java/JEE, .NET, Node.js, Express and WordPress</dd></div>
@@ -418,9 +419,9 @@ require_once 'includes/header.php';
         <div class="container product-service-grid">
             <div class="product-service-copy">
                 <h2 id="product-mobile-title">Mobile app development</h2>
-                <p>Build apps for employees or customers, with interfaces shaped around the work they need to do. We connect the app to the systems your business relies on.</p>
+                <p>Build apps for employees or customers, with interfaces shaped around the work they need to do. <a href="<?php echo e(base_url('contact.php')); ?>">Talk to us about your mobile app</a> and its integrations.</p>
                 <ul class="product-capabilities">
-                    <li>iOS, Android and cross-platform development with React Native</li>
+                    <li><a href="<?php echo e(base_url('services/mobile-app-development.php')); ?>">iOS, Android and cross-platform development</a> with React Native</li>
                     <li>User interface and experience design</li>
                     <li>Enterprise middleware and app integrations</li>
                 </ul>
@@ -463,7 +464,7 @@ require_once 'includes/header.php';
                 <p>Tell us what your product needs to do, who will use it and which systems it needs to connect to.</p>
             </div>
             <div class="product-cta-actions">
-                <a class="btn btn-primary" href="<?php echo e(base_url('contact.php')); ?>">Discuss your project</a>
+                <a class="btn btn-primary" href="<?php echo e(base_url('contact.php')); ?>">Plan your MVP today</a>
                 <a href="<?php echo e(base_url('portfolio.php')); ?>">See our work</a>
             </div>
         </div>
