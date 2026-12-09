@@ -1580,7 +1580,7 @@ require_once 'includes/header.php';
                     Infinity SoftHub Technologies is led by an LMS specialist and full-stack developer with 6+ years of hands-on experience. We help schools, universities, training providers, EdTech teams, and businesses build, customize, integrate, and scale online learning platforms.
                 </p>
                 <p class="about-text">
-                    Our work goes beyond standard LMS configuration. We develop interactive SQL and Python labs, AI-powered document assistants, semantic search, custom plugins, dashboards, reporting systems, integrations, and the cloud infrastructure behind them.
+                    Our work goes beyond <a href="<?php echo base_url('services/lms-solutions.php'); ?>">standard LMS configuration</a>. We develop interactive SQL and Python labs, AI-powered document assistants, semantic search, custom plugins, dashboards, reporting systems, integrations, and the cloud infrastructure behind them.
                 </p>
 
                 <div class="about-stats">

@@ -173,7 +173,7 @@ require_once '../includes/header.php';
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
                     <h3>Hosting & Maintenance</h3>
-                    <p>Plan deployment, backups, monitoring, upgrades and security maintenance for ongoing platform operation.</p>
+                    <p>Plan <a href="<?php echo base_url('services/hosting-migration.php'); ?>">deployment, backups, monitoring</a>, upgrades and security maintenance for ongoing platform operation.</p>
                 </div>
             </div>
         </div>
@@ -265,7 +265,7 @@ require_once '../includes/header.php';
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon"><i class="fas fa-store-alt" aria-hidden="true"></i></div>
                     <h3>Franchises & Enterprises</h3>
-                    <p>Standardize learning centrally while allowing approved local management and organization-level reporting.</p>
+                    <p>Standardize <a href="<?php echo base_url('services/lms-solutions.php'); ?>">learning</a> centrally while allowing approved local management and organization-level reporting.</p>
                 </div>
             </div>
         </div>

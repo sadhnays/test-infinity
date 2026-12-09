@@ -46,7 +46,7 @@ require_once __DIR__ . '/../includes/header.php';
     </div>
 </section>
 
-<?php echo render_summary_box('An enterprise LMS is a learning platform for staff training: onboarding, compliance courses, SCORM content, single sign-on and manager reports. Infinity SoftHub builds these on Moodle, IOMAD or LearnDash instead of from scratch, so you avoid licence fees and keep full control of your platform and data.'); ?>
+<?php echo render_summary_box('An enterprise LMS is a learning platform for staff training: onboarding, compliance courses, SCORM content, single sign-on and manager reports. Infinity SoftHub builds these on Moodle, <a href="' . e(base_url('services/iomad-multi-tenant-lms.php')) . '">IOMAD</a> or LearnDash instead of from scratch, so you avoid licence fees and keep full control of your platform and data.'); ?>
 
 
 <!-- Overview -->
@@ -172,7 +172,7 @@ require_once __DIR__ . '/../includes/header.php';
     <div class="container" style="max-width:900px; line-height:1.8;">
 
             <h2>What is an enterprise LMS?</h2>
-            <p>An enterprise LMS is a learning platform built for staff training rather than academic teaching. Corporate training has different needs from a school or university. Courses are assigned by role, deadlines matter, managers need reports, and compliance training has to be tracked and renewed. We build and customise learning platforms, usually on Moodle&trade; or LearnDash, that handle these needs without forcing your teams into a rigid off-the-shelf product.</p>
+            <p>An enterprise LMS is a learning platform built for staff training rather than academic teaching. Corporate training has different needs from a school or university. Courses are assigned by role, deadlines matter, managers need reports, and compliance training has to be tracked and renewed. We build and customise learning platforms, usually on <a href="<?php echo base_url('services/moodle-all-development.php'); ?>">Moodle&trade;</a> or <a href="<?php echo base_url('services/learndash-development.php'); ?>">LearnDash</a>, that handle these needs without forcing your teams into a rigid off-the-shelf product.</p>
 
             <h2>What can an enterprise LMS include?</h2>
             <ul style="padding-left:1.25rem;">

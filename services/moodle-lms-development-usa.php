@@ -132,7 +132,7 @@ require_once '../includes/header.php';
             <div class="feature-card anim-fade-up">
                 <div class="feature-icon"><i class="fa fa-building"></i></div>
                 <h4>Corporate Training &amp; Onboarding</h4>
-                <p>Onboarding paths, compliance courses with due dates, certificates, manager reports, and IOMAD portals for training companies with many client businesses.</p>
+                <p>Onboarding paths, compliance courses with due dates, certificates, manager reports, and <a href="<?php echo base_url('services/iomad-multi-tenant-lms.php'); ?>">IOMAD portals</a> for training companies with many client businesses.</p>
             </div>
             <div class="feature-card anim-fade-up">
                 <div class="feature-icon"><i class="fa fa-credit-card"></i></div>

@@ -199,7 +199,7 @@ require_once 'includes/header.php';
     <section class="page-hero" data-aos="fade-up">
         <div class="container">
             <h1>Where We <span class="gradient-text">Work</span></h1>
-            <p>Based in Faridabad, India. Delivering Moodle, LMS, AI and software solutions remotely worldwide.</p>
+            <p>Based in Faridabad, India. Delivering Moodle, <a href="<?php echo base_url('services/lms-solutions.php'); ?>">LMS</a>, AI and software solutions remotely worldwide.</p>
         </div>
     </section>
 

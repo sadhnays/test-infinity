@@ -183,7 +183,7 @@ require_once '../includes/header.php';
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
                     <h4>Corporate L&amp;D Teams</h4>
-                    <p>Compliance training, training records, manager dashboards and multi-company setups with IOMAD.</p>
+                    <p><a href="<?php echo base_url('services/lms-solutions.php'); ?>">Compliance training</a>, training records, manager dashboards and multi-company setups with IOMAD.</p>
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
                     <h4>LMS Agencies</h4>
@@ -337,7 +337,7 @@ require_once '../includes/header.php';
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
                     <h4>Works across time zones</h4>
-                    <p>Remote delivery for the UK, USA, Canada, Australia, Europe, the Gulf and Africa. See <a href="<?php echo base_url('services/moodle-lms-development-uk.php'); ?>">UK</a>, <a href="<?php echo base_url('services/moodle-lms-development-usa.php'); ?>">USA</a> and <a href="<?php echo base_url('services/moodle-lms-development-canada.php'); ?>">Canada</a>.</p>
+                    <p>Remote delivery for the UK, USA, Canada, <a href="<?php echo base_url('services/moodle-lms-development-australia.php'); ?>">Australia</a>, <a href="<?php echo base_url('services/moodle-lms-development-europe.php'); ?>">Europe</a>, the Gulf and Africa. See <a href="<?php echo base_url('services/moodle-lms-development-uk.php'); ?>">UK</a>, <a href="<?php echo base_url('services/moodle-lms-development-usa.php'); ?>">USA</a> and <a href="<?php echo base_url('services/moodle-lms-development-canada.php'); ?>">Canada</a>.</p>
                 </div>
             </div>
         </div>

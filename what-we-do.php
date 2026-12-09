@@ -384,7 +384,7 @@ require_once __DIR__ . '/includes/header.php';
                         <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                     </div>
                     <h3>LMS Engines</h3>
-                    <p style="padding:0 1rem; font-size:0.9rem; color:var(--text-gray);">Moodle LMS, Canvas, Totara configurations, LearnDash modules</p>
+                    <p style="padding:0 1rem; font-size:0.9rem; color:var(--text-gray);"><a href="<?php echo base_url('services/moodle-all-development.php'); ?>">Moodle LMS</a>, Canvas, Totara configurations, <a href="<?php echo base_url('services/learndash-development.php'); ?>">LearnDash modules</a></p>
                 </div>
 
                 <div class="industry-card" data-aos="fade-up" data-aos-delay="100">
