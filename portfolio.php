@@ -359,7 +359,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="university-lms" onclick="openProjectDetail('university-lms')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="university-lms">
                     <div class="card-img-wrapper">
                         <img width="1600" height="901" src="<?php echo asset('images/portfolio/university-lms-studio.webp'); ?>" alt="Concept image of a university learning portal with course progress and a schedule" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0066ff/ffffff?text=University+LMS'" srcset="<?php echo asset('images/portfolio/university-lms-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/university-lms-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/university-lms-studio.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -369,7 +369,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Moodle / LMS</div>
-                        <h4>University LMS Transformation</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=university-lms')); ?>">University LMS Transformation</a></h4>
                         <p class="text-secondary mb-1rem">Custom Moodle platform for 10,000+ students with AI-powered course recommendations and mobile app integration.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 10,000+ Users</span>
@@ -383,7 +383,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="angular-app" onclick="openProjectDetail('angular-app')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="angular-app">
                     <div class="card-img-wrapper">
                         <img width="1200" height="1200" src="<?php echo asset('images/portfolio/enterprise-dashboard-studio.webp'); ?>" alt="Concept image of an enterprise dashboard with permissions, an operations timeline and a records table" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0B3D91/ffffff?text=Angular+App'" srcset="<?php echo asset('images/portfolio/enterprise-dashboard-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/enterprise-dashboard-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/enterprise-dashboard-studio.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -393,7 +393,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Angular / Web</div>
-                        <h4>Enterprise Dashboard Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=angular-app')); ?>">Enterprise Dashboard Platform</a></h4>
                         <p class="text-secondary mb-1rem">Built with Angular 17+ featuring real-time analytics, role-based access, and AI-driven insights for enterprise clients.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 5,000+ Users</span>
@@ -407,7 +407,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="wordpress-cms" onclick="openProjectDetail('wordpress-cms')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="wordpress-cms">
                     <div class="card-img-wrapper">
                         <img width="800" height="451" src="<?php echo asset('images/portfolio/corporate-web-portal-studio.webp'); ?>" alt="Concept image of a corporate website and a publishing editor on a tablet" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/10B981/ffffff?text=WordPress+CMS'" srcset="<?php echo asset('images/portfolio/corporate-web-portal-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/corporate-web-portal-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/corporate-web-portal-studio.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -417,7 +417,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">WordPress / CMS</div>
-                        <h4>Corporate Website & Blog Portal</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=wordpress-cms')); ?>">Corporate Website & Blog Portal</a></h4>
                         <p class="text-secondary mb-1rem">Custom WordPress theme with headless CMS architecture, SEO optimization, and WooCommerce integration.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 200+ Pages</span>
@@ -446,7 +446,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="mobile-cms" onclick="openProjectDetail('mobile-cms')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="mobile-cms">
                     <div class="card-img-wrapper">
                         <img width="1200" height="676" src="<?php echo asset('images/portfolio/mobile-cms-studio.webp'); ?>" alt="Concept mockup of a mobile storefront beside an inventory dashboard." class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/8B5CF6/ffffff?text=Mobile+CMS'" srcset="<?php echo asset('images/portfolio/mobile-cms-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/mobile-cms-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/mobile-cms-studio.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -456,7 +456,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Mobile CMS</div>
-                        <h4>Retail Mobile App & CMS</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=mobile-cms')); ?>">Retail Mobile App & CMS</a></h4>
                         <p class="text-secondary mb-1rem">Cross-platform mobile app (iOS/Android) with headless CMS backend, push notifications, and offline sync.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 50K+ Downloads</span>
@@ -470,7 +470,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="fitness-app" onclick="openProjectDetail('fitness-app')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="fitness-app">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/fitness-app-studio.webp'); ?>" alt="Concept mockup of workout progress on a phone and smartwatch." class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/2563EB/ffffff?text=Fitness+App'" srcset="<?php echo asset('images/portfolio/fitness-app-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/fitness-app-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/fitness-app-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -480,7 +480,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Mobile App</div>
-                        <h4>Fitness Tracking Application</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=fitness-app')); ?>">Fitness Tracking Application</a></h4>
                         <p class="text-secondary mb-1rem">React Native app with health tracking, workout plans, social sharing, and real-time analytics dashboard.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 100K+ Users</span>
@@ -494,7 +494,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="cloud-migration" onclick="openProjectDetail('cloud-migration')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="cloud-migration">
                     <div class="card-img-wrapper">
                         <img width="1200" height="676" src="<?php echo asset('images/portfolio/cloud-migration-studio.webp'); ?>" alt="Concept cloud migration dashboard with source and destination environments." class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/60A5FA/ffffff?text=Cloud+Migration'" srcset="<?php echo asset('images/portfolio/cloud-migration-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/cloud-migration-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/cloud-migration-studio.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -504,7 +504,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Cloud Solutions</div>
-                        <h4>Cloud Migration Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=cloud-migration')); ?>">Cloud Migration Platform</a></h4>
                         <p class="text-secondary mb-1rem">Migrated 50+ servers to AWS with zero-downtime, auto-scaling, and 40% cost reduction using Kubernetes orchestration.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 50+ Servers</span>
@@ -533,7 +533,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card portfolio-featured" data-aos="fade-up" data-project="learning-games" onclick="openProjectDetail('learning-games')">
+                <div class="card portfolio-card portfolio-featured" data-aos="fade-up" data-project="learning-games">
                     <div class="card-img-wrapper">
                         <img width="1200" height="904" src="<?php echo asset('images/portfolio/learning-games-welcome.webp'); ?>" alt="Interactive learning games platform for kids, built on IOMAD with React and Phaser" class="card-img" loading="lazy" srcset="<?php echo asset('images/portfolio/learning-games-welcome-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/learning-games-welcome-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/learning-games-welcome.webp'); ?> 1200w" sizes="auto, (max-width: 800px) calc(100vw - 40px), (max-width: 1200px) 47vw, 552px">
                         <div class="card-overlay">
@@ -543,7 +543,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">New project / Kids learning</div>
-                        <h4>Interactive Learning Games for Kids</h4>
+                        <h4><a href="<?php echo e(canonical_url('blog/2026/11/18/interactive-learning-games-platform-iomad-react-phaser/')); ?>">Interactive Learning Games for Kids</a></h4>
                         <p class="text-secondary mb-1rem">A family learning space where children play interactive learning games and parents manage their accounts. IOMAD runs the learning backend, with a React student interface and Phaser game scenes with animation.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Live demo with login</span>
@@ -559,7 +559,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="medical-lms" onclick="openProjectDetail('medical-lms')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="medical-lms">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/medical-lms-studio.webp'); ?>" alt="Concept mockup of a continuing medical education dashboard with course completion tracking" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/EF4444/ffffff?text=Medical+LMS'" srcset="<?php echo asset('images/portfolio/medical-lms-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/medical-lms-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/medical-lms-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -569,7 +569,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Healthcare / LMS</div>
-                        <h4>Medical Training LMS</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=medical-lms')); ?>">Medical Training LMS</a></h4>
                         <p class="text-secondary mb-1rem">Specialized Moodle platform for medical professionals with CME tracking, AI content recommendations, and role-based access.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 2,000+ Doctors</span>
@@ -583,7 +583,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="e-learning" onclick="openProjectDetail('e-learning')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="e-learning">
                     <div class="card-img-wrapper">
                         <img width="1200" height="676" src="<?php echo asset('images/portfolio/e-learning-studio.webp'); ?>" alt="Concept mockup of an online course lesson player with a module progress panel" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/06B6D4/ffffff?text=E-Learning'" srcset="<?php echo asset('images/portfolio/e-learning-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/e-learning-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/e-learning-studio.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -593,7 +593,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">E-Learning</div>
-                        <h4>E-Learning Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=e-learning')); ?>">E-Learning Platform</a></h4>
                         <p class="text-secondary mb-1rem">Scalable e-learning platform serving 5,000+ students with real-time progress tracking and AI-powered assessments.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 5,000+ Students</span>
@@ -607,7 +607,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="corporate-training" onclick="openProjectDetail('corporate-training')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="corporate-training">
                     <div class="card-img-wrapper">
                         <img width="800" height="451" src="<?php echo asset('images/portfolio/corporate-training-studio.webp'); ?>" alt="Concept mockup of a corporate onboarding dashboard with training modules and completion states" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/F59E0B/ffffff?text=Corporate+Training'" srcset="<?php echo asset('images/portfolio/corporate-training-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/corporate-training-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/corporate-training-studio.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -617,7 +617,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Corporate / Training</div>
-                        <h4>Enterprise Training Portal</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=corporate-training')); ?>">Enterprise Training Portal</a></h4>
                         <p class="text-secondary mb-1rem">Angular-based training portal with Moodle integration, progress tracking, certification management, and AI analytics.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 5,000+ Employees</span>
@@ -646,7 +646,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="security-solutions" onclick="openProjectDetail('security-solutions')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="security-solutions">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/security-solutions-studio.webp'); ?>" alt="Concept network monitoring dashboard with a shield and alert markers." class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/6366F1/ffffff?text=Security+Solutions'" srcset="<?php echo asset('images/portfolio/security-solutions-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/security-solutions-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/security-solutions-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -656,7 +656,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Security</div>
-                        <h4>Enterprise Security Solutions</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=security-solutions')); ?>">Enterprise Security Solutions</a></h4>
                         <p class="text-secondary mb-1rem">Comprehensive cybersecurity platform with threat detection, monitoring, and automated incident response.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 99.9% Uptime</span>
@@ -670,7 +670,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="data-analytics" onclick="openProjectDetail('data-analytics')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="data-analytics">
                     <div class="card-img-wrapper">
                         <img width="1774" height="887" src="<?php echo asset('images/portfolio/data-analytics-studio.webp'); ?>" alt="Concept image of a laptop with time-series charts and data visualizations" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/EC4899/ffffff?text=Data+Analytics'" srcset="<?php echo asset('images/portfolio/data-analytics-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/data-analytics-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/data-analytics-studio.webp'); ?> 1774w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -680,7 +680,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Data & AI</div>
-                        <h4>Data Analytics Dashboard</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=data-analytics')); ?>">Data Analytics Dashboard</a></h4>
                         <p class="text-secondary mb-1rem">Real-time analytics platform processing millions of data points with interactive visualizations and predictive insights.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 1M+ Data Points</span>
@@ -694,7 +694,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="ui-ux-design" onclick="openProjectDetail('ui-ux-design')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="ui-ux-design">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/ui-ux-design-studio.webp'); ?>" alt="Concept mockup of a design system and wireframes on two screens" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/06B6D4/ffffff?text=UI+UX+Design'" srcset="<?php echo asset('images/portfolio/ui-ux-design-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/ui-ux-design-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/ui-ux-design-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -704,7 +704,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Design</div>
-                        <h4>UI/UX Design System</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=ui-ux-design')); ?>">UI/UX Design System</a></h4>
                         <p class="text-secondary mb-1rem">Complete design system with component library, accessibility compliance, and developer handoff tools.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 50+ Components</span>
@@ -733,7 +733,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="client-k12" onclick="openProjectDetail('client-k12')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="client-k12">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/client-k12-studio.webp'); ?>" alt="Concept mockup of a school learning dashboard with course, assignment and attendance panels" class="card-img" loading="lazy" srcset="<?php echo asset('images/portfolio/client-k12-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/client-k12-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/client-k12-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -743,7 +743,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Education</div>
-                        <h4>K12 School Learning Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=client-k12')); ?>">K12 School Learning Platform</a></h4>
                         <p class="text-secondary mb-1rem">Complete digital learning ecosystem for K-12 schools with parent portals and grade tracking.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Live Platform</span>
@@ -757,7 +757,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="client-talent" onclick="openProjectDetail('client-talent')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="client-talent">
                     <div class="card-img-wrapper">
                         <img width="1672" height="941" src="<?php echo asset('images/portfolio/talent-management-studio.webp'); ?>" alt="Concept image of a talent dashboard with skill profiles and a training timeline" class="card-img" loading="lazy" srcset="<?php echo asset('images/portfolio/talent-management-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/talent-management-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/talent-management-studio.webp'); ?> 1672w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -767,7 +767,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Multi-Talent</div>
-                        <h4>Multi-Talent Management System</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=client-talent')); ?>">Multi-Talent Management System</a></h4>
                         <p class="text-secondary mb-1rem">Talent management platform with skill assessment, course allocation, and performance analytics.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Live Platform</span>
@@ -781,7 +781,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="client-networking" onclick="openProjectDetail('client-networking')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="client-networking">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/client-networking-studio.webp'); ?>" alt="Concept mockup of a networking training lab with a topology diagram" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/F59E0B/ffffff?text=Networking+Training'" srcset="<?php echo asset('images/portfolio/client-networking-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/client-networking-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/client-networking-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -791,7 +791,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Networking</div>
-                        <h4>Networking Training Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=client-networking')); ?>">Networking Training Platform</a></h4>
                         <p class="text-secondary mb-1rem">Professional networking and IT certification training platform with lab simulations and assessments.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Live Platform</span>
@@ -820,7 +820,7 @@ $projectsData = [
             </div>
 
             <div class="grid grid-3 stagger">
-                <div class="card portfolio-card" data-aos="zoom-in" data-project="video-learning" onclick="openProjectDetail('video-learning')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-project="video-learning">
                     <div class="card-img-wrapper">
                         <img width="1440" height="811" src="<?php echo asset('images/portfolio/video-learning-studio.webp'); ?>" alt="Concept mockup of a recorded video class with replay controls and a lesson list" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/2563EB/ffffff?text=Video+Learning'" srcset="<?php echo asset('images/portfolio/video-learning-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/video-learning-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/video-learning-studio.webp'); ?> 1440w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -830,7 +830,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Video Learning</div>
-                        <h4>Video Learning Mobile App & Web</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=video-learning')); ?>">Video Learning Mobile App & Web</a></h4>
                         <p class="text-secondary mb-1rem">Cross-platform video learning platform with live classes, recorded sessions, and community features.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Live App</span>
@@ -844,7 +844,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="new-learning" onclick="openProjectDetail('new-learning')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="new-learning">
                     <div class="card-img-wrapper">
                         <img width="826" height="465" src="<?php echo asset('images/portfolio/new-learning-studio.webp'); ?>" alt="Concept mockup of an adaptive learning platform on a laptop and tablet" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0B3D91/ffffff?text=New+Learning'" srcset="<?php echo asset('images/portfolio/new-learning-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/new-learning-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/new-learning-studio.webp'); ?> 826w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -854,7 +854,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-success mb-1rem">Innovation</div>
-                        <h4>Next-Gen Learning Platform</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=new-learning')); ?>">Next-Gen Learning Platform</a></h4>
                         <p class="text-secondary mb-1rem">AI-driven adaptive learning platform with personalized course recommendations and interactive assessments.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> AI Powered</span>
@@ -868,7 +868,7 @@ $projectsData = [
                     </div>
                 </div>
 
-                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="bi-intelligence" onclick="openProjectDetail('bi-intelligence')">
+                <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="bi-intelligence">
                     <div class="card-img-wrapper">
                         <img width="1774" height="887" src="<?php echo asset('images/portfolio/business-intelligence-studio.webp'); ?>" alt="Concept image of an enterprise dashboard on a strategy room display" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/6366F1/ffffff?text=BI+Intelligence'" srcset="<?php echo asset('images/portfolio/business-intelligence-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/business-intelligence-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/business-intelligence-studio.webp'); ?> 1774w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
@@ -878,7 +878,7 @@ $projectsData = [
                     </div>
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Business Intelligence</div>
-                        <h4>Business Intelligence Tool</h4>
+                        <h4><a href="<?php echo e(base_url('portfolio-detail.php?id=bi-intelligence')); ?>">Business Intelligence Tool</a></h4>
                         <p class="text-secondary mb-1rem">Real-time business intelligence dashboard with automated reporting, data visualization, and predictive analytics.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Real-Time</span>
@@ -1141,6 +1141,13 @@ $projectsData = [
 // Project Detail Modal
 // ==========================================
 var projectData = <?php echo json_encode($projectsData); ?>;
+
+document.querySelectorAll('.portfolio-card[data-project]').forEach(function(card) {
+    card.addEventListener('click', function(event) {
+        if (event.target.closest('a[href], button')) return;
+        openProjectDetail(card.dataset.project);
+    });
+});
 
 function copyDemoValue(btn) {
     var text = btn.getAttribute('data-copy');

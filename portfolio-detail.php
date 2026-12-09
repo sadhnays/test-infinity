@@ -354,9 +354,15 @@ $projects = [
     ]
 ];
 
-// Preserve the default project for missing or unknown IDs.
-if (!isset($projects[$projectId]) || empty($projectId)) {
-    $projectId = 'university-lms'; // Default fallback
+// This project already has a published case study on the blog.
+if ($projectId === 'learning-games') {
+    header('Location: ' . canonical_url('blog/2026/11/18/interactive-learning-games-platform-iomad-react-phaser/'), true, 301);
+    exit;
+}
+
+if (!isset($projects[$projectId])) {
+    require __DIR__ . '/404.php';
+    exit;
 }
 $project = $projects[$projectId];
 
