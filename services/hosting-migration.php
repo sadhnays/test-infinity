@@ -7,11 +7,9 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $hostingFaqs = [
-    ['q' => 'How long does a Moodle migration take?', 'a' => 'A small site can move in a few days. Larger sites with many courses, plugins and users take longer because we test the full migration on a staging server before switching over.'],
-    ['q' => 'Will we lose courses, users or grades during migration?', 'a' => 'No. We copy the database and the Moodle data folder in full, check courses, users, grades and files on the new server, and keep the old server until you confirm everything works.'],
-    ['q' => 'Can you upgrade an old Moodle version?', 'a' => 'Yes. We upgrade step by step through the supported versions, check every plugin for compatibility, and replace plugins that are no longer maintained. All of this is tested on staging first.'],
-    ['q' => 'Where can our Moodle site be hosted?', 'a' => 'On AWS, Azure, DigitalOcean or another provider you choose, in the region you need, such as the EU or the US. You keep ownership of the server account.'],
-    ['q' => 'Do you offer ongoing Moodle support after migration?', 'a' => 'Yes. We offer monthly support for updates, backups, monitoring and small fixes, with agreed response times.'],
+    ['q' => 'Can we separate the hosting move from a Moodle upgrade?', 'a' => 'Yes, when the current Moodle version can run on the destination. Review the server and plugin requirements first, then rehearse the chosen order in a test environment.'],
+    ['q' => 'How can we tell whether a backup is usable?', 'a' => 'Restore the backup to a test environment and sign in with a few relevant roles. Check that courses open, grades are present, and uploaded files can be retrieved.'],
+    ['q' => 'Can learners keep working during a migration?', 'a' => 'Plan a maintenance window for the final switch. If learners can make changes during the move, agree how to carry across recent submissions and grades.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -105,7 +103,7 @@ require_once __DIR__ . '/../includes/header.php';
             <div class="feature-card" data-aos="zoom-in">
                 <div class="feature-icon"><i class="fa fa-tachometer-alt"></i></div>
                 <h4>Performance Optimization</h4>
-                <p>Caching, CDN, database optimization for lightning-fast performance.</p>
+                <p>Review caching, content delivery and database settings when pages or reports are slow.</p>
             </div>
             <div class="feature-card" data-aos="zoom-in">
                 <div class="feature-icon"><i class="fa fa-shield-alt"></i></div>
@@ -176,13 +174,48 @@ require_once __DIR__ . '/../includes/header.php';
     </div>
 </section>
 
+<!-- Process Section -->
+<section class="content-section bg-alt" aria-labelledby="hosting-process-title">
+    <div class="container">
+        <div class="section-header">
+            <h2 id="hosting-process-title">How we work</h2>
+            <p class="lead">Rehearse the migration before choosing a window to move the live site.</p>
+        </div>
+        <div class="grid grid-4 mt-3rem">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Inventory the current site</h3>
+                <p>Record the Moodle and plugin versions, database and file storage sizes, scheduled jobs, and systems used for sign-in or email. Flag custom plugins or themes for review as part of the <a href="<?php echo e(base_url('services/moodle-all-development.php')); ?>" style="text-decoration:underline;">Moodle development work</a>.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>Rehearse the move</h3>
+                <p>Restore a copy in a test environment and check that supported plugins, course files, grades, and enrolments work there. Note how long the restore takes and which steps will need repeating on launch day.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>Plan the production switch</h3>
+                <p>Pick a lower-traffic window, communicate when learners should pause work, and decide how to account for database changes since the rehearsal. Agree who will approve the switch and the checks that would trigger a rollback.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Check the live site</h3>
+                <p>Verify sign-in, course and file access, scheduled tasks, and email on the new site. Record who monitors the site, who can restore backups, and when to retire the previous server.</p>
+            </div>
+        </div>
+        <div class="mt-3rem">
+            <h3 class="mb-1rem">Who this is for</h3>
+            <p class="text-secondary">This is for Moodle owners changing hosts, upgrading an older installation, or moving from a server they can no longer maintain. Teams using <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>" style="text-decoration:underline;">IOMAD for multiple organizations</a> should include each organization's accounts, course assignments, and reporting access in the test plan.</p>
+        </div>
+    </div>
+</section>
+
 <!-- FAQ -->
 <section class="content-section">
     <div class="container" style="max-width:900px;">
         <h2 style="text-align:center;">Frequently asked questions</h2>
         <?php echo render_faq($hostingFaqs); ?>
             <?php echo render_references([['label' => 'Moodle Versions and support dates (Moodle Docs)', 'url' => 'https://docs.moodle.org/dev/Moodle_Versions'], ['label' => 'Moodle security recommendations (Moodle Docs)', 'url' => 'https://docs.moodle.org/en/Security_recommendations']]); ?>
-        <p style="font-size:0.85rem; color:var(--text-gray); margin-top:2rem; text-align:center;">Page last updated: October 2026</p>
     </div>
 </section>
 

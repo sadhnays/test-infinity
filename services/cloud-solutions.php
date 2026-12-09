@@ -8,10 +8,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $cloudFaqs = [
-    ['q' => 'What does cloud migration involve?', 'a' => 'We review your current servers and applications, choose the right AWS or Azure services, move data and applications in stages with backups at every step, and test everything before switching traffic to the new setup.'],
-    ['q' => 'Should we use AWS or Azure?', 'a' => 'Both are reliable. AWS has the widest range of services; Azure fits organisations already using Microsoft 365 and Entra ID. We recommend one after looking at your existing tools, budget and data-location needs.'],
-    ['q' => 'Can you reduce our cloud bill?', 'a' => 'Often, yes. We look for oversized servers, unused resources and missing caching, then suggest changes with the expected saving before making them.'],
-    ['q' => 'Do you provide ongoing cloud support?', 'a' => 'Yes. We offer monthly support for monitoring, updates, backups and scaling, with agreed response times.'],
+    ['q' => 'Can the application and database move separately?', 'a' => 'That depends on their dependencies and how often data changes. We check which components can move in stages and which need to switch together. For example, an application may need to read and write to its database throughout the move.'],
+    ['q' => 'What should we share for the initial assessment?', 'a' => 'Start with a list of the applications and environments, who uses them, where the data is stored and any periods when downtime would disrupt your team. Availability windows and integration details also help guide the first review.'],
+    ['q' => 'What should we check in a test migration?', 'a' => 'Check the workflows people rely on, including sign-in, reporting, file access and key integrations. Agree which checks must pass before switching the live system.'],
+    ['q' => 'Does adding capacity mean moving everything?', 'a' => 'A full migration may be unnecessary. We can review the current environment to see whether targeted changes such as caching, resizing or tuning the database address the problem.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -62,7 +62,7 @@ require_once __DIR__ . '/../includes/header.php';
                 <p class="text-secondary mb-1-5rem">Our cloud experts design scalable architectures that grow with your business, reducing costs while improving performance and reliability.</p>
                 <ul class="check-list">
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>AI-Enhanced Cloud Infrastructure</strong> - Smarter operations</span></li>
-                    <li><span class="li-icon">✓</span><span class="li-text"><strong>Seamless Cloud Migration</strong> - Zero data loss</span></li>
+                    <li><span class="li-icon">✓</span><span class="li-text"><strong>Planned Cloud Migration</strong> - Backups and checks</span></li>
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>AWS, Azure & Google Cloud</strong> - Multi-cloud expertise</span></li>
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>24/7 Monitoring & Support</strong> - Always on</span></li>
                 </ul>
@@ -71,8 +71,9 @@ require_once __DIR__ . '/../includes/header.php';
                 <div style="position:relative;">
                     <img width="1200" height="684" src="<?php echo asset('images/about/Cloud-ai.webp'); ?>" alt="Cloud hosting on AWS and Azure for LMS platforms" class="img-rounded" loading="lazy" srcset="<?php echo asset('images/about/Cloud-ai-480w.webp'); ?> 480w, <?php echo asset('images/about/Cloud-ai-768w.webp'); ?> 768w, <?php echo asset('images/about/Cloud-ai.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) calc(50vw - 44px), 556px">
                     <div class="exp-number-badge">
-                        <div class="exp-number">99.9%</div>
-                        <div class="exp-label">Uptime Guarantee</div>
+                        <!-- TODO: fact chahiye -->
+                        <div class="exp-number">Cloud</div>
+                        <div class="exp-label">Uptime Monitoring</div>
                     </div>
                 </div>
             </div>
@@ -97,7 +98,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fas fa-route" aria-hidden="true"></i>
                 </div>
                 <h4>Cloud Migration</h4>
-                <p>Seamless migration from on-premise to cloud with zero data loss and minimal downtime. Support for legacy systems and modern applications.</p>
+                <p>Move legacy systems and modern applications from on-premises infrastructure to the cloud with staged tests, backups and a planned cutover.</p>
             </div>
             <!-- Feature 2 -->
             <div class="feature-card" data-aos="zoom-in">
@@ -129,7 +130,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fab fa-microsoft" aria-hidden="true"></i>
                 </div>
                 <h4>Azure Cloud</h4>
-                <p>Microsoft Azure implementation, migration, and management. Integrate with existing Microsoft ecosystem seamlessly.</p>
+                <p>Implement and manage Microsoft Azure services alongside the Microsoft tools your team already uses.</p>
             </div>
             <!-- Feature 6 -->
             <div class="feature-card" data-aos="zoom-in">
@@ -149,31 +150,35 @@ require_once __DIR__ . '/../includes/header.php';
 <section id="process" class="content-section">
     <div class="container">
         <div class="section-header anim-fade-up" data-aos="fade-up">
-            <div class="section-tag">Our Process</div>
+            <div class="section-tag">How we work</div>
             <h2>Cloud Migration <span class="gradient-text">Process</span></h2>
-            <p class="lead">A structured approach to ensure smooth, risk-free cloud adoption.</p>
+            <p class="lead">Plan the move around the systems and workflows your team needs every day.</p>
         </div>
         <div class="grid grid-4 stagger mt-3rem">
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">1</div>
-                <h4>Assessment</h4>
-                <p>Evaluate current infrastructure, identify dependencies, and create a tailored cloud strategy.</p>
+                <h4>Map the current setup</h4>
+                <p>We list your applications, data stores and dependencies, then ask when each system is busiest. A course portal with scheduled exams needs a different cutover window from an internal reporting tool. This also gives both teams a list of workflows to verify after the move.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">2</div>
-                <h4>Architecture</h4>
-                <p>Design scalable cloud architecture with AI integration points and security best practices.</p>
+                <h4>Plan the target environment</h4>
+                <p>We choose cloud services around your requirements for capacity, access, backups and maintenance. For a learning platform, <a href="<?php echo e(base_url('services/hosting-migration.php')); ?>" style="text-decoration:underline;">Moodle hosting and migration</a> can cover upgrades and application setup alongside the move. The plan records where data will sit and which tasks the support team will need to handle.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">3</div>
-                <h4>Migration</h4>
-                <p>Execute phased migration with minimal downtime, data integrity checks, and rollback plans.</p>
+                <h4>Test before switching traffic</h4>
+                <p>We move a copy to the target environment, check that the data and key workflows behave as expected, and agree on the order of the live move, including a fallback plan. Test results inform the cutover checklist and show which issues still need attention.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">4</div>
-                <h4>Optimization</h4>
-                <p>Continuous monitoring, cost optimization, and performance tuning for your cloud environment.</p>
+                <h4>Review the live environment</h4>
+                <p>After the switch, monitoring helps separate a capacity issue from an application issue. We review actual usage, cost and performance before proposing changes to resource sizes, caching or deployment steps. That gives you a basis for deciding which adjustments are worth making as usage changes.</p>
             </div>
+        </div>
+        <div class="mt-3rem">
+            <h3 class="mb-1rem">Who this is for</h3>
+            <p class="text-secondary">Cloud migration is relevant for organizations replacing older servers, preparing for busier periods or moving a web application into managed infrastructure. Training providers running <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>" style="text-decoration:underline;">an IOMAD multi-tenant LMS</a> may also need to confirm that company access, course delivery and reports still work after the move. The same planning is useful when an existing setup makes deployments, backups or recovery difficult to manage.</p>
         </div>
     </div>
 </section>
