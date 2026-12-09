@@ -6,8 +6,8 @@ $activePage = 'services';
 require_once 'includes/header.php';
 ?>
 
-    <section class="header-section">
-        <div class="content-wrapper-container">
+    <section class="header-section page-hero">
+        <div class="container content-wrapper-container">
             <div class="container-fluid">
                 <div class="row">
                     <div class="col-lg-12">

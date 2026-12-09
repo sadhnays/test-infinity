@@ -69,7 +69,7 @@ require_once __DIR__ . '/../includes/header.php';
 <section class="page-hero">
     <div class="container">
         <div class="anim-fade-up">
-            <div style="margin-bottom:1.5rem; display:inline-flex; background:rgba(0,204,255,0.2); padding:0.5rem 1rem; border-radius:50px; border:1px solid #00ccff; color:#00ccff;">
+            <div class="hero-label" style="margin-bottom:1.5rem; display:inline-flex; padding:0.5rem 1rem; border-radius:50px;">
                 <i class="fab fa-joomla" style="margin-right:0.5rem;"></i> CMS Solutions
             </div>
             <h1>Joomla <span class="gradient-text">Development</span></h1>

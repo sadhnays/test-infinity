@@ -256,7 +256,7 @@ require_once 'includes/header.php';
     <!-- Footer CTA -->
     <section class="content-section bg-alt">
         <div class="container">
-            <div class="cta-section anim-fade-up cta-narrow premium-cta" data-aos="fade-up">
+            <div class="cta-section anim-fade-up cta-narrow premium-cta about-consultation" data-aos="fade-up">
                 <h2 class="cta-title">Ready to Design Your <span class="cta-highlight">Enterprise Platform?</span></h2>
                 <p class="cta-text">Let's discuss how our consulting expertise, custom software development, and AI tools can transform your business.</p>
                 <a href="<?php echo base_url('contact.php'); ?>" class="btn cta-btn">

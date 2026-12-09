@@ -5123,6 +5123,41 @@ body .gradient-text {
     display: none;
 }
 
+/* Inner-page palette from the Blog hero. */
+body.inner-page :is(.page-hero, .product-hero) {
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(135deg, #041E4D 0%, #0B3D91 54%, #2563EB 100%);
+    color: var(--white);
+}
+
+body.inner-page :is(.page-hero, .product-hero)::before {
+    content: '';
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: linear-gradient(rgba(0, 0, 0, 0.75), transparent);
+    opacity: 1;
+}
+
+body.inner-page .page-hero > .hero-grid {
+    display: none;
+}
+
+body.inner-page :is(.page-hero, .product-hero) h1 {
+    color: var(--white);
+}
+
+body.inner-page :is(.page-hero, .product-hero) p {
+    color: #F2F6FF;
+}
+
 /* ===== Chat launcher ===== */
 body .chatbot-toggle {
     background: var(--mark) !important;
@@ -5140,6 +5175,17 @@ body .chatbot-toggle:hover {
     background: rgba(245,247,251, 0.14);
     color: var(--chalk);
     border-color: transparent;
+}
+
+body.inner-page .page-hero :is(.badge, .badge-primary, .hero-label) {
+    background: rgba(4, 30, 77, 0.42);
+    color: #A5F3FC;
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+body.inner-page .page-hero .hero-label {
+    border-width: 1px;
+    border-style: solid;
 }
 
 /* ===== Closing call to action ===== */
@@ -5163,6 +5209,22 @@ body .cta-fullwidth .btn:last-child {
     background: transparent;
     color: var(--white);
     border: 2px solid rgba(245,247,251, 0.45);
+}
+
+/* Clip the glow without scrolling the consultation panel when its link receives focus. */
+.cta-section.premium-cta.about-consultation {
+    overflow: clip;
+}
+
+.cta-section.about-consultation .cta-btn:is(:hover, :focus-visible) {
+    background: var(--mark-hover);
+    border-color: var(--mark-hover);
+    color: var(--white);
+}
+
+.cta-section.about-consultation .cta-btn:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
 }
 
 /* ===== Footer ===== */

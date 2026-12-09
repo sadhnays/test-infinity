@@ -269,7 +269,7 @@ $breadcrumbSchema = $indexable ? breadcrumb_schema($pageTitle, $canonical) : nul
     </script>
 <?php endif; ?>
 </head>
-<body>
+<body<?php echo $activePage === 'home' ? '' : ' class="inner-page"'; ?>>
 <!--email_off-->
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P7V2VKMT"
