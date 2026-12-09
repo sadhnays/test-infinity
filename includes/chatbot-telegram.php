@@ -5,7 +5,19 @@ function send_chatbot_telegram_alert(?string $leadId, bool $emailSent): void
 {
     $url = getenv('INFINITY_HERMES_LEAD_WEBHOOK_URL');
     $secret = getenv('INFINITY_HERMES_LEAD_WEBHOOK_SECRET');
-    if (!$url || !$secret) {
+
+    // Shared hosting can keep credentials beside the document root, with mode 0600.
+    if (!$url && !$secret) {
+        $configPath = dirname(__DIR__, 2) . '/.infinity-hermes-leads.json';
+        $permissions = @fileperms($configPath);
+        if (is_int($permissions) && ($permissions & 0077) === 0 && is_readable($configPath)) {
+            $config = json_decode(file_get_contents($configPath), true);
+            $url = $config['url'] ?? '';
+            $secret = $config['secret'] ?? '';
+        }
+    }
+
+    if (!is_string($url) || $url === '' || !is_string($secret) || $secret === '') {
         return;
     }
 
@@ -46,6 +58,9 @@ function send_chatbot_telegram_alert(?string $leadId, bool $emailSent): void
         CURLOPT_CONNECTTIMEOUT_MS => 650,
         CURLOPT_TIMEOUT_MS => 2000,
     ]);
+    if ($loopback) {
+        curl_setopt($request, CURLOPT_NOPROXY, '*');
+    }
     $response = curl_exec($request);
     $statusCode = curl_getinfo($request, CURLINFO_HTTP_CODE);
     curl_close($request);
