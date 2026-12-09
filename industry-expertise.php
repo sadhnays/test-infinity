@@ -17,6 +17,23 @@ require_once 'includes/header.php';
 ?>
 
 <style>
+    body {
+        overflow-x: clip;
+    }
+
+    .industry-expertise {
+        --industry-header-height: 90px;
+        --industry-nav-height: 80px;
+    }
+
+    .sticky-nav-wrapper ~ .content-section[id] {
+        scroll-margin-top: calc(var(--industry-header-height) + var(--industry-nav-height) + 8px);
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
     /* Sticky Navigation Wrapper */
     .sticky-nav-wrapper {
         background: rgba(255, 255, 255, 0.85);
@@ -25,15 +42,15 @@ require_once 'includes/header.php';
         border-bottom: 1px solid var(--border);
         padding: 0.85rem 0;
         position: sticky;
-        top: 80px;
+        top: var(--industry-header-height);
         z-index: 900;
-        transition: var(--transition);
     }
     
     .sticky-nav-links {
         display: flex;
         gap: 0.75rem;
         overflow-x: auto;
+        overscroll-behavior-x: contain;
         scrollbar-width: none;
         -ms-overflow-style: none;
         padding: 0.25rem 0;
@@ -116,6 +133,7 @@ require_once 'includes/header.php';
     }
 </style>
 
+<main class="industry-expertise">
 <section class="page-hero">
     <div class="hero-grid"></div>
     <div class="hero-scan-line"></div>
@@ -132,10 +150,10 @@ require_once 'includes/header.php';
 </section>
 
 <!-- Sticky Anchor Quick-Jump Menu -->
-<div class="sticky-nav-wrapper" id="stickyNavWrapper">
+<nav class="sticky-nav-wrapper" id="stickyNavWrapper" aria-label="Industry sections" data-native-anchor-scroll>
     <div class="container">
         <div class="sticky-nav-links">
-            <a href="#it-training" class="sticky-nav-link active"><i class="fas fa-laptop-code"></i> IT Training</a>
+            <a href="#it-training" class="sticky-nav-link active" aria-current="location"><i class="fas fa-laptop-code"></i> IT Training</a>
             <a href="#education" class="sticky-nav-link"><i class="fas fa-graduation-cap"></i> Education</a>
             <a href="#corporate-training" class="sticky-nav-link"><i class="fas fa-chalkboard-user"></i> Corporate</a>
             <a href="#healthcare" class="sticky-nav-link"><i class="fas fa-heart-pulse"></i> Healthcare</a>
@@ -147,7 +165,7 @@ require_once 'includes/header.php';
             <a href="#government" class="sticky-nav-link"><i class="fas fa-landmark"></i> Government</a>
         </div>
     </div>
-</div>
+</nav>
 
 <!-- 1. IT & Software Training Section -->
 <section class="content-section" id="it-training">
@@ -555,55 +573,63 @@ require_once 'includes/header.php';
     </div>
 </section>
 
+</main>
+
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-    const sections = document.querySelectorAll('.content-section[id]');
-    const navLinks = document.querySelectorAll('.sticky-nav-link');
+    const stickyNav = document.getElementById('stickyNavWrapper');
+    const strip = stickyNav.querySelector('.sticky-nav-links');
+    const header = document.getElementById('navbar');
+    const main = stickyNav.closest('main');
+    const items = Array.from(strip.querySelectorAll('.sticky-nav-link'), link => ({
+        link,
+        section: document.getElementById(link.hash.slice(1))
+    }));
+    let active = items[0];
+    let frame = 0;
 
-    // Scroll Spy using IntersectionObserver
-    const observerOptions = {
-        root: null,
-        rootMargin: '-120px 0px -60% 0px',
-        threshold: 0
-    };
+    function updateActiveLink() {
+        frame = 0;
+        // The fixed header shrinks while a jump from the hero is in progress.
+        const readingLine = stickyNav.getBoundingClientRect().bottom + 32;
+        let next = items[0];
+        for (const item of items) {
+            if (item.section.getBoundingClientRect().top > readingLine) break;
+            next = item;
+        }
+        if (next === active) return;
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const id = entry.target.getAttribute('id');
-                navLinks.forEach(link => {
-                    if (link.getAttribute('href') === `#${id}`) {
-                        link.classList.add('active');
-                        link.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-                    } else {
-                        link.classList.remove('active');
-                    }
-                });
-            }
-        });
-    }, observerOptions);
+        active.link.classList.remove('active');
+        active.link.removeAttribute('aria-current');
+        active = next;
+        active.link.classList.add('active');
+        active.link.setAttribute('aria-current', 'location');
 
-    sections.forEach(section => {
-        observer.observe(section);
-    });
+        const stripBounds = strip.getBoundingClientRect();
+        const linkBounds = active.link.getBoundingClientRect();
+        if (linkBounds.left < stripBounds.left || linkBounds.right > stripBounds.right) {
+            // Move only the tab strip. Scrolling the link into view can also move the page.
+            strip.scrollLeft += linkBounds.left - stripBounds.left
+                - (strip.clientWidth - linkBounds.width) / 2;
+        }
+    }
 
-    // Smooth scroll for nav links
-    navLinks.forEach(link => {
-        link.addEventListener('click', (e) => {
-            e.preventDefault();
-            const targetId = link.getAttribute('href');
-            const targetElement = document.querySelector(targetId);
-            if (targetElement) {
-                const headerHeight = document.getElementById('navbar') ? document.getElementById('navbar').offsetHeight : 80;
-                const stickyNavHeight = document.getElementById('stickyNavWrapper') ? document.getElementById('stickyNavWrapper').offsetHeight : 65;
-                const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - (headerHeight + stickyNavHeight - 2);
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
+    function scheduleUpdate() {
+        if (!frame) frame = requestAnimationFrame(updateActiveLink);
+    }
+
+    function measureNavigation() {
+        main.style.setProperty('--industry-header-height', header.offsetHeight + 'px');
+        main.style.setProperty('--industry-nav-height', stickyNav.offsetHeight + 'px');
+        scheduleUpdate();
+    }
+
+    const navigationObserver = new ResizeObserver(measureNavigation);
+    navigationObserver.observe(header);
+    navigationObserver.observe(stickyNav);
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', measureNavigation);
+    measureNavigation();
 });
 </script>
 

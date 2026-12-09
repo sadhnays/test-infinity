@@ -107,6 +107,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // ===== Smooth Scroll for Anchor Links =====
     document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+        if (anchor.closest('[data-native-anchor-scroll]')) return;
+
         anchor.addEventListener('click', function(e) {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
