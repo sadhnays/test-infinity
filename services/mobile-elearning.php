@@ -7,10 +7,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $mobileFaqs = [
-    ['q' => 'Can learners use Moodle on their phones?', 'a' => 'Yes. Moodle works in mobile browsers, and the official Moodle app for iOS and Android lets learners download courses and study offline. We set up and brand the app experience, or build a custom app when you need features the standard app does not offer.'],
-    ['q' => 'Do you build custom iOS and Android apps for an LMS?', 'a' => 'Yes. We build native or cross-platform apps that use the same accounts, courses and progress as your Moodle or LearnDash site, so learners can switch between phone and laptop.'],
-    ['q' => 'Can courses work offline?', 'a' => 'Yes, for most content types. Learners download lessons, videos and quizzes while online, study offline, and their progress syncs when they reconnect.'],
-    ['q' => 'Will our existing courses work on mobile?', 'a' => 'Most do. We review your courses, fix layouts and media that do not work on small screens, and test on real iOS and Android devices before launch.'],
+    ['q' => 'Should learners use a browser or a mobile app?', 'a' => 'Start with the browser version if learners mainly need access while online. Consider the app for supported downloads or notifications. Pilot the same lesson in both so you can compare the experience.'],
+    ['q' => 'Can we start with one course?', 'a' => 'Yes. Pick a course with readings, videos, and assessments. Use it to identify recurring problems and build a checklist for course authors.'],
+    ['q' => 'What happens when an internet connection drops?', 'a' => 'Treat this as a test case for each activity. Check whether the learner can reopen their work and whether submitted progress appears after reconnection. Make connection requirements clear in the course instructions.'],
+    ['q' => 'How should we use learning reminders?', 'a' => 'Tie reminders to a useful event, such as an assignment deadline or a newly available lesson. Keep the deadline visible in the course so learners can find it even when notifications are off.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -219,7 +219,7 @@ require_once __DIR__ . '/../includes/header.php';
     </div>
 </section>
 
-<?php echo render_summary_box('Mobile e-learning lets people take courses on phones and tablets, online or offline. Moodle has an official app for iOS and Android. Infinity SoftHub configures and brands the app experience, makes existing courses work well on small screens, or builds custom apps connected to your Moodle or LearnDash site.'); ?>
+<?php echo render_summary_box('Mobile e-learning lets people take courses on phones and tablets, online or offline. Moodle has an official app for iOS and Android. Infinity SoftHub Technologies configures and brands the app experience, makes existing courses work well on small screens, or builds custom apps connected to your Moodle or LearnDash site.'); ?>
 
 
 <!-- Service Overview -->
@@ -228,9 +228,9 @@ require_once __DIR__ . '/../includes/header.php';
         <div class="content-grid-2 anim-fade-right">
             <div>
                 <h2 style="margin-bottom:1.5rem;">Learn Anywhere, <span class="gradient-text">Anytime</span></h2>
-                <p style="margin-bottom:1.5rem; color:var(--text-secondary);">In today's fast-paced world, learning must happen on-the-go. Our mobile e-Learning solutions deliver engaging, responsive experiences across all devices.</p>
+                <p style="margin-bottom:1.5rem; color:var(--text-secondary);">Mobile learning lets people resume a course from a phone or tablet when they are away from a desk.</p>
                 <ul class="check-list" style="list-style:none; padding:0; margin:1.5rem 0;">
-                    <li><strong>Responsive Design</strong> - Flawless experience on all screen sizes</li>
+                    <li><strong>Responsive Design</strong> - Layouts for phones, tablets and desktops</li>
                     <li><strong>Offline Access</strong> - Download content for offline learning</li>
                     <li><strong>Push Notifications</strong> - Keep learners engaged and on track</li>
                     <li><strong>Progress Sync</strong> - Seamless sync across all devices</li>
@@ -264,7 +264,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fa fa-mobile-alt"></i>
                 </div>
                 <h4>Responsive LMS Design</h4>
-                <p style="color:var(--text-secondary);">Fully responsive learning platforms that adapt perfectly to smartphones, tablets, and desktop computers.</p>
+                <p style="color:var(--text-secondary);">Responsive layouts adapt to phones, tablets and desktop computers.</p>
             </div>
             <div class="feature-card anim-fade-left">
                 <div class="feature-icon">
@@ -285,7 +285,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fa fa-sync-alt"></i>
                 </div>
                 <h4>Cross-Device Sync</h4>
-                <p style="color:var(--text-secondary);">Progress and data sync seamlessly across all devices - start on mobile, continue on desktop.</p>
+                <p style="color:var(--text-secondary);">Start an activity on one device and continue on another once the LMS receives the progress update.</p>
             </div>
             <div class="feature-card anim-fade-right">
                 <div class="feature-icon">
@@ -323,36 +323,40 @@ require_once __DIR__ . '/../includes/header.php';
 <section class="content-section">
     <div class="container">
         <div class="section-header anim-fade-up">
-            <div class="section-tag" style="display:inline-block; background:rgba(0,204,255,0.2); padding:0.5rem 1rem; border-radius:50px; color:#00ccff; font-size:0.9rem; text-transform:uppercase; letter-spacing:2px; margin-bottom:1rem;">Our Process</div>
+            <div class="section-tag" style="display:inline-block; background:rgba(0,204,255,0.2); padding:0.5rem 1rem; border-radius:50px; color:#00ccff; font-size:0.9rem; text-transform:uppercase; letter-spacing:2px; margin-bottom:1rem;">How we work</div>
             <h2>Development <span class="gradient-text">Lifecycle</span></h2>
-            <p class="lead">A proven approach to deliver engaging mobile learning experiences.</p>
+            <p class="lead">Start with a sample of your courses and test how people learn on their own devices.</p>
         </div>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:2rem; margin-top:3rem;">
             <div class="process-step" data-aos="fade-up">
                 <div class="step-number">1</div>
-                <h4>Requirements</h4>
-                <p style="color:var(--text-secondary);">Understand learner needs</p>
+                <h4>Choose the first courses</h4>
+                <p style="color:var(--text-secondary);">Start with courses people take away from a desk. Determine which activities need a phone and where a mobile browser is sufficient. Scope any <a href="<?php echo e(base_url('services/moodle-all-development.php')); ?>" style="text-decoration:underline;">Moodle platform changes</a> before redesigning the courses.</p>
             </div>
             <div class="process-step" data-aos="fade-up" data-aos-delay="100">
                 <div class="step-number">2</div>
-                <h4>Design</h4>
-                <p style="color:var(--text-secondary);">Mobile-first UI/UX</p>
+                <h4>Adapt the learning materials</h4>
+                <p style="color:var(--text-secondary);">Review wide tables, long pages, and interactions that depend on a mouse. Break lessons into single tasks and check that captions, instructions, and quiz feedback are legible on a phone without zooming.</p>
             </div>
             <div class="process-step" data-aos="fade-up" data-aos-delay="200">
                 <div class="step-number">3</div>
-                <h4>Develop</h4>
-                <p style="color:var(--text-secondary);">Build LMS & apps</p>
+                <h4>Define offline use</h4>
+                <p style="color:var(--text-secondary);">List which activities should be available without a connection. Check download size and access requirements for each item. Tell learners which steps, such as submitting certain activities or opening external resources, require a connection.</p>
             </div>
             <div class="process-step" data-aos="fade-up" data-aos-delay="300">
                 <div class="step-number">4</div>
-                <h4>Test</h4>
-                <p style="color:var(--text-secondary);">Cross-platform QA</p>
+                <h4>Verify progress and reporting</h4>
+                <p style="color:var(--text-secondary);">Take a sample lesson offline, reconnect, and verify which activity completions and quiz attempts reach the LMS. Repeat the test after switching devices so instructors can see what will appear in their reports.</p>
             </div>
             <div class="process-step" data-aos="fade-up" data-aos-delay="400">
                 <div class="step-number">5</div>
-                <h4>Deploy</h4>
-                <p style="color:var(--text-secondary);">Launch & support</p>
+                <h4>Run a learner pilot</h4>
+                <p style="color:var(--text-secondary);">Ask a small group to finish a course on their own phones. Look for confusing navigation and oversized downloads. Fix the sample course before updating the catalogue.</p>
             </div>
+        </div>
+        <div class="mt-3rem">
+            <h3 class="mb-1rem">Who this is for</h3>
+            <p class="text-secondary">Mobile e-learning suits schools where students use different devices, training teams whose staff work away from desks, and course providers whose learners have limited connectivity. Teams planning a new course site can review <a href="<?php echo e(base_url('services/lms-solutions.php')); ?>" style="text-decoration:underline;">LMS options for course delivery and reporting</a> alongside mobile access.</p>
         </div>
     </div>
 </section>
@@ -386,7 +390,6 @@ require_once __DIR__ . '/../includes/header.php';
     <div class="container" style="max-width:900px;">
         <h2 style="text-align:center;">Frequently asked questions</h2>
         <?php echo render_faq($mobileFaqs); ?>
-        <p style="font-size:0.85rem; color:var(--text-gray); margin-top:2rem; text-align:center;">Page last updated: October 2026</p>
     </div>
 </section>
 

@@ -8,10 +8,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $marketingFaqs = [
-    ['q' => 'How long does SEO take to show results?', 'a' => 'Most sites see early movement in two to three months and steadier results after six months, depending on competition, content and the site\'s technical health.'],
-    ['q' => 'Do you guarantee first-page rankings?', 'a' => 'No. No one can honestly guarantee rankings. We do promise clear monthly reports showing the work done and how traffic, rankings and leads change.'],
-    ['q' => 'Which marketing channels do you handle?', 'a' => 'Search engine optimisation, Google and social media ads, social media content, email campaigns and analytics setup.'],
-    ['q' => 'Can you market an online course or LMS?', 'a' => 'Yes. We help education and training businesses promote courses with SEO, landing pages and paid campaigns, and track enrolments as conversions.'],
+    ['q' => 'Can we start with SEO without running ads?', 'a' => 'Yes. We can review how public pages are structured and which search terms match what you offer, then identify content and technical fixes before considering paid campaigns.'],
+    ['q' => 'What should a public course page explain?', 'a' => 'Give visitors the course topic, intended learner, format and how to enrol. The page should supply enough information for someone deciding whether the course fits. Include prerequisites and start dates when you know them.'],
+    ['q' => 'Can we track enquiries separately from enrolments?', 'a' => 'If both actions are available on the site, they can be measured separately. We agree which events count before reporting which campaigns contributed to them.'],
+    ['q' => 'How do you measure progress without promising a ranking?', 'a' => 'We report what changed on your site and review search impressions, visits and enquiries over time. Search positions vary, so we assess them alongside whether relevant visitors are finding the right pages and taking the next step.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -62,7 +62,7 @@ require_once __DIR__ . '/../includes/header.php';
                 <p class="text-secondary mb-1-5rem">From LMS platforms to web applications, we help you market your digital products effectively to your target audience.</p>
                 <ul class="check-list">
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>AI-Powered Campaign Optimization</strong> - Smarter ad spend, better results</span></li>
-                    <li><span class="li-icon">✓</span><span class="li-text"><strong>SEO for Web & LMS Platforms</strong> - Rank higher in search results</span></li>
+                    <li><span class="li-icon">✓</span><span class="li-text"><strong>SEO for Web &amp; LMS Platforms</strong> - Improve search visibility</span></li>
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>Social Media & Content Marketing</strong> - Engage your audience</span></li>
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>Performance Analytics & Reporting</strong> - Measure what matters</span></li>
                 </ul>
@@ -97,7 +97,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fas fa-search" aria-hidden="true"></i>
                 </div>
                 <h4>Search Engine Optimization</h4>
-                <p>Technical SEO, keyword optimization, and content strategies to rank your web and LMS platforms higher in search results.</p>
+                <p>Technical SEO, keyword research and content planning for public pages on websites and learning platforms.</p>
             </div>
             <!-- Feature 2 -->
             <div class="feature-card" data-aos="zoom-in">
@@ -113,7 +113,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fas fa-ad" aria-hidden="true"></i>
                 </div>
                 <h4>PPC & Paid Ads</h4>
-                <p>Google Ads, social media ads, and retargeting campaigns managed by AI for maximum ROI and conversion.</p>
+                <p>Review spending and conversions for Google Ads, social media ads and retargeting campaigns.</p>
             </div>
             <!-- Feature 4 -->
             <div class="feature-card" data-aos="zoom-in">
@@ -149,31 +149,35 @@ require_once __DIR__ . '/../includes/header.php';
 <section id="process" class="content-section">
     <div class="container">
         <div class="section-header anim-fade-up" data-aos="fade-up">
-            <div class="section-tag">Our Process</div>
+            <div class="section-tag">How we work</div>
             <h2>Marketing Process <span class="gradient-text">We Follow</span></h2>
-            <p class="lead">A data-driven approach to digital marketing that delivers measurable results.</p>
+            <p class="lead">Set a goal for each campaign and use the results to decide what to change.</p>
         </div>
         <div class="grid grid-4 stagger mt-3rem">
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">1</div>
-                <h4>Research</h4>
-                <p>Analyze your market, competitors, and target audience using AI-powered research tools.</p>
+                <h4>Choose a goal and audience</h4>
+                <p>We start with the action you want someone to take, such as sending an enquiry or enrolling in a course. We review the audience, search terms and existing pages connected to that goal. That gives each channel a clear role in the campaign.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">2</div>
-                <h4>Strategy</h4>
-                <p>Develop customized marketing strategy with AI-optimized channel selection and budget allocation.</p>
+                <h4>Review the landing pages</h4>
+                <p>We check whether a visitor can understand the offer and take the next step. For businesses using <a href="<?php echo e(base_url('services/learndash-development.php')); ?>" style="text-decoration:underline;">LearnDash to sell or deliver courses</a>, this can mean reviewing public course pages separately from signed-in lessons. We also look for missing details that visitors need before they can decide.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">3</div>
-                <h4>Execute</h4>
-                <p>Launch campaigns across selected channels with AI-driven content creation and ad placement.</p>
+                <h4>Launch with conversion tracking</h4>
+                <p>We agree which actions to track before running paid search, social or email campaigns. Checking the path from the first click to an enquiry helps the team interpret campaign reports after launch. Where tracking allows, we keep results for different actions and channels separate.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">4</div>
-                <h4>Optimize</h4>
-                <p>Continuous AI-powered optimization based on performance data to maximize ROI.</p>
+                <h4>Review what people did</h4>
+                <p>We compare visits and spend with completed actions. If a campaign brings relevant visitors but few sign-ups, we review the search terms, landing page and enrolment path before suggesting where to adjust. The changes can then be assessed against the same goal.</p>
             </div>
+        </div>
+        <div class="mt-3rem">
+            <h3 class="mb-1rem">Who this is for</h3>
+            <p class="text-secondary">Digital marketing can help businesses that want clearer product enquiries and education or training providers promoting public courses. Teams planning <a href="<?php echo e(base_url('services/lms-solutions.php')); ?>" style="text-decoration:underline;">an LMS for corporate training or online learning</a> can use the same approach to separate public information about their offer from course material intended for enrolled learners. A software business might focus on demo requests, while a training team could measure course enquiries and enrolments separately for each course.</p>
         </div>
     </div>
 </section>

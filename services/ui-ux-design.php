@@ -8,10 +8,10 @@ require_once __DIR__ . '/../includes/config.php';
 require_once __DIR__ . '/../includes/functions.php';
 
 $uxFaqs = [
-    ['q' => 'What is the difference between UI and UX design?', 'a' => 'UX design is about how a product works: the user flows, structure and ease of use. UI design is how it looks: layout, colours, type and components. We do both, starting with UX.'],
-    ['q' => 'Which tools do you design in?', 'a' => 'Mainly Figma, with clickable prototypes you can test and share before any code is written.'],
-    ['q' => 'Can you redesign an existing LMS or web app?', 'a' => 'Yes. We review the current product, find where users struggle, and redesign key screens without forcing a full rebuild.'],
-    ['q' => 'Who owns the code and designs?', 'a' => 'You do. All custom code, designs and documentation created for your project are handed over to you at the end.'],
+    ['q' => 'What can we test in a clickable prototype?', 'a' => 'People can try tasks like finding a course, submitting a form or opening a report. A prototype helps identify unclear steps before developers build them. A few well-chosen tasks give reviewers something concrete to respond to.'],
+    ['q' => 'Can you design for phones as well as desktop?', 'a' => 'Yes. We consider how navigation, text and controls fit smaller screens and how important actions can remain easy to find and use across devices.'],
+    ['q' => 'Can you start with one difficult workflow?', 'a' => 'Yes. Start with the workflow and the people who use it. We can focus on the screens and interactions the task needs before extending the design elsewhere.'],
+    ['q' => 'What does the design team hand over?', 'a' => 'The handoff can include Figma files, a clickable prototype and notes on how the layouts should behave. We also document states a static screen can miss, such as empty results, form errors and confirmation messages.'],
 ];
 $pageSchema = json_encode([
     '@context' => 'https://schema.org',
@@ -113,7 +113,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fas fa-mobile-alt" aria-hidden="true"></i>
                 </div>
                 <h4>Mobile App Design</h4>
-                <p>Native and cross-platform mobile app designs for iOS and Android. Optimized for usability and engagement.</p>
+                <p>Design native and cross-platform iOS and Android interfaces around the tasks people need to complete.</p>
             </div>
             <!-- Feature 4 -->
             <div class="feature-card" data-aos="zoom-in">
@@ -137,7 +137,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <i class="fas fa-robot" aria-hidden="true"></i>
                 </div>
                 <h4>AI-Driven Design</h4>
-                <p>Leverage AI tools for automated layout suggestions, color palette optimization, and accessibility compliance.</p>
+                <p>Use AI tools to explore layout and color options, then review them against the design and accessibility requirements.</p>
             </div>
         </div>
     </div>
@@ -149,31 +149,35 @@ require_once __DIR__ . '/../includes/header.php';
 <section id="process" class="content-section">
     <div class="container">
         <div class="section-header anim-fade-up" data-aos="fade-up">
-            <div class="section-tag">Our Process</div>
+            <div class="section-tag">How we work</div>
             <h2>Design Process <span class="gradient-text">We Follow</span></h2>
-            <p class="lead">A user-centered design process that delivers results-driven digital experiences.</p>
+            <p class="lead">Build the design around a few important tasks and test them before development.</p>
         </div>
         <div class="grid grid-4 stagger mt-3rem">
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">1</div>
-                <h4>Discover</h4>
-                <p>Understand business goals, target audience, and user needs through stakeholder interviews and market research.</p>
+                <h4>Identify the key tasks</h4>
+                <p>We review what people need to do and where they get stuck. A learner trying to resume a course and a manager looking for completion information may use the same platform differently. We use interviews and current screens to understand which problems affect a real task.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">2</div>
-                <h4>Define</h4>
-                <p>Create user personas, journey maps, and information architecture to guide the design process.</p>
+                <h4>Map out the screens</h4>
+                <p>We organize navigation, content and actions around those tasks. For <a href="<?php echo e(base_url('services/moodle-all-development.php')); ?>" style="text-decoration:underline;">a custom Moodle theme</a>, we consider how learners move between the dashboard, course pages, activities and progress information. Early wireframes help teams review page structure before deciding on the visual details.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">3</div>
-                <h4>Design</h4>
-                <p>Develop wireframes, prototypes, and high-fidelity designs with iterative feedback from stakeholders.</p>
+                <h4>Prototype and review</h4>
+                <p>A clickable prototype lets people try the important steps before development. We use feedback to revise labels, navigation and layout, then review how the screens fit on smaller devices. The review can also cover keyboard navigation and how the interface communicates the current step.</p>
             </div>
             <div class="process-step" data-aos="zoom-in">
                 <div class="step-number">4</div>
-                <h4>Deliver</h4>
-                <p>Hand off design assets, style guides, and specifications to development team for implementation.</p>
+                <h4>Prepare the handoff</h4>
+                <p>We document reusable components, screen states and interaction details. This gives developers a reference when implementing the design, including how it should respond when content is loading or a form returns an error. The team can refer back to the agreed design as they build and review the interface.</p>
             </div>
+        </div>
+        <div class="mt-3rem">
+            <h3 class="mb-1rem">Who this is for</h3>
+            <p class="text-secondary">UI/UX design is useful for teams planning a new digital product or improving an interface they already operate. An education team may need clearer course navigation, while a training provider considering <a href="<?php echo e(base_url('services/iomad-multi-tenant-lms.php')); ?>" style="text-decoration:underline;">IOMAD for multiple organizations</a> may need distinct views for learners, company managers and platform administrators. The work can also support teams simplifying a form, improving a dashboard or making existing software easier to use on a phone.</p>
         </div>
     </div>
 </section>
