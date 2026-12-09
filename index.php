@@ -346,7 +346,7 @@ require_once 'includes/header.php';
                 <div class="hero-right-visual" data-aos="fade-left" data-aos-delay="200">
                     <div class="visual-glow"></div>
                     <div class="visual-image-wrapper">
-                        <img width="1024" height="1024" src="<?php echo asset('images/hero_tech_visual.webp'); ?>" srcset="<?php echo asset('images/hero_tech_visual-480w.webp'); ?> 480w, <?php echo asset('images/hero_tech_visual-768w.webp'); ?> 768w, <?php echo asset('images/hero_tech_visual.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 520px" alt="Illustration of connected learning, cloud, and software tools" class="hero-premium-image" fetchpriority="high" decoding="async">
+                        <img width="1024" height="1024" src="<?php echo asset('images/homepage-lms-dashboard.webp'); ?>" srcset="<?php echo asset('images/homepage-lms-dashboard-480w.webp'); ?> 480w, <?php echo asset('images/homepage-lms-dashboard-768w.webp'); ?> 768w, <?php echo asset('images/homepage-lms-dashboard.webp'); ?> 1024w" sizes="(max-width: 442px) calc(100vw - 42px), 400px" alt="Concept illustration of an LMS dashboard with courses, progress bars, and upcoming lessons" class="hero-premium-image" fetchpriority="high" decoding="async">
                     </div>
                     <!-- Floating glassmorphic cards -->
                     <div class="floating-glass-card card-top">
@@ -1408,7 +1408,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/moodle-all-development.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up">
                         <div class="service-image-wrapper">
-                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_moodle.webp'); ?>" srcset="<?php echo asset('images/about/service_moodle-480w.webp'); ?> 480w, <?php echo asset('images/about/service_moodle-640w.webp'); ?> 640w, <?php echo asset('images/about/service_moodle-768w.webp'); ?> 768w, <?php echo asset('images/about/service_moodle.webp'); ?> 1024w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS Development and Platform Setup" class="service-image" loading="lazy">
+                            <img width="1024" height="683" src="<?php echo asset('images/homepage-moodle-course-builder.webp'); ?>" srcset="<?php echo asset('images/homepage-moodle-course-builder-480w.webp'); ?> 480w, <?php echo asset('images/homepage-moodle-course-builder-768w.webp'); ?> 768w, <?php echo asset('images/homepage-moodle-course-builder.webp'); ?> 1024w" sizes="auto, (max-width: 991px) calc(100vw - 42px), (max-width: 1200px) calc(52.38vw - 38px), 591px" alt="Concept illustration of an LMS course builder with video, quiz, and lesson modules" class="service-image" loading="lazy" decoding="async">
                             <div class="service-badge">Core Specialty</div>
                         </div>
                         <div class="service-card-content">
@@ -1602,7 +1602,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('education.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up" data-aos-delay="400">
                         <div class="service-image-wrapper">
-                            <img width="1200" height="960" src="<?php echo asset('images/Industries-We-Serve/Education.webp'); ?>" srcset="<?php echo asset('images/Industries-We-Serve/Education-480w.webp'); ?> 480w, <?php echo asset('images/Industries-We-Serve/Education-640w.webp'); ?> 640w, <?php echo asset('images/Industries-We-Serve/Education-768w.webp'); ?> 768w, <?php echo asset('images/Industries-We-Serve/Education-900w.webp'); ?> 900w, <?php echo asset('images/Industries-We-Serve/Education.webp'); ?> 1200w" sizes="(max-width: 991px) 92vw, 600px" alt="Moodle LMS for schools and universities" class="service-image" loading="lazy">
+                            <img width="1200" height="960" src="<?php echo asset('images/Industries-We-Serve/Education.webp'); ?>" srcset="<?php echo asset('images/Industries-We-Serve/Education-480w.webp'); ?> 480w, <?php echo asset('images/Industries-We-Serve/Education-640w.webp'); ?> 640w, <?php echo asset('images/Industries-We-Serve/Education-home-768w.webp'); ?> 768w, <?php echo asset('images/Industries-We-Serve/Education-900w.webp'); ?> 900w, <?php echo asset('images/Industries-We-Serve/Education.webp'); ?> 1200w" sizes="auto, (max-width: 991px) calc(100vw - 42px), (max-width: 1200px) calc(52.38vw - 38px), 591px" alt="Teacher leading a classroom lesson with students" class="service-image" loading="lazy">
                             <div class="service-badge">Key Focus</div>
                         </div>
                         <div class="service-card-content">
@@ -2015,13 +2015,13 @@ require_once 'includes/header.php';
                         <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="DataSoSi client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="Cherish Club client logo" loading="lazy">
+                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" srcset="<?php echo asset('images/clients/cherish-club-140w.webp'); ?> 140w, <?php echo asset('images/clients/cherish-club-280w.webp'); ?> 280w, <?php echo asset('images/clients/cherish-club-420w.webp'); ?> 420w, <?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?> 1600w" sizes="140px" alt="Cherish Club client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="Hidaya Academy client logo" loading="lazy">
+                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" srcset="<?php echo asset('images/clients/hidaya-academy-100w.webp'); ?> 100w, <?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?> 300w" sizes="98px" alt="Hidaya Academy client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="Xtra Dog Academy client logo" loading="lazy">
+                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" srcset="<?php echo asset('images/clients/xd-academy-140w.webp'); ?> 140w, <?php echo asset('images/clients/xd-academy-280w.webp'); ?> 280w, <?php echo asset('images/clients/xd-academy-420w.webp'); ?> 420w, <?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?> 1600w" sizes="140px" alt="Xtra Dog Academy client logo" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
                         <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="Growth Source client logo" loading="lazy">
@@ -2034,13 +2034,13 @@ require_once 'includes/header.php';
                         <img width="245" height="75" src="<?php echo asset('images/clients/datasosi-logo-final-v3-1.webp'); ?>" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" alt="" loading="lazy">
+                        <img width="1600" height="494" src="<?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?>" srcset="<?php echo asset('images/clients/cherish-club-140w.webp'); ?> 140w, <?php echo asset('images/clients/cherish-club-280w.webp'); ?> 280w, <?php echo asset('images/clients/cherish-club-420w.webp'); ?> 420w, <?php echo asset('images/clients/63f1e54c7e596_Logo-01-2048x632.webp'); ?> 1600w" sizes="140px" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" alt="" loading="lazy">
+                        <img width="300" height="169" src="<?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?>" srcset="<?php echo asset('images/clients/hidaya-academy-100w.webp'); ?> 100w, <?php echo asset('images/clients/Logo_1-removebg-preview-300x169-1.webp'); ?> 300w" sizes="98px" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
-                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" alt="" loading="lazy">
+                        <img width="1600" height="477" src="<?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?>" srcset="<?php echo asset('images/clients/xd-academy-140w.webp'); ?> 140w, <?php echo asset('images/clients/xd-academy-280w.webp'); ?> 280w, <?php echo asset('images/clients/xd-academy-420w.webp'); ?> 420w, <?php echo asset('images/clients/xd-academy-logo-blue-bg.webp'); ?> 1600w" sizes="140px" alt="" loading="lazy">
                     </div>
                     <div class="marquee-logo-item">
                         <img width="130" height="72" src="<?php echo asset('images/clients/logo_dc12b217ec79ff9b16bcb03607178ce7_1x.png'); ?>" alt="" loading="lazy">
