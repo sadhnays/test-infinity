@@ -98,7 +98,7 @@ require_once 'includes/header.php';
         aspect-ratio: 5 / 4;
         height: auto;
         object-fit: cover;
-        object-position: center 58%;
+        object-position: center 40%;
         border: 1px solid #385585;
         border-radius: var(--radius-lg);
     }
@@ -269,6 +269,8 @@ require_once 'includes/header.php';
     .product-art-dark img {
         max-width: none;
         max-height: none;
+        aspect-ratio: 6 / 5;
+        object-fit: cover;
     }
 
     .product-cta {
@@ -359,11 +361,11 @@ require_once 'includes/header.php';
                 </div>
             </div>
             <img class="product-hero-image"
-                 src="<?php echo e(asset('images/about/about_developers_team.webp')); ?>"
-                 srcset="<?php echo e(asset('images/about/about_developers_team-480w.webp')); ?> 480w, <?php echo e(asset('images/about/about_developers_team-768w.webp')); ?> 768w, <?php echo e(asset('images/about/about_developers_team.webp')); ?> 1024w"
+                 src="<?php echo e(asset('images/product-development-team.webp')); ?>"
+                 srcset="<?php echo e(asset('images/product-development-team-480w.webp')); ?> 480w, <?php echo e(asset('images/product-development-team-768w.webp')); ?> 768w, <?php echo e(asset('images/product-development-team.webp')); ?> 1254w"
                  sizes="(max-width: 850px) calc(100vw - 40px), (max-width: 1200px) 44vw, 525px"
-                 width="1024" height="1024"
-                 alt="Software developers working at their monitors"
+                 width="1254" height="1254"
+                 alt="Two people reviewing web and mobile wireframes at a laptop"
                  fetchpriority="high">
         </div>
     </section>
@@ -404,9 +406,11 @@ require_once 'includes/header.php';
                 </dl>
             </div>
             <figure class="product-art product-art-dark">
-                <img src="<?php echo e(asset('images/custom-software.svg')); ?>"
-                     width="600" height="500" loading="lazy"
-                     alt="Code illustration for custom web and mobile applications">
+                <img src="<?php echo e(asset('images/product-development-software.webp')); ?>"
+                     srcset="<?php echo e(asset('images/product-development-software-480w.webp')); ?> 480w, <?php echo e(asset('images/product-development-software-768w.webp')); ?> 768w, <?php echo e(asset('images/product-development-software.webp')); ?> 1254w"
+                     sizes="auto, (max-width: 552px) calc(100vw - 40px), (max-width: 850px) 512px, (max-width: 1200px) 42vw, 481px"
+                     width="1254" height="1254" loading="lazy"
+                     alt="A desktop monitor and phone displaying a coordinated business application">
             </figure>
         </div>
     </section>

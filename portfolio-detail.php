@@ -186,8 +186,10 @@ $projects = [
         'title' => 'Data Analytics Dashboard',
         'badge' => 'Data & AI',
         'badgeClass' => 'badge-success',
-        'image' => asset('images/about/Data-driven marketing concept, professional marketer analyzing marketing data and analytics, digital marketing dashboard with charts and graphs, customer data visualization, ROI metrics, conversion rates, marketing .webp'),
-        'imageSize' => [1600, 912],
+        'image' => asset('images/portfolio/data-analytics-studio.webp'),
+        'imageFrameRatio' => '1600 / 912',
+        'imageAlt' => 'Concept image of a laptop with time-series charts and data visualizations',
+        'imageSize' => [1774, 887],
         'responsiveWidths' => [480, 768],
         'description' => 'Real-time business intelligence platform processing millions of data points daily. Features interactive data visualizations, predictive analytics, automated reporting, and custom dashboard creation for enterprise clients.',
         'highlights' => ['1M+ daily data points', 'Real-time processing', 'Predictive analytics', 'Interactive dashboards', 'Automated reports', 'Custom visualizations'],
@@ -237,8 +239,10 @@ $projects = [
         'title' => 'Multi-Talent Management System',
         'badge' => 'Multi-Talent',
         'badgeClass' => 'badge-success',
-        'image' => asset('images/about/Professional-businessman.webp'),
-        'imageSize' => [1600, 912],
+        'image' => asset('images/portfolio/talent-management-studio.webp'),
+        'imageFrameRatio' => '1600 / 912',
+        'imageAlt' => 'Concept image of a talent dashboard with skill profiles and a training timeline',
+        'imageSize' => [1672, 941],
         'responsiveWidths' => [480, 768],
         'description' => 'Talent management platform with comprehensive skill assessment tools, automated course allocation, performance analytics, and workforce planning capabilities.',
         'highlights' => ['Skill assessment engine', 'Automated course allocation', 'Performance analytics', 'Workforce planning', 'Multi-tenant architecture', 'Real-time dashboard'],
@@ -305,8 +309,10 @@ $projects = [
         'title' => 'Business Intelligence Tool',
         'badge' => 'BI Intelligence',
         'badgeClass' => 'badge-primary',
-        'image' => asset('images/about/Data-driven marketing concept, professional marketer analyzing marketing data and analytics, digital marketing dashboard with charts and graphs, customer data visualization, ROI metrics, conversion rates, marketing .webp'),
-        'imageSize' => [1600, 912],
+        'image' => asset('images/portfolio/business-intelligence-studio.webp'),
+        'imageFrameRatio' => '1600 / 912',
+        'imageAlt' => 'Concept image of an enterprise dashboard on a strategy room display',
+        'imageSize' => [1774, 887],
         'responsiveWidths' => [480, 768],
         'description' => 'Comprehensive business intelligence dashboard with automated reporting, real-time data visualization, predictive insights, and custom metric tracking for enterprise decision-making.',
         'highlights' => ['Automated reporting', 'Real-time dashboards', 'Predictive insights', 'Custom KPIs', 'Data integration', 'Export capabilities'],
@@ -334,7 +340,7 @@ $pageDescription = $project['seoDescription'];
 $canonicalPath = 'portfolio-detail.php?id=' . rawurlencode($projectId);
 $projectImageUrl = str_replace([' ', ','], ['%20', '%2C'], $project['image']);
 $ogImage = $projectImageUrl;
-$ogImageAlt = $project['title'];
+$ogImageAlt = $project['imageAlt'] ?? $project['title'];
 
 require_once 'includes/header.php';
 ?>
@@ -368,7 +374,11 @@ require_once 'includes/header.php';
                      <?php if ($project['responsiveWidths']): ?>
                          srcset="<?php echo e(implode(', ', $projectImageSrcset)); ?>"
                          sizes="(max-width: <?php echo $projectImageDisplayWidth + 40; ?>px) calc(100vw - 40px), <?php echo $projectImageDisplayWidth; ?>px"
-                     <?php endif; ?> alt="<?php echo e($project['title']); ?>" class="project-detail-hero-img" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/1200x450/062B6F/ffffff?text=<?php echo urlencode($project['title']); ?>'" width="<?php echo $project['imageSize'][0]; ?>" height="<?php echo $project['imageSize'][1]; ?>" decoding="async">
+                     <?php endif; ?> alt="<?php echo e($project['imageAlt'] ?? $project['title']); ?>" class="project-detail-hero-img"
+                     <?php if (isset($project['imageFrameRatio'])): ?>
+                         style="aspect-ratio: <?php echo e($project['imageFrameRatio']); ?>; object-fit: cover;"
+                     <?php endif; ?>
+                     onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/1200x450/062B6F/ffffff?text=<?php echo urlencode($project['title']); ?>'" width="<?php echo $project['imageSize'][0]; ?>" height="<?php echo $project['imageSize'][1]; ?>" decoding="async">
                 <div class="project-detail-hero-overlay">
                     <div class="badge <?php echo $project['badgeClass']; ?> badge-lg"><?php echo $project['badge']; ?></div>
                     <h2><?php echo e($project['title']); ?></h2>

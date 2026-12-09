@@ -189,9 +189,10 @@ $projectsData = [
         'title' => 'Data Analytics Dashboard',
         'badge' => 'Data & AI',
         'badgeClass' => 'badge-success',
-        'image' => asset('images/about/digital-marketing.webp'),
+        'image' => asset('images/portfolio/data-analytics-studio.webp'),
+        'imageAlt' => 'Concept image of a laptop with time-series charts and data visualizations',
         'modalImageWidths' => [480, 768],
-        'imageSize' => [1600, 1013],
+        'imageSize' => [1774, 887],
         'description' => 'Real-time business intelligence platform processing millions of data points daily. Features interactive data visualizations, predictive analytics, automated reporting, and custom dashboard creation for enterprise clients.',
         'highlights' => ['1M+ daily data points', 'Real-time processing', 'Predictive analytics', 'Interactive dashboards', 'Automated reports', 'Custom visualizations'],
         'tech' => ['Python', 'D3.js', 'Pandas', 'ML Models', 'PostgreSQL'],
@@ -237,9 +238,10 @@ $projectsData = [
         'title' => 'Multi-Talent Management System',
         'badge' => 'Multi-Talent',
         'badgeClass' => 'badge-success',
-        'image' => asset('images/about/Professional-businessman.webp'),
+        'image' => asset('images/portfolio/talent-management-studio.webp'),
+        'imageAlt' => 'Concept image of a talent dashboard with skill profiles and a training timeline',
         'modalImageWidths' => [480, 768],
-        'imageSize' => [1600, 912],
+        'imageSize' => [1672, 941],
         'description' => 'Talent management platform with comprehensive skill assessment tools, automated course allocation, performance analytics, and workforce planning capabilities.',
         'highlights' => ['Skill assessment engine', 'Automated course allocation', 'Performance analytics', 'Workforce planning', 'Multi-tenant architecture', 'Real-time dashboard'],
         'tech' => ['Angular', 'Node.js', 'MongoDB', 'Express', 'REST API'],
@@ -300,9 +302,10 @@ $projectsData = [
         'title' => 'Business Intelligence Tool',
         'badge' => 'BI Intelligence',
         'badgeClass' => 'badge-primary',
-        'image' => asset('images/about/Data-driven marketing concept, professional marketer analyzing marketing data and analytics, digital marketing dashboard with charts and graphs, customer data visualization, ROI metrics, conversion rates, marketing .webp'),
+        'image' => asset('images/portfolio/business-intelligence-studio.webp'),
+        'imageAlt' => 'Concept image of an enterprise dashboard on a strategy room display',
         'modalImageWidths' => [480, 768],
-        'imageSize' => [1600, 912],
+        'imageSize' => [1774, 887],
         'description' => 'Comprehensive business intelligence dashboard with automated reporting, real-time data visualization, predictive insights, and custom metric tracking for enterprise decision-making.',
         'highlights' => ['Automated reporting', 'Real-time dashboards', 'Predictive insights', 'Custom KPIs', 'Data integration', 'Export capabilities'],
         'tech' => ['Power BI', 'Azure', 'SQL Server', 'Python', 'REST API'],
@@ -653,7 +656,7 @@ $projectsData = [
 
                 <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="data-analytics" onclick="openProjectDetail('data-analytics')">
                     <div class="card-img-wrapper">
-                        <img width="1600" height="1013" src="<?php echo asset('images/about/digital-marketing.webp'); ?>" alt="Data Analytics Dashboard" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/EC4899/ffffff?text=Data+Analytics'" srcset="<?php echo asset('images/about/digital-marketing-480w.webp'); ?> 480w, <?php echo asset('images/about/digital-marketing-768w.webp'); ?> 768w, <?php echo asset('images/about/digital-marketing.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="1774" height="887" src="<?php echo asset('images/portfolio/data-analytics-studio.webp'); ?>" alt="Concept image of a laptop with time-series charts and data visualizations" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/EC4899/ffffff?text=Data+Analytics'" srcset="<?php echo asset('images/portfolio/data-analytics-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/data-analytics-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/data-analytics-studio.webp'); ?> 1774w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -740,7 +743,7 @@ $projectsData = [
 
                 <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="client-talent" onclick="openProjectDetail('client-talent')">
                     <div class="card-img-wrapper">
-                        <img width="1600" height="912" src="<?php echo asset('images/about/Professional-businessman.webp'); ?>" alt="Multi-Talent Platform" class="card-img" loading="lazy" srcset="<?php echo asset('images/about/Professional-businessman-480w.webp'); ?> 480w, <?php echo asset('images/about/Professional-businessman-768w.webp'); ?> 768w, <?php echo asset('images/about/Professional-businessman.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="1672" height="941" src="<?php echo asset('images/portfolio/talent-management-studio.webp'); ?>" alt="Concept image of a talent dashboard with skill profiles and a training timeline" class="card-img" loading="lazy" srcset="<?php echo asset('images/portfolio/talent-management-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/talent-management-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/talent-management-studio.webp'); ?> 1672w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -851,7 +854,7 @@ $projectsData = [
 
                 <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="bi-intelligence" onclick="openProjectDetail('bi-intelligence')">
                     <div class="card-img-wrapper">
-                        <img width="1600" height="912" src="<?php echo asset('images/about/Data-driven marketing concept, professional marketer analyzing marketing data and analytics, digital marketing dashboard with charts and graphs, customer data visualization, ROI metrics, conversion rates, marketing .webp'); ?>" alt="BI Intelligence Tool" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/6366F1/ffffff?text=BI+Intelligence'" srcset="<?php echo asset('images/about/Data-driven%20marketing%20concept%2C%20professional%20marketer%20analyzing%20marketing%20data%20and%20analytics%2C%20digital%20marketing%20dashboard%20with%20charts%20and%20graphs%2C%20customer%20data%20visualization%2C%20ROI%20metrics%2C%20conversion%20rates%2C%20marketing%20-480w.webp'); ?> 480w, <?php echo asset('images/about/Data-driven%20marketing%20concept%2C%20professional%20marketer%20analyzing%20marketing%20data%20and%20analytics%2C%20digital%20marketing%20dashboard%20with%20charts%20and%20graphs%2C%20customer%20data%20visualization%2C%20ROI%20metrics%2C%20conversion%20rates%2C%20marketing%20-768w.webp'); ?> 768w, <?php echo asset('images/about/Data-driven%20marketing%20concept%2C%20professional%20marketer%20analyzing%20marketing%20data%20and%20analytics%2C%20digital%20marketing%20dashboard%20with%20charts%20and%20graphs%2C%20customer%20data%20visualization%2C%20ROI%20metrics%2C%20conversion%20rates%2C%20marketing%20.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="1774" height="887" src="<?php echo asset('images/portfolio/business-intelligence-studio.webp'); ?>" alt="Concept image of an enterprise dashboard on a strategy room display" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/6366F1/ffffff?text=BI+Intelligence'" srcset="<?php echo asset('images/portfolio/business-intelligence-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/business-intelligence-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/business-intelligence-studio.webp'); ?> 1774w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -1158,7 +1161,7 @@ function openProjectDetail(projectId) {
     var imageUrl = encodeURI(data.modalImage || data.image).replace(/,/g, '%2C');
     var imageSize = data.modalImageSize || data.imageSize;
     var image = document.createElement('img');
-    image.alt = data.title;
+    image.alt = data.imageAlt || data.title;
     image.className = 'project-detail-img';
     image.width = imageSize[0];
     image.height = imageSize[1];
