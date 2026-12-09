@@ -92,7 +92,6 @@
     <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
     <script src="<?php echo versioned_asset('js/new-script.js'); ?>" defer></script>
     <script src="<?php echo versioned_asset('js/chatbot.js'); ?>" defer></script>
 

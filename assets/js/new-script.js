@@ -206,30 +206,6 @@ document.addEventListener('DOMContentLoaded', function() {
         addHeroAnimation('.floating-glass-card, .floating-card', { scale: 0.8, opacity: 0, duration: 0.8 }, '-=0.5');
     }
 
-    // ===== Swiper Awards Slider =====
-    if (typeof Swiper !== 'undefined') {
-        new Swiper('.awards-swiper', {
-            slidesPerView: 1,
-            spaceBetween: 20,
-            loop: true,
-            autoplay: {
-                delay: 3000,
-                disableOnInteraction: false,
-            },
-            breakpoints: {
-                640: {
-                    slidesPerView: 2,
-                },
-                768: {
-                    slidesPerView: 3,
-                },
-                1024: {
-                    slidesPerView: 4,
-                },
-            },
-        });
-    }
-
     // ===== Back to Top Button =====
     const backToTop = document.getElementById('backToTop');
     if (backToTop) {

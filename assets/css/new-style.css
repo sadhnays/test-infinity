@@ -1497,10 +1497,6 @@ img {
     overflow: hidden;
 }
 
-.awards-swiper {
-    padding: 2rem 0 3rem;
-}
-
 .award-card {
     background: var(--white);
     border: 1px solid var(--border);
