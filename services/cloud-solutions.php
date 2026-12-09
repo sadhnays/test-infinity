@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Cloud Solutions | Infinity SoftHub Technologies';
-$pageDescription = 'Modern cloud solutions including AI integration, cloud migration, AWS/Azure services, and scalable cloud infrastructure for businesses of all sizes.';
+$pageDescription = 'Explore cloud consulting, migrations, AWS and Azure infrastructure, and AI integrations for teams planning to deploy or modernize their business systems.';
 $pageKeywords = 'cloud solutions, cloud migration, AWS services, Azure cloud, AI integration, cloud security, scalable infrastructure, DevOps, cloud consulting';
 $activePage = 'services';
 $pageModified = '2026-10-18';

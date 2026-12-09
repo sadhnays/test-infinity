@@ -2,7 +2,7 @@
 // 404.php - Not found page (served by ErrorDocument in .htaccess)
 http_response_code(404);
 $pageTitle = "Page Not Found | Infinity SoftHub Technologies";
-$pageDescription = "The page you are looking for could not be found. Explore our LMS development, AI integration and web development services.";
+$pageDescription = "The requested page has moved or no longer exists. Use the links to find Moodle development, AI integration, the SQL coding lab demo, the portfolio or blog.";
 $robotsMeta = 'noindex, follow';
 $activePage = '';
 

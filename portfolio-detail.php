@@ -1,18 +1,18 @@
 <?php
 // portfolio-detail.php
-$pageTitle = "Portfolio Detail | Infinity SoftHub";
-$pageDescription = "Detailed view of Infinity SoftHub's portfolio projects and case studies.";
 $pageKeywords = "portfolio detail, project case study, project details";
 $activePage = 'portfolio';
 
 require_once 'includes/functions.php';
 
 // Get project ID from URL
-$projectId = isset($_GET['id']) ? sanitize_input($_GET['id']) : '';
+$requestedProject = $_GET['id'] ?? '';
+$projectId = is_string($requestedProject) ? $requestedProject : '';
 
 // Project data (same as in portfolio.php for consistency)
 $projects = [
     'university-lms' => [
+        'seoDescription' => 'See how a university Moodle upgrade added a branded theme, custom plugins, mobile learning, gamified assessments, AI recommendations and live analytics.',
         'title' => 'University LMS Transformation',
         'badge' => 'Moodle / LMS',
         'badgeClass' => 'badge-primary',
@@ -27,6 +27,7 @@ $projects = [
         'results' => ['10,000+ students migrated seamlessly', '40% increase in course engagement', '95% student satisfaction rate', '50% reduction in support tickets', 'Mobile usage increased by 300%']
     ],
     'angular-app' => [
+        'seoDescription' => 'Explore an Angular and TypeScript dashboard that unifies company data with real-time streaming, role-based access, AI insights and a microservices backend.',
         'title' => 'Enterprise Dashboard Platform',
         'badge' => 'Angular / Web',
         'badgeClass' => 'badge-success',
@@ -41,6 +42,7 @@ $projects = [
         'results' => ['Consolidated 5 legacy systems into 1', '60% improvement in page load times', 'Real-time data across all departments', '5,000+ active enterprise users', '40% increase in operational efficiency']
     ],
     'wordpress-cms' => [
+        'seoDescription' => 'See how a corporate website and blog used headless WordPress, a custom React front end and WooCommerce, with publishing workflows and SEO tooling built in.',
         'title' => 'Corporate Website & Blog Portal',
         'badge' => 'WordPress / CMS',
         'badgeClass' => 'badge-primary',
@@ -55,6 +57,7 @@ $projects = [
         'results' => ['85% organic traffic increase in 6 months', '200+ pages with consistent design', '50% faster content publishing', '3x increase in blog subscribers', 'Top 3 rankings for target keywords']
     ],
     'mobile-cms' => [
+        'seoDescription' => 'Explore a React Native retail app with a headless CMS, real-time inventory, offline sync, Firebase push notifications and personalized product browsing.',
         'title' => 'Retail Mobile App & CMS',
         'badge' => 'Mobile CMS',
         'badgeClass' => 'badge-success',
@@ -69,6 +72,7 @@ $projects = [
         'results' => ['50,000+ app downloads', '4.8★ average rating', '30% increase in mobile sales', '99.5% sync reliability', '40% reduction in load times']
     ],
     'fitness-app' => [
+        'seoDescription' => 'See how a React Native fitness app combines personalized workouts, wearable health data, progress analytics and social sharing in one mobile experience.',
         'title' => 'Fitness Tracking Application',
         'badge' => 'Mobile App',
         'badgeClass' => 'badge-primary',
@@ -83,6 +87,7 @@ $projects = [
         'results' => ['100,000+ active users', '4.9★ app store rating', '60% daily active users', '3x increase in premium subscriptions', 'Featured in App Store']
     ],
     'cloud-migration' => [
+        'seoDescription' => 'Explore a phased migration from on-premises servers to AWS using Terraform, Docker and Kubernetes, with automated deployment, scaling and monitoring tools.',
         'title' => 'Cloud Migration Platform',
         'badge' => 'Cloud Solutions',
         'badgeClass' => 'badge-success',
@@ -97,20 +102,22 @@ $projects = [
         'results' => ['Zero downtime during migration', '40% infrastructure cost reduction', 'Auto-scaling handles 10x traffic spikes', '99.99% uptime achieved', 'Deployment time reduced by 80%']
     ],
     'medical-lms' => [
+        'seoDescription' => 'See how a Moodle platform for medical training supports continuing education credits, certifications, role-based access and AI course recommendations.',
         'title' => 'Medical Training LMS',
         'badge' => 'Healthcare / LMS',
         'badgeClass' => 'badge-primary',
         'image' => asset('images/about/ai-lms2.webp'),
-        'description' => 'Specialized Moodle-based learning management system for medical professionals. Features CME tracking, AI-powered content recommendations, HIPAA-compliant architecture, and certification management. Currently serving 2,000+ doctors and medical staff.',
-        'highlights' => ['2,000+ medical professionals', '100% HIPAA compliance', 'CME tracking system', 'AI content recommendations', 'Certification management', 'Multi-tenant architecture'],
-        'tech' => ['Moodle', 'PHP', 'AI/ML', 'HIPAA Compliance', 'MySQL', 'REST API'],
+        'description' => 'Specialized Moodle-based learning management system for medical professionals. Features CME tracking, AI-powered content recommendations, role-based access, and certification management. Currently serving 2,000+ doctors and medical staff.',
+        'highlights' => ['2,000+ medical professionals', 'Role-based access', 'CME tracking system', 'AI content recommendations', 'Certification management', 'Multi-tenant architecture'],
+        'tech' => ['Moodle', 'PHP', 'AI/ML', 'MySQL', 'REST API'],
         'duration' => '9 months',
         'type' => 'Healthcare',
-        'challenge' => 'Medical training institution needed a specialized LMS that met strict HIPAA requirements, tracked Continuing Medical Education (CME) credits, and provided AI-powered learning paths for diverse medical specialties.',
-        'solution' => 'We customized Moodle with HIPAA-compliant architecture, built CME tracking and certification modules, and integrated AI-powered content recommendations. Implemented multi-tenant architecture supporting different medical departments with role-based access.',
-        'results' => ['2,000+ doctors enrolled', '100% regulatory compliance', '85% course completion rate', '40% faster certification processing', 'AI recommendations improved engagement by 60%']
+        'challenge' => 'Medical training institution needed a specialized LMS that managed access, tracked Continuing Medical Education (CME) credits, and provided AI-powered learning paths for diverse medical specialties.',
+        'solution' => 'We customized Moodle, built CME tracking and certification modules, and integrated AI-powered content recommendations. Implemented multi-tenant architecture supporting different medical departments with role-based access.',
+        'results' => ['2,000+ doctors enrolled', 'Department-level access controls', '85% course completion rate', '40% faster certification processing', 'AI recommendations improved engagement by 60%']
     ],
     'e-learning' => [
+        'seoDescription' => 'Explore a Moodle and React learning platform with interactive video, WebRTC live classes, multilingual content, progress dashboards and AI assessments.',
         'title' => 'E-Learning Platform',
         'badge' => 'E-Learning',
         'badgeClass' => 'badge-primary',
@@ -125,6 +132,7 @@ $projects = [
         'results' => ['5,000+ students enrolled', '90% course completion rate', 'AI assessments reduced grading time by 70%', '4.8★ student satisfaction', 'Live classes support 500 concurrent users']
     ],
     'corporate-training' => [
+        'seoDescription' => 'See how an Angular and Moodle training portal supports staff onboarding, single sign-on, automated certificates, HR dashboards and AI training analytics.',
         'title' => 'Enterprise Training Portal',
         'badge' => 'Corporate / Training',
         'badgeClass' => 'badge-success',
@@ -139,6 +147,7 @@ $projects = [
         'results' => ['60% faster onboarding', '5,000+ employees trained', 'Automated 80% of reporting', 'Training costs reduced by 35%', '100% compliance tracking']
     ],
     'security-solutions' => [
+        'seoDescription' => 'Explore a cybersecurity platform with AI threat detection, monitoring, real-time alerts, automated incident response playbooks and compliance dashboards.',
         'title' => 'Enterprise Security Solutions',
         'badge' => 'Security',
         'badgeClass' => 'badge-primary',
@@ -153,6 +162,7 @@ $projects = [
         'results' => ['Zero breaches since deployment', '99.9% platform uptime', 'Threat response time reduced by 90%', 'Full SOC2 compliance achieved', '24/7 automated monitoring']
     ],
     'data-analytics' => [
+        'seoDescription' => 'See how a Python and PostgreSQL data pipeline powers predictive analytics, interactive D3.js charts, dashboard creation and automated reporting workflows.',
         'title' => 'Data Analytics Dashboard',
         'badge' => 'Data & AI',
         'badgeClass' => 'badge-success',
@@ -167,6 +177,7 @@ $projects = [
         'results' => ['Processed 1M+ data points daily', 'Real-time dashboard updates <1s', 'Predictive accuracy improved by 35%', 'Report generation time reduced by 80%', 'Adopted across 12 departments']
     ],
     'ui-ux-design' => [
+        'seoDescription' => 'Explore a reusable UI design system with React components, design tokens, Storybook documentation, accessible patterns and a Figma-to-code handoff process.',
         'title' => 'UI/UX Design System',
         'badge' => 'Design',
         'badgeClass' => 'badge-primary',
@@ -181,6 +192,7 @@ $projects = [
         'results' => ['50+ reusable components', '30% faster development', 'WCAG 2.1 AA compliance', 'Consistent branding across all products', 'Designer-developer handoff time reduced by 60%']
     ],
     'client-k12' => [
+        'seoDescription' => 'See how a Moodle platform supports K–12 learning with parent, teacher and student portals, grade tracking, attendance tools and interactive course modules.',
         'title' => 'K12 School Learning Platform',
         'badge' => 'Education',
         'badgeClass' => 'badge-primary',
@@ -195,6 +207,7 @@ $projects = [
         'results' => ['Deployed across 20+ schools', '95% parent engagement rate', '80% reduction in administrative work', 'Student performance tracking improved', 'Paper usage reduced by 90%']
     ],
     'client-talent' => [
+        'seoDescription' => 'Explore a multi-tenant talent platform with skills assessments, automated course allocation, workforce planning, performance dashboards and HR integration.',
         'title' => 'Multi-Talent Management System',
         'badge' => 'Multi-Talent',
         'badgeClass' => 'badge-success',
@@ -209,6 +222,7 @@ $projects = [
         'results' => ['5000+ employees managed', 'Training costs reduced by 25%', 'Skill gap identification improved by 70%', 'Employee retention increased 15%', 'Automated 90% of course allocation']
     ],
     'client-networking' => [
+        'seoDescription' => 'Explore an IT training platform with browser-based networking labs, interactive assessments, certification tracking, progress reports and peer forums.',
         'title' => 'Networking Training Platform',
         'badge' => 'Networking',
         'badgeClass' => 'badge-primary',
@@ -223,6 +237,7 @@ $projects = [
         'results' => ['10,000+ certification candidates', 'Lab simulation accuracy 99%', '85% first-attempt pass rate', 'Global users across 30+ countries', '40% faster certification completion']
     ],
     'video-learning' => [
+        'seoDescription' => 'See how WebRTC and React support live classes, a recording library, real-time Q&A, discussion forums and AI content recommendations for video learners.',
         'title' => 'Video Learning Platform',
         'badge' => 'Video Learning',
         'badgeClass' => 'badge-primary',
@@ -237,6 +252,7 @@ $projects = [
         'results' => ['50,000+ registered users', '10,000 concurrent live viewers', '85% average watch time completion', 'Community engagement up 300%', 'AI recommendations drove 40% more course completions']
     ],
     'new-learning' => [
+        'seoDescription' => 'See how an adaptive LMS uses learner activity to adjust course difficulty, schedule spaced review, tailor learning paths and predict learning outcomes.',
         'title' => 'Next-Gen Adaptive Learning Platform',
         'badge' => 'Innovation',
         'badgeClass' => 'badge-success',
@@ -251,6 +267,7 @@ $projects = [
         'results' => ['60% improvement in learning outcomes', 'Adaptive paths reduced dropout by 45%', 'AI predictions 85% accurate', 'Multi-language support for 15 languages', 'Scaled to 50,000+ learners']
     ],
     'bi-intelligence' => [
+        'seoDescription' => 'See how Power BI and Azure bring enterprise data together through automated pipelines, real-time visualizations, predictive analytics and custom KPIs.',
         'title' => 'Business Intelligence Tool',
         'badge' => 'BI Intelligence',
         'badgeClass' => 'badge-primary',
@@ -266,7 +283,7 @@ $projects = [
     ]
 ];
 
-// Handle 404 for unknown projects
+// Preserve the default project for missing or unknown IDs.
 if (!isset($projects[$projectId]) || empty($projectId)) {
     $projectId = 'university-lms'; // Default fallback
 }
@@ -274,12 +291,13 @@ $project = $projects[$projectId];
 
 // Per-project SEO: unique title, description and canonical (keeps ?id=)
 $pageTitle = $project['title'] . ' | Portfolio | Infinity SoftHub';
-$pageDescription = $project['description'];
-if (strlen($pageDescription) > 158) {
-    $pageDescription = rtrim(substr($pageDescription, 0, strrpos(substr($pageDescription, 0, 155), ' ')), ' .,;:') . '...';
+if (strlen($pageTitle) > 60) {
+    $pageTitle = $project['title'] . ' | Portfolio';
 }
+$pageDescription = $project['seoDescription'];
 $canonicalPath = 'portfolio-detail.php?id=' . rawurlencode($projectId);
 $ogImage = $project['image'];
+$ogImageAlt = $project['title'];
 
 require_once 'includes/header.php';
 ?>

@@ -1,8 +1,9 @@
 <?php
 $pageTitle = "Healthcare IT Solutions | Infinity SoftHub";
-$pageDescription = "Healthcare IT and medical training solutions: telemedicine platforms, compliance training LMS, analytics dashboards and secure, HIPAA-aware integrations.";
-$pageKeywords = "healthcare IT, EHR EMR, telemedicine, medical software, healthcare analytics, HIPAA compliance";
+$pageDescription = "Explore IT and training software for healthcare organizations, including telemedicine platforms, clinical analytics, medical LMS and patient data controls.";
+$pageKeywords = "healthcare IT, EHR EMR, telemedicine, medical software, healthcare analytics, healthcare data security";
 $activePage = 'industries';
+$seoServiceName = 'Healthcare IT Solutions';
 
 require_once 'includes/header.php';
 ?>
@@ -15,7 +16,7 @@ require_once 'includes/header.php';
                     <i class="fas fa-hospital" aria-hidden="true"></i> Healthcare
                 </div>
                 <h1>Specialized <span class="gradient-text">Healthcare IT Solutions</span></h1>
-                <p class="hero-subtitle">We deliver secure, compliant, and innovative technology solutions for healthcare providers, payers, and life sciences organizations.</p>
+                <p class="hero-subtitle">We deliver secure and integrated technology solutions for healthcare providers, payers, and life sciences organizations.</p>
                 <div class="mt-2rem">
                     <a href="<?php echo base_url('contact.php'); ?>" class="btn btn-primary btn-lg">
                         Get Free Consultation <i class="fas fa-arrow-right" aria-hidden="true"></i>
@@ -36,9 +37,9 @@ require_once 'includes/header.php';
                     </div>
                     <h2 class="h2-mb">Transforming Healthcare Through <span class="gradient-text">Technology Innovation</span></h2>
                     <p class="text-secondary mb-1rem">We understand the unique challenges of the healthcare industry - from regulatory compliance to patient care optimization. Our solutions help healthcare organizations improve outcomes, reduce costs, and enhance patient experiences.</p>
-                    <p class="text-secondary mb-1-5rem">With deep expertise in healthcare IT, we deliver HIPAA-compliant solutions that integrate seamlessly with existing systems while preparing organizations for the future of digital health.</p>
+                    <p class="text-secondary mb-1-5rem">With deep expertise in healthcare IT, we build healthcare solutions that integrate with existing systems while preparing organizations for the future of digital health.</p>
                     <ul class="check-list">
-                        <li><span class="li-icon">✓</span><span class="li-text"><strong>HIPAA Compliance & Security</strong> - Ensuring patient data privacy and security</span></li>
+                        <li><span class="li-icon">✓</span><span class="li-text"><strong>Patient Data Security</strong> - Encryption, access controls, and audit trails</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>EHR/EMR Integration</strong> - Seamless connectivity with existing systems</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Telemedicine Platforms</strong> - Remote care and virtual consultations</span></li>
                         <li><span class="li-icon">✓</span><span class="li-text"><strong>Healthcare Analytics</strong> - Data-driven insights for better decisions</span></li>
@@ -96,7 +97,7 @@ require_once 'includes/header.php';
                     <div class="feature-icon">
                         <i class="fas fa-shield-alt" aria-hidden="true"></i>
                     </div>
-                    <h4>HIPAA Compliance & Security</h4>
+                    <h4>Patient Data Privacy & Security</h4>
                     <p>Ensuring PHI protection through encryption, access controls, audit trails, and comprehensive security assessments.</p>
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
@@ -139,8 +140,8 @@ require_once 'includes/header.php';
                     <div class="feature-icon">
                         <i class="fas fa-file-medical" aria-hidden="true"></i>
                     </div>
-                    <h4>HIPAA Compliance Tools</h4>
-                    <p>Encryption, access controls, and auditing solutions to ensure PHI protection.</p>
+                    <h4>Patient Data Protection Tools</h4>
+                    <p>Encryption, access controls, and auditing tools to help protect patient information.</p>
                 </div>
                 <div class="feature-card" data-aos="zoom-in">
                     <div class="feature-icon">
@@ -174,7 +175,7 @@ require_once 'includes/header.php';
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">1</div>
                     <h4>Discovery & Compliance</h4>
-                    <p>Understanding clinical workflows, regulatory requirements, and stakeholder needs while ensuring HIPAA compliance from the start.</p>
+                    <p>Understanding clinical workflows, regulatory requirements, and stakeholder needs to identify data security requirements early.</p>
                 </div>
                 <div class="process-step" data-aos="zoom-in">
                     <div class="step-number">2</div>

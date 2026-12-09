@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Automotive OCR Document Management | Infinity SoftHub';
-$pageDescription = 'OCR Based Document Management System to extract card information and store it in the system together with the check sheet cards - Infinity SoftHub';
+$pageDescription = 'See how an automotive document system uses optical character recognition to extract card details, store check sheets and make records easier to search.';
 $pageKeywords = 'OCR Based Document Management System,Document Management System,sheet cards, OCR,Infinity SoftHub, Digital Transformation Process';
 $activePage = 'services';
 require_once 'includes/header.php';

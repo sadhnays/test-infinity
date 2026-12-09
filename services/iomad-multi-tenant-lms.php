@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "IOMAD Multi-Tenant LMS Development | Infinity SoftHub";
-$pageDescription = "IOMAD multi-tenant LMS development for secure company separation, delegated managers, course allocation, reporting, SSO, migration and support.";
+$pageDescription = "Develop an IOMAD multi-tenant LMS with separate companies, delegated managers, shared or assigned courses, company reporting, SSO, migration and support.";
 $pageKeywords = "IOMAD multi-tenant LMS development, IOMAD setup, Moodle multi-tenancy, company LMS, delegated administration, IOMAD migration, IOMAD SSO integration";
 $activePage = 'services';
 

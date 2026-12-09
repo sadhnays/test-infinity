@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "Moodle Hosting, Setup & Migration | Infinity SoftHub";
-$pageDescription = "Moodle LMS setup and deployment, managed hosting, cloud migration, monitoring, upgrades, backups, recovery and performance optimization.";
+$pageDescription = "Get help deploying, hosting and migrating Moodle LMS environments, with monitoring, upgrades, backups, recovery and platform performance tuning services.";
 $pageKeywords = "Moodle LMS setup and deployment, managed Moodle services, Moodle cloud deployment, Moodle hosting, Moodle backup and recovery";
 $activePage = 'services';
 $pageModified = '2026-10-18';

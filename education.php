@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "Moodle & LMS for Schools and Universities | Infinity SoftHub";
-$pageDescription = "Moodle and LMS development for schools, universities and training providers: custom plugins, IOMAD, SIS integrations, exams, upgrades and hosting.";
+$pageDescription = "Moodle and LMS development for schools, universities and training providers, including custom plugins, IOMAD, SIS connections, exams, upgrades and hosting.";
 $pageKeywords = "Moodle for schools, Moodle for universities, higher education LMS, K12 learning management system, online exam software, virtual classroom, Moodle development education";
 $activePage = 'industries';
 $pageModified = '2026-11-05';

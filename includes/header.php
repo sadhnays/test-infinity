@@ -2,7 +2,8 @@
 // header.php - Contains head section, header, and navigation
 // Expected variables: $pageTitle, $pageDescription, $pageKeywords, $activePage
 // Optional: $pageSchema (JSON-LD string), $canonicalPath, $ogImage, $robotsMeta,
-//           $pageType (schema.org WebPage subtype, e.g. AboutPage), $pageModified (Y-m-d)
+//           $pageType (schema.org WebPage subtype), $pageModified (Y-m-d),
+//           $seoServiceName (for a service page outside /services), $ogImageAlt
 require_once 'config.php';
 require_once 'functions.php';
 
@@ -30,7 +31,22 @@ $pageKeywords = $pageKeywords ?? 'custom LMS development, Moodle development, AI
 $activePage = $activePage ?? '';
 $pageSchema = $pageSchema ?? null;
 $canonical = canonical_url($canonicalPath ?? null);
-$ogImage = $ogImage ?? asset('images/og-image.png');
+$siteHome = canonical_url('/');
+$defaultOgPath = 'assets/images/og-image.png';
+$ogImagePath = $defaultOgPath;
+$ogImageSize = [1200, 630];
+if (isset($ogImage)) {
+    $customOgPath = parse_url($ogImage, PHP_URL_PATH);
+    $customOgFile = is_string($customOgPath) ? dirname(__DIR__) . rawurldecode($customOgPath) : '';
+    if (is_file($customOgFile) && ($customOgSize = getimagesize($customOgFile)) !== false) {
+        $ogImagePath = $customOgPath;
+        $ogImageSize = $customOgSize;
+    } else {
+        unset($ogImageAlt);
+    }
+}
+$ogImage = canonical_url($ogImagePath);
+$ogImageAlt = $ogImageAlt ?? 'Infinity SoftHub Technologies — custom LMS and AI-powered learning solutions';
 $robotsMeta = $robotsMeta ?? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 $pageType = $pageType ?? 'WebPage';
 $pageModified = $pageModified ?? null;
@@ -42,7 +58,7 @@ if (strpos($pageSource, 'render_faq(') !== false) { $speakSelectors[] = '.faq-it
 $speakable = $speakSelectors ? ['@type' => 'SpeakableSpecification', 'cssSelector' => $speakSelectors] : null;
 
 // Site-wide entity graph: one Organization + WebSite + this WebPage.
-$orgId = base_url('') . '#organization';
+$orgId = $siteHome . '#organization';
 $siteGraph = [
     '@context' => 'https://schema.org',
     '@graph' => [
@@ -51,23 +67,23 @@ $siteGraph = [
             '@id' => $orgId,
             'name' => SITE_NAME,
             'alternateName' => 'Infinity SoftHub',
-            'url' => base_url(''),
+            'url' => $siteHome,
             'logo' => [
                 '@type' => 'ImageObject',
-                '@id' => base_url('') . '#logo',
-                'url' => asset('images/logo.png'),
-                'contentUrl' => asset('images/logo.png'),
+                '@id' => $siteHome . '#logo',
+                'url' => canonical_url('assets/images/logo.png'),
+                'contentUrl' => canonical_url('assets/images/logo.png'),
                 'width' => 500,
                 'height' => 500,
                 'caption' => SITE_NAME,
             ],
-            'image' => asset('images/og-image.png'),
+            'image' => canonical_url($defaultOgPath),
             'description' => 'Founder-led custom LMS development, AI-powered learning tools, coding labs, integrations, and cloud deployment for organizations worldwide.',
             'email' => 'info@infinitysofthub.com',
             'telephone' => '+91-129-2985010',
             'priceRange' => '$$',
             'foundingDate' => '2021-09',
-            'founder' => ['@id' => base_url('') . '#founder'],
+            'founder' => ['@id' => $siteHome . '#founder'],
             'numberOfEmployees' => ['@type' => 'QuantitativeValue', 'minValue' => 1, 'maxValue' => 10],
             'address' => [
                 '@type' => 'PostalAddress',
@@ -103,18 +119,18 @@ $siteGraph = [
         ],
         [
             '@type' => 'Person',
-            '@id' => base_url('') . '#founder',
+            '@id' => $siteHome . '#founder',
             'name' => 'Sadhna Yadav',
             'jobTitle' => 'Founder',
             'worksFor' => ['@id' => $orgId],
-            'url' => base_url('about.php'),
+            'url' => canonical_url('about.php'),
             'knowsAbout' => ['Moodle development', 'IOMAD', 'LearnDash', 'LMS integrations', 'AI in e-learning', 'PHP'],
             'sameAs' => ['https://www.upwork.com/freelancers/sadhnay'],
         ],
         [
             '@type' => 'WebSite',
-            '@id' => base_url('') . '#website',
-            'url' => base_url(''),
+            '@id' => $siteHome . '#website',
+            'url' => $siteHome,
             'name' => 'Infinity SoftHub',
             'alternateName' => [SITE_NAME, 'infinitysofthub.com'],
             'publisher' => ['@id' => $orgId],
@@ -126,7 +142,7 @@ $siteGraph = [
             'url' => $canonical,
             'name' => $pageTitle,
             'description' => $pageDescription,
-            'isPartOf' => ['@id' => base_url('') . '#website'],
+            'isPartOf' => ['@id' => $siteHome . '#website'],
             'about' => ['@id' => $orgId],
             'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => $ogImage],
             'dateModified' => $pageModified,
@@ -144,12 +160,13 @@ if ($pageSchema) {
     if ($type !== 'Organization') {
         $extraSchema = $pageSchema;
     }
-} elseif (strpos(parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '', '/services/') === 0) {
-    // Automatic Service schema for service pages without their own markup.
+}
+if ($extraSchema === null && (isset($seoServiceName) || strpos($canonical, $siteHome . 'services/') === 0)) {
+    // Use the page-specific graph when provided; otherwise describe the service here.
     $extraSchema = json_encode([
         '@context' => 'https://schema.org',
         '@type' => 'Service',
-        'name' => trim(explode('|', $pageTitle)[0]),
+        'name' => $seoServiceName ?? trim(explode('|', $pageTitle, 2)[0]),
         'description' => $pageDescription,
         'url' => $canonical,
         'provider' => ['@id' => $orgId],
@@ -157,7 +174,8 @@ if ($pageSchema) {
         'mainEntityOfPage' => ['@id' => $canonical . '#webpage'],
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
 }
-$breadcrumbSchema = breadcrumb_schema($pageTitle);
+$indexable = stripos($robotsMeta, 'noindex') === false;
+$breadcrumbSchema = $indexable ? breadcrumb_schema($pageTitle, $canonical) : null;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -168,8 +186,8 @@ $breadcrumbSchema = breadcrumb_schema($pageTitle);
     <meta name="description" content="<?php echo e($pageDescription); ?>">
     <meta name="keywords" content="<?php echo e($pageKeywords); ?>">
     <meta name="robots" content="<?php echo e($robotsMeta); ?>">
-<?php if (stripos($robotsMeta, 'noindex') === false): ?>
     <link rel="canonical" href="<?php echo e($canonical); ?>">
+<?php if ($indexable): ?>
     <link rel="alternate" hreflang="en" href="<?php echo e($canonical); ?>">
     <link rel="alternate" hreflang="x-default" href="<?php echo e($canonical); ?>">
 <?php endif; ?>
@@ -183,14 +201,14 @@ $breadcrumbSchema = breadcrumb_schema($pageTitle);
     <meta property="og:description" content="<?php echo e($pageDescription); ?>">
     <meta property="og:url" content="<?php echo e($canonical); ?>">
     <meta property="og:image" content="<?php echo e($ogImage); ?>">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Infinity SoftHub Technologies — custom LMS and AI-powered learning solutions">
+    <meta property="og:image:width" content="<?php echo (int) $ogImageSize[0]; ?>">
+    <meta property="og:image:height" content="<?php echo (int) $ogImageSize[1]; ?>">
+    <meta property="og:image:alt" content="<?php echo e($ogImageAlt); ?>">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo e($pageTitle); ?>">
     <meta name="twitter:description" content="<?php echo e($pageDescription); ?>">
     <meta name="twitter:image" content="<?php echo e($ogImage); ?>">
-    <meta name="twitter:image:alt" content="Infinity SoftHub Technologies — custom LMS and AI-powered learning solutions">
+    <meta name="twitter:image:alt" content="<?php echo e($ogImageAlt); ?>">
 
     <!-- Favicons (Google Search needs a square icon, multiple of 48px, on a stable URL) -->
     <link rel="icon" href="<?php echo base_url('favicon.ico'); ?>" sizes="48x48">

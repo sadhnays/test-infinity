@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "E-commerce Development Services | Infinity SoftHub";
-$pageDescription = "E-commerce development with WooCommerce, Magento, Shopify and custom platforms: online stores, marketplaces, payments and course selling.";
+$pageDescription = "Build online stores, marketplaces or course storefronts with WooCommerce, Magento, Shopify or custom e-commerce software with checkout and payment tools.";
 $pageKeywords = "e-commerce development, online store, WooCommerce, Magento, Shopify, custom e-commerce, marketplace development";
 $activePage = 'services';
 $pageModified = '2026-10-18';

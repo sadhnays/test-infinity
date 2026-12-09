@@ -56,10 +56,11 @@ function versioned_asset($path) {
 // always on the production domain. Pages can override with $canonicalPath.
 function canonical_url($path = null) {
     if ($path === null) {
-        $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+        $path = $_SERVER['SCRIPT_NAME'] ?? '/';
     }
-    $path = preg_replace('#(^|/)index\.php$#', '$1', $path);
-    return base_url(ltrim($path, '/'));
+    [$pathname, $query] = array_pad(explode('?', $path, 2), 2, null);
+    $pathname = preg_replace('#(^|/)index\.php$#', '$1', $pathname);
+    return 'https://infinitysofthub.com/' . ltrim($pathname, '/') . ($query !== null ? '?' . $query : '');
 }
 
 // Human-readable breadcrumb label from a file name.
@@ -71,24 +72,24 @@ function breadcrumb_label($slug) {
 }
 
 // BreadcrumbList schema built from the URL path (Home > Section > Page).
-function breadcrumb_schema($pageTitle = '') {
-    $path = trim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/', '/');
-    $path = preg_replace('#(^|/)index\.php$#', '', $path);
+function breadcrumb_schema($pageTitle = '', $canonical = null) {
+    $canonical = $canonical ?? canonical_url();
+    $path = trim(parse_url($canonical, PHP_URL_PATH) ?: '/', '/');
     if ($path === '') {
         return null;
     }
     $items = [[
-        '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => base_url(''),
+        '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => canonical_url('/'),
     ]];
     $parts = explode('/', $path);
     $position = 2;
     if (count($parts) > 1 && $parts[0] === 'services') {
-        $items[] = ['@type' => 'ListItem', 'position' => $position++, 'name' => 'Services', 'item' => base_url('what-we-do.php')];
+        $items[] = ['@type' => 'ListItem', 'position' => $position++, 'name' => 'Services', 'item' => canonical_url('what-we-do.php')];
     } elseif (count($parts) > 1 && $parts[0] === 'demos') {
-        $items[] = ['@type' => 'ListItem', 'position' => $position++, 'name' => 'Demos', 'item' => base_url('what-we-do.php')];
+        $items[] = ['@type' => 'ListItem', 'position' => $position++, 'name' => 'Demos', 'item' => canonical_url('what-we-do.php')];
     }
     $name = $pageTitle ? trim(explode('|', $pageTitle)[0]) : breadcrumb_label(end($parts));
-    $items[] = ['@type' => 'ListItem', 'position' => $position, 'name' => $name, 'item' => base_url($path)];
+    $items[] = ['@type' => 'ListItem', 'position' => $position, 'name' => $name, 'item' => $canonical];
     return json_encode([
         '@context' => 'https://schema.org',
         '@type' => 'BreadcrumbList',

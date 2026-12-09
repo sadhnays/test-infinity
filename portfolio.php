@@ -1,7 +1,7 @@
 <?php
 // portfolio.php
 $pageTitle = "Portfolio | Infinity SoftHub - Our Work & Projects";
-$pageDescription = "Explore Infinity SoftHub's portfolio of digital transformation projects, web development, mobile apps, and enterprise solutions.";
+$pageDescription = "Browse software projects across web, mobile, cloud, AI and learning platforms, and see the technologies Infinity SoftHub Technologies used to deliver them.";
 $pageKeywords = "portfolio, our work, digital transformation projects, web development portfolio, mobile app portfolio";
 $activePage = 'portfolio';
 $pageType = 'CollectionPage';
@@ -112,14 +112,14 @@ $projectsData = [
         'badge' => 'Healthcare / LMS',
         'badgeClass' => 'badge-primary',
         'image' => asset('images/about/ai-lms2.webp'),
-        'description' => 'Specialized Moodle-based learning management system for medical professionals. Features CME tracking, AI-powered content recommendations, HIPAA-compliant architecture, and certification management. Currently serving 2,000+ doctors and medical staff.',
-        'highlights' => ['2,000+ medical professionals', '100% HIPAA compliance', 'CME tracking system', 'AI content recommendations', 'Certification management', 'Multi-tenant architecture'],
-        'tech' => ['Moodle', 'PHP', 'AI/ML', 'HIPAA Compliance', 'MySQL', 'REST API'],
+        'description' => 'Specialized Moodle-based learning management system for medical professionals. Features CME tracking, AI-powered content recommendations, role-based access, and certification management. Currently serving 2,000+ doctors and medical staff.',
+        'highlights' => ['2,000+ medical professionals', 'Role-based access', 'CME tracking system', 'AI content recommendations', 'Certification management', 'Multi-tenant architecture'],
+        'tech' => ['Moodle', 'PHP', 'AI/ML', 'MySQL', 'REST API'],
         'duration' => '9 months',
         'type' => 'Healthcare',
-        'challenge' => 'Medical training institution needed a specialized LMS that met strict HIPAA requirements, tracked Continuing Medical Education (CME) credits, and provided AI-powered learning paths for diverse medical specialties.',
-        'solution' => 'We customized Moodle with HIPAA-compliant architecture, built CME tracking and certification modules, and integrated AI-powered content recommendations. Implemented multi-tenant architecture supporting different medical departments with role-based access.',
-        'results' => ['2,000+ doctors enrolled', '100% regulatory compliance', '85% course completion rate', '40% faster certification processing', 'AI recommendations improved engagement by 60%']
+        'challenge' => 'Medical training institution needed a specialized LMS that managed access, tracked Continuing Medical Education (CME) credits, and provided AI-powered learning paths for diverse medical specialties.',
+        'solution' => 'We customized Moodle, built CME tracking and certification modules, and integrated AI-powered content recommendations. Implemented multi-tenant architecture supporting different medical departments with role-based access.',
+        'results' => ['2,000+ doctors enrolled', 'Department-level access controls', '85% course completion rate', '40% faster certification processing', 'AI recommendations improved engagement by 60%']
     ],
     'e-learning' => [
         'title' => 'E-Learning Platform',
@@ -514,7 +514,7 @@ $projectsData = [
                     <div class="card-body">
                         <div class="badge badge-primary mb-1rem">Healthcare / LMS</div>
                         <h4>Medical Training LMS</h4>
-                        <p class="text-secondary mb-1rem">Specialized Moodle platform for medical professionals with CME tracking, AI content recommendations, and HIPAA compliance.</p>
+                        <p class="text-secondary mb-1rem">Specialized Moodle platform for medical professionals with CME tracking, AI content recommendations, and role-based access.</p>
                         <div class="mt-1-5rem">
                             <span class="check-item"><i class="fas fa-check-circle" aria-hidden="true"></i> 2,000+ Doctors</span>
                             <span class="check-item ml-1rem"><i class="fas fa-check-circle" aria-hidden="true"></i> 100% Compliance</span>
@@ -522,7 +522,7 @@ $projectsData = [
                         <div class="project-tech">
                             <span class="tech-tag">Moodle</span>
                             <span class="tech-tag">AI</span>
-                            <span class="tech-tag">HIPAA</span>
+                            <span class="tech-tag">CME</span>
                         </div>
                     </div>
                 </div>

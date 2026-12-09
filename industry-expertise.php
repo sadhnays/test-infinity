@@ -1,7 +1,7 @@
 <?php
 // industry-expertise.php
 $pageTitle = "Industries We Serve | LMS & Software | Infinity SoftHub";
-$pageDescription = "LMS, e-learning and custom software for education, healthcare, finance, retail, manufacturing, logistics and automotive organizations.";
+$pageDescription = "Explore LMS, e-learning and custom software for education, healthcare, finance, retail, manufacturing, logistics and automotive teams across industries.";
 $pageKeywords = "Industry Expertise, Healthcare, Finance, Retail, Manufacturing, Education, Logistics, IT solutions";
 $activePage = 'industries';
 
@@ -271,7 +271,7 @@ require_once 'includes/header.php';
                     <i class="fas fa-heart-pulse" aria-hidden="true"></i> Healthcare & Medical
                 </div>
                 <h2 class="h2-mb">Digital Transformation for <span class="gradient-text">Healthcare</span></h2>
-                <p class="text-secondary mb-1rem">Healthcare organizations need secure, HIPAA-compliant solutions for patient management, telemedicine, and electronic health records.</p>
+                <p class="text-secondary mb-1rem">Healthcare organizations need secure, well-integrated tools for patient management, telemedicine, and electronic health records.</p>
                 <p class="text-secondary mb-1-5rem">We develop patient portals, telemedicine platforms, and AI-powered diagnostic tools that improve patient outcomes and operational efficiency.</p>
                 <ul class="check-list">
                     <li><span class="li-icon">✓</span><span class="li-text"><strong>Patient Portals</strong> - Secure access to medical records and charts</span></li>
@@ -292,8 +292,8 @@ require_once 'includes/header.php';
                 <div style="position:relative;">
                     <img width="800" height="455" src="<?php echo asset('images/industry/healthcare-opt.webp'); ?>" alt="Healthcare LMS for medical and CME training" class="img-rounded" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/062B6F/ffffff?text=Healthcare'">
                     <div class="exp-number-badge">
-                        <div class="exp-number">100%</div>
-                        <div class="exp-label">HIPAA Compliant</div>
+                        <div class="exp-number">EHR</div>
+                        <div class="exp-label">Records Integration</div>
                     </div>
                 </div>
             </div>

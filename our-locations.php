@@ -1,7 +1,7 @@
 <?php
 // our-locations.php
 $pageTitle = "Remote LMS Delivery Worldwide | Infinity SoftHub";
-$pageDescription = "Based in Faridabad, India, we deliver Moodle, LMS, AI and software development remotely to clients in the USA, UK, Canada, Australia and Europe.";
+$pageDescription = "See how our team in Faridabad, India delivers Moodle, AI learning and software services remotely to customers in the USA, UK, Canada, Australia and Europe.";
 $pageKeywords = 'Infinity SoftHub Faridabad, global LMS development, remote Moodle developers, countries we serve';
 $activePage = 'locations';
 $pageType = 'AboutPage';

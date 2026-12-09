@@ -1,7 +1,7 @@
 <?php
 // services/moodle-lms-development-australia.php
 $pageTitle = "Moodle Developer Australia | Custom LMS | Infinity SoftHub";
-$pageDescription = "Moodle developers for Australian RTOs, universities and companies: custom plugins, compliance reports, SSO, upgrades, IOMAD and Sydney hosting.";
+$pageDescription = "Moodle development for Australian training providers, universities and companies, with custom plugins, compliance reporting, SSO, IOMAD and Sydney hosting.";
 $pageKeywords = "Moodle developer Australia, Moodle development company Australia, Moodle for RTO, Moodle upgrade Australia, IOMAD Australia, Moodle hosting Sydney";
 $activePage = 'services';
 

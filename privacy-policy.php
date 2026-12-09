@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Privacy Policy | Infinity SoftHub Technologies';
-$pageDescription = 'Infinity SoftHub Technologies Privacy Policy - Learn how we collect, use, and protect your personal information.';
+$pageDescription = 'Review how Infinity SoftHub Technologies collects, uses and shares your information, handles cookies and data security, and responds to privacy inquiries.';
 $pageKeywords = 'privacy policy, data protection, GDPR';
 $activePage = 'privacy';
 require_once 'includes/header.php';

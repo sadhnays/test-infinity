@@ -3,6 +3,7 @@ $pageTitle = "Financial Services IT Solutions | Infinity SoftHub";
 $pageDescription = "Financial services software: banking and fintech apps, payment integrations, compliance training LMS and secure, scalable platforms for regulated teams.";
 $pageKeywords = "financial IT, banking software, fintech, payment processing, regulatory compliance, financial analytics";
 $activePage = 'industries';
+$seoServiceName = 'Financial Services IT Solutions';
 
 require_once 'includes/header.php';
 ?>

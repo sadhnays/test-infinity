@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "Moodle Development Company & Custom LMS | Infinity SoftHub";
-$pageDescription = "Founder-led Moodle development company: custom plugins, themes, upgrades, integrations, IOMAD and AI tools. Clear process, fixed or hourly pricing.";
+$pageDescription = "Explore Moodle development from custom plugins, themes and integrations to IOMAD, AI learning tools, Moodle upgrades and fixed-price or hourly delivery.";
 $pageKeywords = "Moodle development company, Moodle development agency, Moodle development services, custom Moodle plugins, Moodle upgrade, Moodle developer";
 $activePage = 'services';
 $pageModified = '2026-10-17';

@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Digital Marketing Services | Infinity SoftHub Technologies';
-$pageDescription = 'Comprehensive digital marketing services including SEO, AI-powered marketing, social media, and PPC campaigns to grow your business online.';
+$pageDescription = 'Explore SEO, paid search, social media marketing and AI-supported campaign services, with a process for planning, running and reviewing digital campaigns.';
 $pageKeywords = 'digital marketing, SEO services, AI marketing, social media marketing, PPC campaigns, content marketing, email marketing, web analytics';
 $activePage = 'services';
 $pageModified = '2026-10-18';

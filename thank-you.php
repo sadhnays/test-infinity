@@ -1,7 +1,7 @@
 <?php
 // thank-you.php - shown after a successful contact form submission
 $pageTitle = "Thank You | Infinity SoftHub Technologies";
-$pageDescription = "Thanks for contacting Infinity SoftHub. Our team will reply within 24 hours.";
+$pageDescription = "Your message has been sent. See how we review your brief and respond, find our contact details or explore project examples and the SQL coding lab demo.";
 $robotsMeta = 'noindex, follow';
 $activePage = 'contact';
 

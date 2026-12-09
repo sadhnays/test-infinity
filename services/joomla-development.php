@@ -1,6 +1,6 @@
 <?php
 $pageTitle = "Joomla Development Services | Infinity SoftHub";
-$pageDescription = "Professional Joomla development services. Custom Joomla websites, extensions, templates, and CMS upgrades and maintenance, tested on staging.";
+$pageDescription = "Build or modernize a Joomla website with custom extensions, templates and integrations, and plan CMS upgrades tested on staging before they go into use.";
 $pageKeywords = "Joomla development, Joomla website, Joomla customization, Joomla extensions, Joomla templates, CMS development";
 $activePage = 'services';
 $pageModified = '2026-10-18';

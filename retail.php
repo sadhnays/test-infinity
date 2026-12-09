@@ -3,6 +3,7 @@ $pageTitle = "Retail IT Solutions | Infinity SoftHub";
 $pageDescription = "Retail software solutions: e-commerce stores, POS and inventory integrations, customer experience apps and staff training LMS for modern retail businesses.";
 $pageKeywords = "retail IT, e-commerce, POS, inventory management, customer experience, retail software";
 $activePage = 'industries';
+$seoServiceName = 'Retail IT Solutions';
 
 require_once 'includes/header.php';
 ?>

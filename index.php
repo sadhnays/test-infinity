@@ -1475,7 +1475,7 @@ require_once 'includes/header.php';
                                 <i aria-hidden="true" class="fas fa-hospital"></i>
                             </div>
                             <h3>Healthcare</h3>
-                            <p>HIPAA-compliant platforms, custom medical databases, patient portals, and specialized training LMS setups.</p>
+                            <p>Healthcare IT platforms, custom medical databases, patient portals, and specialized training LMS setups.</p>
                             <span class="learn-more-link">Explore Industry <i class="fas fa-arrow-right"></i></span>
                         </div>
                     </div>
