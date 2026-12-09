@@ -346,7 +346,7 @@ require_once 'includes/header.php';
                 <div class="hero-right-visual" data-aos="fade-left" data-aos-delay="200">
                     <div class="visual-glow"></div>
                     <div class="visual-image-wrapper">
-                        <img width="1024" height="1024" src="<?php echo asset('images/homepage-lms-dashboard.webp'); ?>" srcset="<?php echo asset('images/homepage-lms-dashboard-480w.webp'); ?> 480w, <?php echo asset('images/homepage-lms-dashboard-768w.webp'); ?> 768w, <?php echo asset('images/homepage-lms-dashboard.webp'); ?> 1024w" sizes="(max-width: 442px) calc(100vw - 42px), 400px" alt="Concept illustration of an LMS dashboard with courses, progress bars, and upcoming lessons" class="hero-premium-image" fetchpriority="high" decoding="async">
+                        <img width="1024" height="1024" src="<?php echo asset('images/hero_tech_visual.webp'); ?>" srcset="<?php echo asset('images/hero_tech_visual-480w.webp'); ?> 480w, <?php echo asset('images/hero_tech_visual-768w.webp'); ?> 768w, <?php echo asset('images/hero_tech_visual.webp'); ?> 1024w" sizes="(max-width: 442px) calc(100vw - 42px), 400px" alt="Illustration of connected learning, cloud, and software tools" class="hero-premium-image" fetchpriority="high" decoding="async">
                     </div>
                     <!-- Floating glassmorphic cards -->
                     <div class="floating-glass-card card-top">
@@ -1408,7 +1408,7 @@ require_once 'includes/header.php';
                 <a href="<?php echo base_url('services/moodle-all-development.php'); ?>" class="service-link-card">
                     <div class="service-card" data-aos="fade-up">
                         <div class="service-image-wrapper">
-                            <img width="1024" height="683" src="<?php echo asset('images/homepage-moodle-course-builder.webp'); ?>" srcset="<?php echo asset('images/homepage-moodle-course-builder-480w.webp'); ?> 480w, <?php echo asset('images/homepage-moodle-course-builder-768w.webp'); ?> 768w, <?php echo asset('images/homepage-moodle-course-builder.webp'); ?> 1024w" sizes="auto, (max-width: 991px) calc(100vw - 42px), (max-width: 1200px) calc(52.38vw - 38px), 591px" alt="Concept illustration of an LMS course builder with video, quiz, and lesson modules" class="service-image" loading="lazy" decoding="async">
+                            <img width="1024" height="1024" src="<?php echo asset('images/about/service_moodle.webp'); ?>" srcset="<?php echo asset('images/about/service_moodle-480w.webp'); ?> 480w, <?php echo asset('images/about/service_moodle-640w.webp'); ?> 640w, <?php echo asset('images/about/service_moodle-768w.webp'); ?> 768w, <?php echo asset('images/about/service_moodle.webp'); ?> 1024w" sizes="auto, (max-width: 991px) calc(100vw - 42px), (max-width: 1200px) calc(52.38vw - 38px), 591px" alt="Moodle LMS Development and Platform Setup" class="service-image" loading="lazy" decoding="async">
                             <div class="service-badge">Core Specialty</div>
                         </div>
                         <div class="service-card-content">
