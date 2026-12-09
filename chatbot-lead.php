@@ -112,9 +112,10 @@ try {
         INSERT INTO chatbot_leads (name, email, mobile, message)
         VALUES (?, ?, ?, ?)
     ");
-    $stmt->execute([$name, $email, $mobile, $message]);
-    $lead_id = $pdo->lastInsertId();
-    $db_saved = true;
+    $db_saved = $stmt->execute([$name, $email, $mobile, $message]);
+    if ($db_saved) {
+        $lead_id = $pdo->lastInsertId();
+    }
 } catch (Exception $e) {
     error_log("Lead save failed: " . $e->getMessage());
 }
@@ -144,6 +145,14 @@ if ($db_saved || $email_sent) {
         'message' => 'Thank you! Our team will contact you within 24 hours.',
         'email_sent' => $email_sent
     ]);
+
+    // A private alert is optional once the enquiry has been accepted.
+    try {
+        require_once __DIR__ . '/includes/chatbot-telegram.php';
+        send_chatbot_telegram_alert(is_string($lead_id) ? $lead_id : null, (bool) $email_sent);
+    } catch (Throwable $e) {
+        error_log('Hermes lead alert failed.');
+    }
     exit;
 } else {
     // Both failed

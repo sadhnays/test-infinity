@@ -1,6 +1,8 @@
 /* ==========================================
-   AI CHATBOT - OpenRouter API INTEGRATION
+   WEBSITE CHATBOT
    ========================================== */
+
+const chatbotLeadEndpoint = document.currentScript?.dataset.leadEndpoint || '/chatbot-lead.php';
 
 // Chat state
 let chatOpen = false;
@@ -330,7 +332,7 @@ async function submitLeadForm() {
     }
 
     try {
-        const response = await fetch('chatbot-lead.php', {
+        const response = await fetch(chatbotLeadEndpoint, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -339,6 +341,13 @@ async function submitLeadForm() {
         });
 
         const result = await response.json();
+        if (!response.ok || result.success !== true) {
+            if (errorDiv) {
+                errorDiv.textContent = result.message || 'Submission failed. Please email us at info@infinitysofthub.com';
+                errorDiv.style.display = 'block';
+            }
+            return;
+        }
 
         const messagesContainer = document.getElementById('chatbot-messages');
         const formContainer = document.getElementById('lead-form-container');
@@ -352,7 +361,7 @@ async function submitLeadForm() {
         successDiv.className = 'chat-message bot-message';
         successDiv.innerHTML = `
             <div class="message-content">
-                <p><i class="fas fa-check-circle" style="color:#10B981;"></i> ${result.message || 'Thank you! Our team will contact you within 24 hours.'}</p>
+                <p><i class="fas fa-check-circle" style="color:#10B981;"></i> ${escapeHtml(result.message || 'Thank you! Our team will contact you within 24 hours.')}</p>
             </div>
         `;
         messagesContainer?.appendChild(successDiv);
@@ -364,7 +373,8 @@ async function submitLeadForm() {
             errorDiv.textContent = 'Submission failed. Please email us at info@infinitysofthub.com';
             errorDiv.style.display = 'block';
         }
-        if (submitBtn) {
+    } finally {
+        if (submitBtn?.isConnected) {
             submitBtn.disabled = false;
             submitBtn.textContent = 'Submit & Get Free Consultation';
         }
