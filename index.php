@@ -410,6 +410,10 @@ require_once 'includes/header.php';
     </section>
 
     <style>
+    #home.hero {
+        background: linear-gradient(135deg, #122B60 0%, #1A3972 56%, #234783 100%);
+    }
+
     /* Hero Grid Layout split */
     .hero-split {
         display: grid;
@@ -461,7 +465,7 @@ require_once 'includes/header.php';
     }
 
     .title-highlight {
-        background: linear-gradient(135deg, #3B82F6, #00FF88);
+        background: linear-gradient(135deg, #60A5FA, #00FF88);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -534,7 +538,7 @@ require_once 'includes/header.php';
     }
 
     .trust-text {
-        color: rgba(255,255,255,0.6);
+        color: rgba(255,255,255,0.7);
         font-size: 0.9rem;
     }
 
@@ -704,7 +708,7 @@ require_once 'includes/header.php';
     }
 
     .tech-label {
-        color: rgba(255,255,255,0.4);
+        color: rgba(255,255,255,0.7);
         font-size: 0.85rem;
     }
 
@@ -715,7 +719,7 @@ require_once 'includes/header.php';
 
     .tech-icons-row i {
         font-size: 1.6rem;
-        color: rgba(255,255,255,0.4);
+        color: rgba(255,255,255,0.7);
         transition: all 0.3s ease;
     }
 
@@ -748,7 +752,7 @@ require_once 'includes/header.php';
         display: block;
         font-size: 2.2rem;
         font-weight: 800;
-        color: #3B82F6;
+        color: #60A5FA;
         line-height: 1;
         margin-bottom: 0.5rem;
     }
