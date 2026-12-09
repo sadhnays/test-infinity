@@ -29,9 +29,10 @@ $projectsData = [
         'title' => 'University LMS Transformation',
         'badge' => 'Moodle / LMS',
         'badgeClass' => 'badge-primary',
-        'image' => asset('images/about/moodle-lms-development.webp'),
+        'image' => asset('images/portfolio/university-lms-studio.webp'),
+        'imageAlt' => 'Concept image of a university learning portal with course progress and a schedule',
         'modalImageWidths' => [480, 768],
-        'imageSize' => [1600, 912],
+        'imageSize' => [1600, 901],
         'description' => 'A comprehensive transformation of a university learning management system serving over 10,000 students. We completely redesigned the Moodle platform with custom themes, 20+ plugins, and integrated AI-powered course recommendation engine. The platform now supports mobile learning, gamified assessments, and real-time analytics dashboards for both students and faculty.',
         'highlights' => ['10,000+ active students', '40% engagement boost', '20+ custom plugins', 'AI-powered course recommendations', 'Mobile-responsive design', 'Real-time analytics'],
         'tech' => ['Moodle', 'PHP', 'JavaScript', 'MySQL', 'AI/ML', 'REST API'],
@@ -45,7 +46,8 @@ $projectsData = [
         'title' => 'Enterprise Dashboard Platform',
         'badge' => 'Angular / Web',
         'badgeClass' => 'badge-success',
-        'image' => asset('images/about/custom.webp'),
+        'image' => asset('images/portfolio/enterprise-dashboard-studio.webp'),
+        'imageAlt' => 'Concept image of an enterprise dashboard with permissions, an operations timeline and a records table',
         'modalImageWidths' => [480, 768],
         'imageSize' => [1200, 1200],
         'description' => 'Built an enterprise-grade dashboard platform using Angular 17+ with TypeScript. Features real-time data analytics, role-based access control, and AI-driven insights. The platform serves 5,000+ enterprise users across multiple departments with seamless data integration from various sources.',
@@ -61,9 +63,10 @@ $projectsData = [
         'title' => 'Corporate Website & Blog Portal',
         'badge' => 'WordPress / CMS',
         'badgeClass' => 'badge-primary',
-        'image' => asset('images/about/hosting-migration.webp'),
+        'image' => asset('images/portfolio/corporate-web-portal-studio.webp'),
+        'imageAlt' => 'Concept image of a corporate website and a publishing editor on a tablet',
         'modalImageWidths' => [480, 768],
-        'imageSize' => [800, 457],
+        'imageSize' => [800, 451],
         'description' => 'Developed a corporate website with headless WordPress CMS architecture. Features custom theme design, advanced SEO optimization, WooCommerce integration, and a blog portal with content management workflow. Achieved 85% traffic boost within 6 months of launch.',
         'highlights' => ['200+ pages created', '85% traffic boost', 'Headless CMS architecture', 'WooCommerce integration', 'Advanced SEO', 'Content workflow'],
         'tech' => ['WordPress', 'PHP', 'React', 'WooCommerce', 'Yoast SEO'],
@@ -345,7 +348,7 @@ $projectsData = [
             <div class="grid grid-3 stagger">
                 <div class="card portfolio-card" data-aos="zoom-in" data-project="university-lms" onclick="openProjectDetail('university-lms')">
                     <div class="card-img-wrapper">
-                        <img width="1600" height="912" src="<?php echo asset('images/about/moodle-lms-development.webp'); ?>" alt="University LMS Transformation" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0066ff/ffffff?text=University+LMS'" srcset="<?php echo asset('images/about/moodle-lms-development-480w.webp'); ?> 480w, <?php echo asset('images/about/moodle-lms-development-768w.webp'); ?> 768w, <?php echo asset('images/about/moodle-lms-development.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="1600" height="901" src="<?php echo asset('images/portfolio/university-lms-studio.webp'); ?>" alt="Concept image of a university learning portal with course progress and a schedule" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0066ff/ffffff?text=University+LMS'" srcset="<?php echo asset('images/portfolio/university-lms-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/university-lms-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/university-lms-studio.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -369,7 +372,7 @@ $projectsData = [
 
                 <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="100" data-project="angular-app" onclick="openProjectDetail('angular-app')">
                     <div class="card-img-wrapper">
-                        <img width="1200" height="1200" src="<?php echo asset('images/about/custom.webp'); ?>" alt="Enterprise Dashboard Platform" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0B3D91/ffffff?text=Angular+App'" srcset="<?php echo asset('images/about/custom-480w.webp'); ?> 480w, <?php echo asset('images/about/custom-768w.webp'); ?> 768w, <?php echo asset('images/about/custom.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="1200" height="1200" src="<?php echo asset('images/portfolio/enterprise-dashboard-studio.webp'); ?>" alt="Concept image of an enterprise dashboard with permissions, an operations timeline and a records table" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/0B3D91/ffffff?text=Angular+App'" srcset="<?php echo asset('images/portfolio/enterprise-dashboard-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/enterprise-dashboard-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/enterprise-dashboard-studio.webp'); ?> 1200w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -393,7 +396,7 @@ $projectsData = [
 
                 <div class="card portfolio-card" data-aos="zoom-in" data-aos-delay="200" data-project="wordpress-cms" onclick="openProjectDetail('wordpress-cms')">
                     <div class="card-img-wrapper">
-                        <img width="800" height="457" src="<?php echo asset('images/about/hosting-migration.webp'); ?>" alt="Corporate Website & Blog Portal" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/10B981/ffffff?text=WordPress+CMS'" srcset="<?php echo asset('images/about/hosting-migration-480w.webp'); ?> 480w, <?php echo asset('images/about/hosting-migration-768w.webp'); ?> 768w, <?php echo asset('images/about/hosting-migration.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
+                        <img width="800" height="451" src="<?php echo asset('images/portfolio/corporate-web-portal-studio.webp'); ?>" alt="Concept image of a corporate website and a publishing editor on a tablet" class="card-img" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/600x220/10B981/ffffff?text=WordPress+CMS'" srcset="<?php echo asset('images/portfolio/corporate-web-portal-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/corporate-web-portal-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/corporate-web-portal-studio.webp'); ?> 800w" sizes="auto, (max-width: 768px) calc(100vw - 40px), (max-width: 1200px) 45vw, 370px">
                         <div class="card-overlay">
                             <i class="fas fa-eye"></i>
                             <span>View Details</span>
@@ -894,7 +897,7 @@ $projectsData = [
                 <div class="image-slider-wrapper">
                     <div class="image-slider-track" id="imageSliderTrack">
                         <div class="image-slide">
-                            <img width="1600" height="912" src="<?php echo asset('images/about/moodle-lms-development.webp'); ?>" alt="Custom Moodle LMS development project" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/800x400/0066ff/ffffff?text=Project+1'" srcset="<?php echo asset('images/about/moodle-lms-development-480w.webp'); ?> 480w, <?php echo asset('images/about/moodle-lms-development-768w.webp'); ?> 768w, <?php echo asset('images/about/moodle-lms-development.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), 400px">
+                            <img width="1600" height="901" src="<?php echo asset('images/portfolio/university-lms-studio.webp'); ?>" alt="Concept image of a university learning portal with course progress and a schedule" loading="lazy" onerror="this.onerror=null; this.removeAttribute('srcset'); this.src='https://via.placeholder.com/800x400/0066ff/ffffff?text=Project+1'" srcset="<?php echo asset('images/portfolio/university-lms-studio-480w.webp'); ?> 480w, <?php echo asset('images/portfolio/university-lms-studio-768w.webp'); ?> 768w, <?php echo asset('images/portfolio/university-lms-studio.webp'); ?> 1600w" sizes="auto, (max-width: 768px) calc(100vw - 40px), 400px">
                             <div class="slide-caption">
                                 <h4>University LMS Transformation</h4>
                                 <p>Custom Moodle platform for 10,000+ students</p>
