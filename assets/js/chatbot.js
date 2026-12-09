@@ -237,10 +237,10 @@ function getOfflineResponse(message) {
         return "Project timelines depend on the LMS, integrations, learner volume, and custom functionality required. Send your requirements to info@infinitysofthub.com and we will recommend a practical delivery plan.";
     }
     if (msg.includes('contact') || msg.includes('phone') || msg.includes('email')) {
-        return "You can reach us at: Email: info@infinitysofthub.com, Phone: +91-129-2985010, Address: Plot No. 6 & 7, Wazirpur Road, Jeevan Nagar, Sector 87, Neharpar, Faridabad, Haryana - 121014.";
+        return "You can reach us at: Email: info@infinitysofthub.com, Phone: +91-129-2985010, Address: Plot No. 6 & 7, Wazirpur Road, Jeevan Nagar, Sector 87, Neharpar, Faridabad, Haryana 121014.";
     }
     if (msg.includes('hello') || msg.includes('hi ') || msg.includes('hey')) {
-        return "Hello! Welcome to Infinity SoftHub. How can I help you today? You can ask about our services, request a quote, or get our contact information.";
+        return "Hello! Welcome to Infinity SoftHub Technologies. How can I help you today? You can ask about our services, request a quote, or get our contact information.";
     }
 
     return "Thank you for your message! For detailed assistance, please contact our team at info@infinitysofthub.com or call +91-129-2985010. We typically respond within 24 hours.";

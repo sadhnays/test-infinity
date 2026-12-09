@@ -212,8 +212,9 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
                 <div class="case-stat-card" data-aos="fade-up" data-aos-delay="100">
                     <i class="fas fa-cubes case-stat-icon"></i>
-                    <h3 class="case-stat-number">6+</h3>
-                    <p class="case-stat-label">Years of Moodle experience</p>
+                    <!-- TODO: fact chahiye -->
+                    <h3 class="case-stat-number">8+</h3>
+                    <p class="case-stat-label">Years of LMS experience</p>
                 </div>
                 <div class="case-stat-card" data-aos="fade-up" data-aos-delay="200">
                     <i class="fas fa-calendar-check case-stat-icon"></i>

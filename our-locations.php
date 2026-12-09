@@ -220,7 +220,7 @@ require_once 'includes/header.php';
                         <h3>Infinity SoftHub Technologies — Faridabad, India</h3>
                         <address class="office-address">
                             Plot No. 6 &amp; 7, Wazirpur Road, Jeevan Nagar,<br>
-                            Sector 87, Neharpar, Faridabad, Haryana 121014, India
+                            Sector 87, Neharpar, Faridabad, Haryana 121014
                         </address>
                         <div class="office-actions">
                             <a href="https://www.google.com/maps?q=28.4315947,77.343365&amp;z=17&amp;hl=en" target="_blank" rel="noopener noreferrer">

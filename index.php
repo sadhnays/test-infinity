@@ -296,7 +296,7 @@ require_once 'includes/header.php';
                     <!-- Subtitle -->
                     <p class="hero-subtitle-tag" data-aos="fade-down">
                         <span class="tag-dot"></span>
-                        Founder-Led LMS Engineering • 6+ Years of Experience
+                        Founder-Led LMS Engineering • 8+ Years of Experience
                     </p>
 
                     <!-- Main Heading -->
@@ -369,7 +369,7 @@ require_once 'includes/header.php';
             <div class="hero-stats-numbers-container" data-aos="fade-up" data-aos-delay="600">
                 <div class="hero-stats-numbers">
                     <div class="stat-item-hero">
-                        <span class="stat-num">6+</span>
+                        <span class="stat-num">8+</span>
                         <span class="stat-lbl">Years of LMS Experience</span>
                     </div>
                     <div class="stat-item-hero">
@@ -1646,7 +1646,7 @@ require_once 'includes/header.php';
                 <h2 class="section-title">A Founder-Led <span class="gradient-text">LMS Engineering Partner</span></h2>
                 <div class="blue-underline"></div>
                 <p class="about-text">
-                    Infinity SoftHub Technologies is led by an LMS specialist and full-stack developer with 6+ years of hands-on experience. We help schools, universities, training providers, EdTech teams, and businesses build, customize, integrate, and scale online learning platforms.
+                    Infinity SoftHub Technologies is led by an LMS specialist and full-stack developer with 8+ years of hands-on experience. We help schools, universities, training providers, EdTech teams, and businesses build, customize, integrate, and scale online learning platforms.
                 </p>
                 <p class="about-text">
                     Our work goes beyond <a href="<?php echo base_url('services/lms-solutions.php'); ?>">standard LMS configuration</a>. We develop interactive SQL and Python labs, AI-powered document assistants, semantic search, custom plugins, dashboards, reporting systems, integrations, and the cloud infrastructure behind them.
@@ -1654,7 +1654,7 @@ require_once 'includes/header.php';
 
                 <div class="about-stats">
                     <div class="stat-item">
-                        <h3>6+</h3>
+                        <h3>8+</h3>
                         <p>Years of LMS Experience</p>
                     </div>
                     <div class="stat-item">
@@ -1708,7 +1708,7 @@ require_once 'includes/header.php';
                     <div class="feature-icon-wrapper">
                         <i aria-hidden="true" class="fas fa-award"></i>
                     </div>
-                    <h4 aria-level="3">6+ Years of LMS Experience</h4>
+                    <h4 aria-level="3">8+ Years of LMS Experience</h4>
                     <p>Hands-on experience with LMS architecture, customization, integrations, upgrades, troubleshooting, and long-term maintenance.</p>
                 </div>
                 <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
