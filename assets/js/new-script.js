@@ -186,7 +186,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // ===== GSAP Hero Animations (Enhanced) =====
-    const hero = document.querySelector('.hero');
+    const hero = document.querySelector('#home.hero');
     if (typeof gsap !== 'undefined' && hero) {
         const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
         const addHeroAnimation = function(selector, options, position) {
@@ -196,8 +196,8 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         };
 
-        heroTl.from(hero, { opacity: 0, duration: 0.5 });
-        addHeroAnimation('.hero-subtitle-tag, .hero-badge', { y: -30, opacity: 0, duration: 0.8 }, '-=0.3');
+        // Preserve the entrance stagger without hiding the whole hero.
+        addHeroAnimation('.hero-subtitle-tag, .hero-badge', { y: -30, opacity: 0, duration: 0.8 }, 0.2);
         addHeroAnimation('.hero-main-title, .hero-content h1', { y: 60, opacity: 0, duration: 1 }, '-=0.5');
         addHeroAnimation('.hero-main-desc, .hero-subtitle', { y: 40, opacity: 0, duration: 0.8 }, '-=0.5');
         addHeroAnimation('.hero-cta-group, .hero-actions', { y: 40, opacity: 0, duration: 0.8 }, '-=0.4');
