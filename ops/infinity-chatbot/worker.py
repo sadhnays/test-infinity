@@ -221,12 +221,17 @@ def select_answer(job, api_key):
         ],
         "max_tokens": 256,
         "temperature": 0,
+        "thinking": {"type": "disabled"},
+        "response_format": {"type": "json_object"},
         "stream": False,
     }), {"Authorization": f"Bearer {api_key}"}, timeout=8, limit=MAX_MODEL_REPLY_BYTES)
 
     try:
-        text = response["choices"][0]["message"]["content"]
-        if not isinstance(text, str) or len(text) > 2048:
+        choice = response["choices"][0]
+        text = choice["message"].get("content")
+        if not isinstance(text, str) or not text.strip() or len(text) > 2048:
+            if choice.get("finish_reason") == "length":
+                raise WorkerError("provider output reached the short reply budget")
             return None
         result = json.loads(text)
     except (LookupError, TypeError, ValueError, RecursionError):
@@ -241,8 +246,8 @@ def select_answer(job, api_key):
         or type(result.get("offer_enquiry")) is not bool
     ):
         return None
-    if "followup" in result:
-        followup = result["followup"]
+    followup = result.get("followup")
+    if followup is not None:
         if not isinstance(followup, str) or followup not in prompt["followups"]:
             return None
     if not result["facts"] and not result.get("followup") and not result["offer_enquiry"]:
