@@ -3,15 +3,12 @@
    ========================================== */
 
 const chatbotLeadEndpoint = document.currentScript?.dataset.leadEndpoint || '/chatbot-lead.php';
+const chatbotAnswerEndpoint = document.currentScript?.dataset.answerEndpoint || '/chatbot-answer.php';
 
 // Chat state
 let chatOpen = false;
-let conversationHistory = [
-    {
-        role: 'assistant',
-        content: 'Hello! I\'m Infinity Assistant. How can I help you today? I can answer questions about our services, pricing, or help you get started with your project.'
-    }
-];
+let conversationHistory = [];
+let chatResponseTail = Promise.resolve();
 
 // Initialize chatbot on page load
 document.addEventListener('DOMContentLoaded', function() {
@@ -71,7 +68,7 @@ function injectChatWidget() {
                     <button class="quick-action" onclick="sendQuickMessage('What is your typical project timeline?')">Timeline</button>
                 </div>
                 <div class="chatbot-input-wrapper">
-                    <input type="text" id="chatbot-input" placeholder="Type your message..." aria-label="Chat message" onkeypress="handleChatKeyPress(event)">
+                    <input type="text" id="chatbot-input" maxlength="400" placeholder="Type your message..." aria-label="Chat message" onkeypress="handleChatKeyPress(event)">
                     <button type="button" class="chatbot-send" onclick="sendMessage()" aria-label="Send chat message"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
                 </div>
             </div>
@@ -123,25 +120,22 @@ function toggleChat() {
     console.log('Chatbot: chatOpen is now', chatOpen);
 }
 
-// Send message from input
+// Send a typed message or a quick action through the same routing.
 function sendMessage() {
     const input = document.getElementById('chatbot-input');
-    if (!input) return;
-    const message = input.value.trim();
+    if (!input || !input.value.trim()) return;
 
-    if (!message) return;
-
+    const message = input.value;
     input.value = '';
-    addMessage(message, 'user');
-    conversationHistory.push({ role: 'user', content: message });
-    processMessage(message);
+    return sendQuickMessage(message);
 }
 
-// Send quick action message
 function sendQuickMessage(message) {
-    addMessage(message, 'user');
-    conversationHistory.push({ role: 'user', content: message });
-    processMessage(message);
+    const question = [...message.trim()].slice(0, 400).join('');
+    if (!question) return;
+
+    addMessage(question, 'user');
+    return processMessage(question);
 }
 
 // Handle Enter key press
@@ -167,6 +161,7 @@ function addMessage(text, sender) {
 
     messagesContainer.appendChild(messageDiv);
     messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    return messageDiv;
 }
 
 // Show typing indicator
@@ -198,31 +193,180 @@ function removeTypingIndicator() {
     }
 }
 
-// Process messages locally. Any future AI integration must use a protected
-// server-side endpoint so provider credentials never reach the browser.
-function processMessage(userMessage) {
-    showTypingIndicator();
+const greetingOnly = /^(?:(?:hii*|hello+|heyy*|namaste|namaskar)(?:\s+(?:there|ji|team|sir|bhai))?|good\s+(?:morning|afternoon|evening))[\s.,!?\u{1F44B}\u{1F64F}]*$/iu;
+const agencyTopic = /\b(?:infinity\s*soft\s*hub(?:\s+technologies)?|moodle|iomad|learndash|lms|edtech|e[- ]?learning|online\s+(?:course|learning|training)|virtual\s+classroom|course\s+(?:delivery|platform|migration)|(?:web(?:site)?|software|app|mobile|product)\s+(?:development|design)|website|mobile\s+apps?|sso|scorm|h5p|plugins?|hosting|migration|api\s+integration|coding\s+labs?|(?:sql|python)\s+labs?|ai\s+(?:learning|assistants?|integration|automation)|corporate\s+training|project\s+(?:timeline|scope|quote)|aap\s+(?:kya\s+karte|kya\s+services|kya\s+offer)|(?:your|our|aapki|apki)\s+(?:services?|pricing|portfolio|case\s+studies)|what\s+(?:do\s+you\s+(?:offer|build|do|provide)|services?\s+do\s+you\s+offer))\b|^(?:services?|pricing|portfolio|case\s+studies)[\s.!?]*$/i;
+const directEnquiry = /(?:^(?:contact|quote|quotation|consultation|enquiry|inquiry)[\s.!?]*$|\b(?:contact|call|reach)\s+(?:me|us|you|your\s+team)\b|\b(?:get\s+in\s+touch|speak\s+to\s+(?:someone|your\s+team)|talk\s+to\s+(?:someone|your\s+team))\b|\b(?:get|need|want|send|request|book|schedule)\s+(?:(?:me|an?|the|your|free|project)\s+){0,3}(?:quote|quotation|consultation|estimate|callback|call|enquiry|inquiry)\b|\b(?:quote|quotation|consultation|estimate|enquiry|inquiry)\s+(?:chahiye|chahie|chahiy[eai]|bhejo|dijiye|dena|de\s+do)\b|\b(?:mujhe|mujhse|humse|mujhko)\s+(?:(?:aap|please)\s+)?(?:contact|call|phone|quote|quotation|consultation)\b|\b(?:call|contact|phone|baat)\s+(?:karo|karein|karen|karna|kar\s+lo|karni\s+hai)\b|संपर्क\s+करें|कॉल\s+करो|कोटेशन\s+चाहिए)/i;
+const contactDetails = /(?:\b(?:(?:your|office|business|company|support)\s+)?(?:contact\s+(?:details|information|info|number|email)|(?:phone|mobile|whatsapp|telephone)\s+(?:number|no)|email\s+(?:address|id))\b|\b(?:aapka|aapki|apna)\s+(?:number|phone|email|address)\b|^(?:phone|email|address|number)[\s.!?]*$)/i;
+const contactData = /(?:[^\s@]+@[^\s@]+\.[^\s@]+|(?:\+?\d[\d ().-]{6,}\d)|\b(?:my name is|mera naam|my phone is|my number is)\b)/i;
+const agencyFollowUp = /^(?:and\s+)?(?:how\s+much(?:\s+(?:does|would)\s+(?:it|that)\s+cost)?|what\s+does\s+it\s+cost|how\s+long(?:\s+(?:does|would)\s+(?:it|that)\s+take)?|can\s+you\s+do\s+that|kitna\s+(?:kharcha|time|samay)(?:\s+(?:hoga|lagega))?)[\s.!?,]*$/i;
 
-    const normalizedMessage = userMessage.toLowerCase();
-    if (
-        normalizedMessage.includes('contact me') ||
-        normalizedMessage.includes('call me') ||
-        normalizedMessage.includes('get in touch') ||
-        normalizedMessage.includes('speak to someone')
-    ) {
-        window.setTimeout(() => {
-            removeTypingIndicator();
-            showLeadForm();
-        }, 500);
+function renderLocalAnswer(local, question) {
+    const fixed = {
+        greeting: 'Hi! I can help with Infinity SoftHub Technologies and our services. Aap Moodle, LMS, web, ya mobile development ke baare mein pooch sakte hain.',
+        unrelated: 'I can help with Infinity SoftHub Technologies and our website services. Aap Moodle, IOMAD, LMS, web ya mobile development ke baare mein pooch sakte hain.',
+        details: getOfflineResponse('contact'),
+        general: getOfflineResponse('services'),
+        pricing: getOfflineResponse('pricing'),
+        timeline: getOfflineResponse('timeline'),
+    };
+    const reply = Object.prototype.hasOwnProperty.call(fixed, local) ? fixed[local] : getOfflineResponse(question);
+    addMessage(reply, 'bot');
+    return reply;
+}
+
+function rememberChatExchange(question, reply) {
+    for (const [role, content] of [['user', question], ['assistant', reply]]) {
+        if (!contactData.test(content)) {
+            conversationHistory.push({ role, content: [...content].slice(0, 200).join('') });
+        }
+    }
+    conversationHistory = conversationHistory.slice(-6);
+}
+
+function renderBridgeAnswer(answer) {
+    const bubble = addMessage(answer.reply, 'bot');
+    const content = bubble?.querySelector('.message-content');
+    if (!content) return;
+
+    const seen = new Set();
+    if (Array.isArray(answer.sources)) {
+        for (const source of answer.sources.slice(0, 6)) {
+            if (seen.size >= 3) break;
+            const label = typeof source?.label === 'string' ? source.label.trim() : '';
+            const path = source?.path;
+            if (!label || typeof path !== 'string' || path.length > 300 ||
+                !/^\/(?!\/)/.test(path) || /[\s\\\x00-\x1f\x7f]/.test(path)) continue;
+
+            const url = new URL(path, window.location.origin);
+            if (url.origin !== window.location.origin || seen.has(url.href)) continue;
+            seen.add(url.href);
+
+            const item = document.createElement('p');
+            const link = document.createElement('a');
+            link.href = url.href;
+            link.textContent = label.slice(0, 100);
+            item.appendChild(link);
+            content.appendChild(item);
+        }
+    }
+
+    if (answer.offer_enquiry === true) {
+        const action = document.createElement('button');
+        action.type = 'button';
+        action.className = 'quick-action';
+        action.textContent = 'Get a Free Consultation';
+        action.addEventListener('click', showLeadForm);
+        content.appendChild(action);
+    }
+
+    const messages = document.getElementById('chatbot-messages');
+    if (messages) messages.scrollTop = messages.scrollHeight;
+}
+
+async function requestBridgeAnswer(question, deadline) {
+    const remaining = deadline - Date.now();
+    if (remaining <= 0) return null;
+    const endpoint = new URL(chatbotAnswerEndpoint, window.location.href);
+    if (endpoint.origin !== window.location.origin) return null;
+
+    const controller = new AbortController();
+    const signal = controller.signal;
+    let timer;
+    const timeout = new Promise(resolve => {
+        timer = window.setTimeout(() => {
+            controller.abort();
+            resolve(null);
+        }, remaining);
+    });
+
+    const post = async payload => {
+        const response = await fetch(endpoint.href, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            cache: 'no-store',
+            credentials: 'same-origin',
+            redirect: 'error',
+            signal,
+            body: JSON.stringify(payload),
+        });
+        if (!response.ok) return null;
+        const data = await response.json();
+        if (data === null || typeof data !== 'object' || Array.isArray(data)) return null;
+        return { status: response.status, data };
+    };
+
+    const request = async () => {
+        const first = await post({ question, history: conversationHistory, page: window.location.pathname });
+        if (first?.data.available === false) return { local: first.data.local };
+        const ticket = first?.data.ticket;
+        if (first?.status !== 202 || typeof ticket !== 'string' || !/^[a-z0-9_-]{1,128}$/i.test(ticket)) return null;
+
+        while (!signal.aborted && Date.now() < deadline) {
+            await new Promise(resolve => window.setTimeout(resolve, 600));
+            if (signal.aborted || Date.now() >= deadline) return null;
+            const next = await post({ ticket });
+            if (next?.data.available === false) return { local: next.data.local };
+            if (next?.data.pending === true) continue;
+            const reply = typeof next?.data.reply === 'string' ? next.data.reply.trim() : '';
+            if (next?.status === 200 && reply && reply.length <= 3200) return { ...next.data, reply };
+            return null;
+        }
+        return null;
+    };
+
+    try {
+        return await Promise.race([request(), timeout]);
+    } finally {
+        window.clearTimeout(timer);
+    }
+}
+
+// Keep the enquiry form and obvious local replies independent of the bridge.
+function processMessage(question) {
+    if (greetingOnly.test(question)) {
+        renderLocalAnswer('greeting', question);
+        return;
+    }
+    if (contactDetails.test(question)) {
+        renderLocalAnswer('details', question);
+        return;
+    }
+    if (directEnquiry.test(question) || contactData.test(question)) {
+        showLeadForm();
+        return;
+    }
+    const hasAgencyContext = conversationHistory.some(item => item.role === 'user');
+    if (!agencyTopic.test(question) && !(agencyFollowUp.test(question) && hasAgencyContext)) {
+        renderLocalAnswer('unrelated', question);
         return;
     }
 
-    window.setTimeout(() => {
-        removeTypingIndicator();
-        const fallbackResponse = getOfflineResponse(userMessage);
-        addMessage(fallbackResponse, 'bot');
-        conversationHistory.push({ role: 'assistant', content: fallbackResponse });
-    }, 600);
+    // Count waiting time toward the deadline and share one typing indicator.
+    const deadline = Date.now() + 13000;
+    const queued = chatResponseTail.then(async () => {
+        showTypingIndicator();
+        let answer;
+        try {
+            answer = await requestBridgeAnswer(question, deadline);
+        } catch {
+            // The current fixed response is also the fallback for bridge errors.
+        } finally {
+            removeTypingIndicator();
+        }
+        if (answer?.local === 'contact') {
+            showLeadForm();
+        } else if (answer?.reply) {
+            renderBridgeAnswer(answer);
+            rememberChatExchange(question, answer.reply);
+        } else {
+            const reply = renderLocalAnswer(answer?.local, question);
+            if (answer?.local === undefined || answer.local === 'general') {
+                rememberChatExchange(question, reply);
+            }
+        }
+    });
+    chatResponseTail = queued.catch(() => {});
+    return queued;
 }
 
 // Offline response system (when no API key is configured)
@@ -380,16 +524,4 @@ async function submitLeadForm() {
         }
     }
 }
-
-// Trigger lead form when user asks for quote/contact
-const originalSendQuickMessage = sendQuickMessage;
-sendQuickMessage = function(message) {
-    if (message.toLowerCase().includes('quote') || message.toLowerCase().includes('consultation')) {
-        addMessage(message, 'user');
-        conversationHistory.push({ role: 'user', content: message });
-        setTimeout(() => showLeadForm(), 500);
-        return;
-    }
-    originalSendQuickMessage(message);
-};
 
