@@ -347,17 +347,16 @@ function chatbot_answer_publish(array $data, array $config, array $knowledge, st
         $page = '/';
     }
 
-    return chatbot_answer_with_state($config, static function (array &$state, int $now) use ($config, $question, $history, $page, $ids): array {
-        $local = ['available' => false];
+    return chatbot_answer_with_state($config, static function (array &$state, int $now) use ($config, $knowledge, $question, $history, $page, $ids): array {
         if ($state['last_pull'] < $now - CHATBOT_ANSWER_WORKER_TTL || $state['started'] >= $config['daily']
             || count($state['jobs']) >= 14) {
-            return $local;
+            return chatbot_answer_grounded_fallback($ids, $knowledge);
         }
 
         $visitor = hash_hmac('sha256', (string) ($_SERVER['REMOTE_ADDR'] ?? 'unknown'), $state['salt']);
         $rate = $state['rate'][$visitor] ?? ['count' => 0, 'expires' => $now + 600];
         if ($rate['count'] >= 8) {
-            return $local;
+            return chatbot_answer_grounded_fallback($ids, $knowledge);
         }
         $rate['count']++;
         $state['rate'][$visitor] = $rate;
@@ -442,7 +441,19 @@ function chatbot_answer_worker_render(mixed $result, array $ids, array $knowledg
         'reply' => implode("\n\n", $text),
         'sources' => array_values($sources),
         'offer_enquiry' => $result['offer_enquiry'],
+        'answer_source' => 'model',
     ];
+}
+
+function chatbot_answer_grounded_fallback(array $ids, array $knowledge): array
+{
+    $specific = array_values(array_diff($ids, ['overview', 'contact']));
+    $facts = array_slice($specific !== [] ? $specific : $ids, 0, 2);
+    $reply = chatbot_answer_worker_render(['facts' => $facts, 'offer_enquiry' => true], $ids, $knowledge);
+    if (isset($reply['reply'])) {
+        $reply['answer_source'] = 'website';
+    }
+    return $reply;
 }
 
 function chatbot_answer_worker_operation(array $data, array $config, array $knowledge): ?array
@@ -511,11 +522,12 @@ function chatbot_answer_worker_operation(array $data, array $config, array $know
             return ['error' => 'lease_expired'];
         }
         if ($job['state'] === 'claimed') {
+            $reply = chatbot_answer_worker_render($data['result'], $job['ids'], $knowledge);
             $state['jobs'][$ticket] = [
                 'expires' => $job['expires'],
                 'state' => 'done',
                 'lease' => $lease,
-                'reply' => chatbot_answer_worker_render($data['result'], $job['ids'], $knowledge),
+                'reply' => isset($reply['reply']) ? $reply : chatbot_answer_grounded_fallback($job['ids'], $knowledge),
             ];
         }
         return ['ok' => true];
