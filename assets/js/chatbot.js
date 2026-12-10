@@ -272,10 +272,11 @@ async function requestBridgeAnswer(question, deadline) {
     const controller = new AbortController();
     const signal = controller.signal;
     let timer;
+    let fallback = null;
     const timeout = new Promise(resolve => {
         timer = window.setTimeout(() => {
             controller.abort();
-            resolve(null);
+            resolve(fallback);
         }, remaining);
     });
 
@@ -300,6 +301,10 @@ async function requestBridgeAnswer(question, deadline) {
         if (first?.data.available === false) return { local: first.data.local };
         const ticket = first?.data.ticket;
         if (first?.status !== 202 || typeof ticket !== 'string' || !/^[a-z0-9_-]{1,128}$/i.test(ticket)) return null;
+        const fixedReply = first.data.fallback;
+        if (typeof fixedReply?.reply === 'string' && fixedReply.reply.trim() && fixedReply.reply.length <= 3200) {
+            fallback = fixedReply;
+        }
 
         while (!signal.aborted && Date.now() < deadline) {
             await new Promise(resolve => window.setTimeout(resolve, 600));
@@ -315,7 +320,10 @@ async function requestBridgeAnswer(question, deadline) {
     };
 
     try {
-        return await Promise.race([request(), timeout]);
+        const answer = await Promise.race([request(), timeout]);
+        return answer?.reply || answer?.local ? answer : fallback;
+    } catch {
+        return fallback;
     } finally {
         window.clearTimeout(timer);
     }
@@ -342,7 +350,7 @@ function processMessage(question) {
     }
 
     // Count waiting time toward the deadline and share one typing indicator.
-    const deadline = Date.now() + 13000;
+    const deadline = Date.now() + 17000;
     const queued = chatResponseTail.then(async () => {
         showTypingIndicator();
         let answer;

@@ -371,7 +371,7 @@ function chatbot_answer_publish(array $data, array $config, array $knowledge, st
             'page' => $page,
             'ids' => $ids,
         ];
-        return ['ticket' => $ticket];
+        return ['ticket' => $ticket, 'fallback' => chatbot_answer_grounded_fallback($ids, $knowledge)];
     });
 }
 
